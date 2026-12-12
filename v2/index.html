@@ -1,0 +1,1308 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>/*tvn-chuyen-wp 14/11/2026 thu h-20261114-160737-zv: mo thang thi ve trang cong ty; trong khung tvnpartners.com.vn hoac chay nhu app cai vao may (thu h-20261114-170450-0k) thi khong chuyen*/if(window.top===window.self&&!(window.matchMedia&&matchMedia("(display-mode: standalone)").matches||navigator.standalone))location.replace("https://tvnpartners.com.vn/ban-tin-live/"+location.search+location.hash);</script>
+<script>/*tvn-mot-logo 25/11/2026 (Guest, anh Vu chot phuong an A): nam trong khung trang cong ty tvnpartners.com.vn thi chi ghi ten san pham, bo bieu tuong va dong "TVN & Partners", "TVN Insight" lap; mo rieng (app cai vao may, artifact) giu logo*/try{if(window.top!==window.self){var mlA=location.ancestorOrigins,mlP=mlA&&mlA.length?mlA[mlA.length-1]:document.referrer;if(/^https:\/\/(www\.)?tvnpartners\.com\.vn(\/|$)/.test(mlP||""))document.documentElement.classList.add("trong-web")}}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TVN Insight</title>
+<meta name="theme-color" content="#1F3864">
+<link rel="icon" href="../icon-192.png">
+<!-- cài như app (anh Vũ duyệt 12/11/2026): trang gốc chuyển ngay sang v2/ nên các thẻ này phải nằm ở đây thì "Thêm vào màn hình chính" mới ra app toàn màn hình -->
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TVN Insight">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap">
+<script>try{var t0=localStorage.getItem("tvn-theme");if(t0==="dark"||t0==="light")document.documentElement.setAttribute("data-theme",t0)}catch(e){}</script>
+<style>/* TVN Insight · bộ biến màu, chữ dùng chung với Hub và Vĩ mô (chốt 12/11/2026, thư i-20261112-c5ss, m-20261112-t33u, i-20261112-7tkq; màu GDP sáng/tối theo m-20261112-wro5).
+   Nguồn duy nhất: screens/tvn-tokens.css.txt trong bộ dựng; trang công khai https://jukytwo.github.io/bantin/tvn-tokens.css.
+   Đổi tên hay bỏ biến: gửi thư báo Vũ max trước một lượt. Chỉ khai báo biến, không đặt kiểu cho phần tử nào.
+   09/12/2026: thêm biến vai trò cho Insight, không biến cũ nào đổi. */
+:root{
+--bg:#F6F7FA;--surface:#FFFFFF;--ink:#16213A;--mute:#5B6579;--line:#DCE2EC;--navy:#1F3864;--gold:#C8992F;--chip:#EEF2F8;
+--up:#1E7A46;--dn:#B23A3A;
+--l0:#2E8B57;--l1:#C8992F;--l2:#D9822B;--l3:#C0392B;
+--c-c:#F59E0B;--c-g:#14B8A6;--c-i:#2F6FED;--c-nx:#F04E6E;--c-r:#A3B1C6;
+--chart-grid:#E3E8F0;--chart-axis:#9AA6BC;--note:#EDF1F7;
+--f:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+--r-card:14px;--r-tile:12px;--r-chip:16px;
+--navy-bg:#1F3864;--navy-deep:#16294A;--on-navy:#FFFFFF;--on-navy-mute:#AEB9CF;
+--gold-light:#E3C070;--gold-text:#876414;
+--up-bg:rgba(30,122,70,.12);--dn-bg:rgba(178,58,58,.12);--gold-bg:rgba(200,153,47,.14);
+--fz-1:11px;--fz-2:12px;--fz-3:13px;--fz-4:14px;--fz-5:15px;--fz-6:17px;--fz-7:19px;--fz-8:23px;--fz-9:28px;
+--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:14px;--sp-5:16px;--sp-6:28px;
+--r-ctl:10px;--r-pill:999px;--tap:44px;
+--f-doc:Lora,Georgia,"Times New Roman",serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#0E1524;--surface:#16203A;--ink:#E7ECF5;--mute:#9AA6BC;--line:#2A3757;--navy:#8FB0E8;--gold:#E2BE6A;--chip:#1D2A47;--up:#4CC38A;--dn:#F07070;
+--c-c:#FBBF24;--c-g:#2DD4BF;--c-i:#6E9BFF;--c-nx:#FB7190;--c-r:#64748B;
+--chart-grid:#1C2D50;--chart-axis:#3A4E78;--note:#192841;color-scheme:dark;
+--gold-text:#E2BE6A;--up-bg:rgba(76,195,138,.12);--dn-bg:rgba(240,112,112,.12);--gold-bg:rgba(226,190,106,.16);}}
+:root[data-theme="dark"]{
+--bg:#0E1524;--surface:#16203A;--ink:#E7ECF5;--mute:#9AA6BC;--line:#2A3757;--navy:#8FB0E8;--gold:#E2BE6A;--chip:#1D2A47;--up:#4CC38A;--dn:#F07070;
+--c-c:#FBBF24;--c-g:#2DD4BF;--c-i:#6E9BFF;--c-nx:#FB7190;--c-r:#64748B;
+--chart-grid:#1C2D50;--chart-axis:#3A4E78;--note:#192841;color-scheme:dark;
+--gold-text:#E2BE6A;--up-bg:rgba(76,195,138,.12);--dn-bg:rgba(240,112,112,.12);--gold-bg:rgba(226,190,106,.16);}
+</style>
+<style>
+/* TVN Insight · "Một app, một khung" (anh Vũ duyệt 27/10/2026). Khung (đầu trang, thanh 5 mục) luôn đứng yên; mọi nội dung hiện bên trong. */
+/* Màu chung (nền, chữ, viền, tăng giảm, vàng, chữ) lấy từ tvn-tokens.css, dùng chung với Hub, Vĩ mô (12/11/2026). Dưới đây chỉ là biến riêng của khung. */
+/* V22, V23 (09/12/2026, anh Vũ duyệt nền navy TVN): biến riêng trỏ về biến chuẩn của tvn-tokens.css; khung #1F3864, dải số và dải phiên #16294A. Giá trị sau dấu phẩy chỉ dùng khi tệp biến chung chưa có biến mới. */
+:root{--card:var(--surface);--brand:var(--navy-bg,#1F3864);--navy2:var(--navy-deep,#16294A);--strip:var(--navy-deep,#16294A);--gold2:var(--gold-light,#E3C070);--goldt:var(--gold-text,#876414);--warn:var(--gold-text,#876414);--cream:#FFFCF4;--creaml:#E6D3A3;--fs:var(--f-doc,Lora,Georgia,serif)}
+/* V42 (10/12/2026): cỡ chữ, bo góc, khoảng cách đúng bậc dùng biến chuẩn của tvn-tokens.css (--fz-*, --r-*, --sp-*, cùng giá trị px như trước);
+   cỡ lẻ (10,5; 11,5; 12,5; 14,5; 15,5; 16; 18 px) và ký hiệu (26, 17 px) giữ nguyên tới khi anh Vũ duyệt bảng quy đổi (kế hoạch mục 7, điểm 13).
+   Hai chỗ đổi theo token, nhìn thấy được: ô số .tile 10 → 12 px, chip 999 → 16 px */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--cream:#1B2540;--creaml:#5A4A22}}
+:root[data-theme=dark]{--cream:#1B2540;--creaml:#5A4A22}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:var(--fz-5);line-height:1.5;-webkit-text-size-adjust:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+#app{min-height:100vh}
+#rail{display:none}
+#top{position:sticky;top:0;z-index:50;height:calc(56px + env(safe-area-inset-top));padding:0 10px 0 14px;display:flex;align-items:center;gap:10px;background:var(--brand);color:var(--on-navy);padding-top:env(safe-area-inset-top)}
+#top .lg{flex:none;display:flex}#top .lg svg,#rail .brand svg{flex:none;display:block;stroke:none}#rail .brand svg{width:56.8px;height:44px}
+#back{flex:none;width:44px;height:44px;margin-left:-8px;border:0;background:none;color:var(--gold2);font-size:26px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#top .tt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.15}
+#top .tt h1{margin:0;font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}   /* V43 (10/12/2026): tên màn là h1 duy nhất của màn; cỡ, độ đậm như thẻ b cũ */
+#top .tt small{font-size:var(--fz-1);color:var(--on-navy-mute)}
+.pill{font-size:var(--fz-1);font-weight:600;color:var(--brand);background:var(--gold2);border-radius:var(--r-pill);padding:4px 9px;white-space:nowrap}
+.ib{width:44px;height:44px;border:0;border-radius:var(--r-ctl);background:transparent;color:#C9D4E8;cursor:pointer;font-size:17px;display:flex;align-items:center;justify-content:center}
+#tick{display:flex;gap:16px;padding:7px 14px;background:var(--strip);color:var(--on-navy);font-size:var(--fz-2);white-space:nowrap;overflow-x:auto;scrollbar-width:none;scroll-padding-inline:14px}
+#tick::-webkit-scrollbar{display:none}
+#tick span i{font-style:normal;color:#9FB0CC}
+#tick .r{color:#FF9B9B}#tick .g{color:#6FD49B}
+@media (min-width:480px) and (max-width:1023.98px){#tick{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);scroll-snap-type:x proximity;padding-right:28px}#tick>span{scroll-snap-align:start}}   /* 480–1023 px vẫn cuộn: mờ mép phải báo còn số, không dừng giữa chữ */
+@media (max-width:479.98px){#tick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 12px;overflow:visible;white-space:normal;padding:6px 14px 7px}#tick>span{min-width:0;overflow-wrap:anywhere}#tick>span:first-child{grid-column:1/-1;font-size:var(--fz-1)}#tick>span>span{white-space:nowrap}}   /* thư h-20261116-115211-dm (cách a): ở 375 px dải cuộn ngang dừng giữa chữ, khách tưởng lỗi */
+@media (max-width:479.98px){#tick .dai{display:none}}   /* V28 (anh Vũ duyệt 09/12/2026): điện thoại ẩn phần chú thích dài của ô, giữ số chính; chú thích đủ ở thẻ Nhịp phiên và trong title của ô */
+.live a{text-decoration:none}
+#main{padding:14px 14px calc(96px + env(safe-area-inset-bottom));max-width:1180px;margin:0 auto}
+#bnav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:repeat(5,1fr);background:var(--brand);border-top:1px solid rgba(227,192,112,.32);padding:4px 2px calc(6px + env(safe-area-inset-bottom))}
+#bnav button,#rail .nv{appearance:none;border:0;background:none;cursor:pointer;color:var(--on-navy-mute);font-weight:600}
+#bnav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:54px;font-size:var(--fz-1);white-space:nowrap;position:relative}   /* T2 thư h-20261116-103317-en: 11 px, "Khuyến nghị" một dòng ở 375 */
+#bnav svg,#rail svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#bnav button[aria-current=page],#rail .nv[aria-current=page]{color:var(--gold2)}
+#bnav button[aria-current=page]::before{content:"";position:absolute;top:-4px;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:var(--gold2)}
+.v{display:flex;flex-direction:column;gap:var(--sp-3)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:var(--sp-4)}
+.card.hi{background:var(--cream);border-color:var(--creaml)}
+.card.dk{background:var(--brand);border-color:var(--brand);color:var(--on-navy)}
+:root[data-theme=dark] .card.dk{border-color:var(--line)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .card.dk{border-color:var(--line)}}   /* V24: nền tối, thẻ đậm có viền (trước chỉ 1,14:1 với nền trang) */
+.lab{font-size:var(--fz-1);font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--goldt)}
+.dk .lab{color:var(--gold2)}
+h2.lab{margin:0}   /* V43: nhãn đứng đầu thẻ là tiêu đề thẻ (h2), hình như cũ */
+.ct{margin:0;font-size:var(--fz-5);font-weight:700}   /* V43, mục 2.7: tiêu đề thẻ hành động (Hỏi TVN, Phân tích theo yêu cầu); màu theo thẻ để đọc được cả trên thẻ đậm */
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mute{color:var(--mute)}
+.sm{font-size:var(--fz-2)}
+.go{font-size:var(--fz-3);font-weight:600;color:var(--brand);text-decoration:none;white-space:nowrap}
+:root[data-theme=dark] .go{color:var(--gold2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .go{color:var(--gold2)}}
+a.card{display:block;text-decoration:none;color:inherit}
+.hd{font-family:var(--fs);font-weight:700;line-height:1.35;font-size:var(--fz-6);margin:8px 0 0}
+.hd.hd1{font-size:var(--fz-8);margin:4px 0 0}   /* V43: tiêu đề bài ở màn đọc là h2 (h1 là tên màn) */
+.qi{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.5}
+.qi+.qi{margin-top:9px}
+.qi .e{flex:none;width:6px;height:6px;border-radius:50%;background:var(--gold);margin:8px 4px 0 2px}   /* V25: chấm vàng thay biểu tượng cảm xúc */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tile{background:var(--chip);border-radius:var(--r-tile);padding:8px 10px}
+.tile .t{font-size:var(--fz-1);color:var(--mute)}.tile .n{font-size:15.5px;font-weight:700}.tile .s{font-size:var(--fz-1);color:var(--mute)}
+.g3k .tile{display:flex;flex-direction:column}.g3k .tile .t{line-height:1.3;min-height:2.6em}.g3k .tile .n{margin-top:auto}   /* Khuyến nghị (soát 10/12/2026): nhãn giữ chỗ hai dòng, số dồn đáy ô để ba số cùng hàng, thẻ các mã cao bằng nhau */
+.big{font-size:var(--fz-9);font-weight:700;line-height:1.1}
+.up{color:var(--up)}.dn{color:var(--dn)}.wn{color:var(--warn)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:var(--chip);border-radius:var(--r-tile);padding:4px;position:sticky;top:calc(56px + env(safe-area-inset-top));z-index:20}
+.seg button,.seg a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;border:0;border-radius:9px;background:transparent;font-size:12.5px;font-weight:600;cursor:pointer;color:var(--ink);text-decoration:none;padding:0 4px}
+.seg [aria-current=page]{background:var(--brand);color:var(--on-navy)}   /* V43 (10/12/2026): tab cấp hai là liên kết #mục/mục-con, mục đang mở mang aria-current="page" */
+@media (max-width:420px){.seg button,.seg a{font-size:11.5px;padding:0 2px;white-space:nowrap}}   /* Thị trường có 5 tab từ 15/11/2026 (thêm Vĩ mô): giữ mỗi tab một dòng trên điện thoại */
+@media (max-width:420px){.seg{grid-auto-columns:auto}}   /* V48: nhãn "Ngành & bộ lọc" dài hơn: cột theo độ dài nhãn để 5 tab vẫn một dòng ở 360–420 px, không tràn ngang */
+@media (max-width:359.98px){.seg button,.seg a{white-space:normal;line-height:1.15}}   /* màn hẹp hơn 360 px: nhãn được xuống hai dòng thay vì tràn */
+/* nền tối: nút chính và mục đang chọn dùng nền vàng, vì nền xanh đậm chìm vào nền thẻ (12/11/2026); chip lọc đang bấm cũng vậy (V30, soát 10/12/2026) */
+:root[data-theme=dark] .btn.pr,:root[data-theme=dark] .seg [aria-current=page],:root[data-theme=dark] .chip[aria-pressed=true]{background:var(--gold2);border-color:var(--gold2);color:var(--brand)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.pr,:root:not([data-theme=light]) .seg [aria-current=page],:root:not([data-theme=light]) .chip[aria-pressed=true]{background:var(--gold2);border-color:var(--gold2);color:var(--brand)}}
+.gauge{position:relative;height:10px;border-radius:5px;background:var(--chip);margin-top:6px;overflow:hidden}
+.gauge i{position:absolute;top:0;bottom:0}
+.gauge b{position:absolute;top:-2px;bottom:-2px;left:50%;width:2px;background:var(--mute)}
+.bar{height:6px;border-radius:3px;background:var(--chip);overflow:hidden;margin-top:5px}.bar i{display:block;height:6px;border-radius:3px}
+.li{padding:8px 0;border-top:1px solid var(--line)}.li:first-of-type{border-top:0}h2.lab~div.li{border-top:1px solid var(--line)}   /* nhãn thẻ thành h2 (V-a11y) nên div.li đầu thành first-of-type: giữ vạch kẻ như khi nhãn còn là div */
+a.li{display:block;text-decoration:none}   /* V30 (soát 10/12/2026): bộ lọc Số cũ đặt lại style.display = "" nên dòng phải là khối nhờ CSS, không nhờ style ghi trong thẻ */
+ul.b{margin:0;padding-left:18px}ul.b li{margin:5px 0;font-size:var(--fz-4);line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;min-height:44px;font-size:12.5px;border:1px solid var(--line);border-radius:var(--r-chip);padding:6px 12px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--brand);color:var(--on-navy);border-color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:var(--r-ctl);border:1px solid var(--line);background:var(--card);font-weight:600;font-size:var(--fz-4);cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn.pr{background:var(--brand);border-color:var(--brand);color:var(--on-navy)}
+.btn.au{background:var(--gold);border-color:var(--gold);color:var(--navy-deep,#16294A)}   /* V23: chữ trên nút vàng 5,55:1 (#1F3864 chỉ khoảng 4,45) */
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.inp{flex:1;min-width:0;height:44px;border:1px solid var(--line);border-radius:var(--r-ctl);padding:0 12px;font:inherit;font-size:14.5px;background:var(--card);color:var(--ink)}
+.dk .inp{border:0;background:#fff;color:#16213A}
+@media (pointer:coarse){.inp{font-size:16px}}   /* V32 (anh Vũ duyệt 09/12/2026): ô nhập trên màn cảm ứng 16 px để iPhone không tự phóng to trang khi chạm; chữ nội dung không đổi */
+@media (max-width:479.98px){#ctf{flex-wrap:wrap}#ctf .btn{flex:1 0 100%}}   /* V32 (soát 10/12/2026): nút "Gửi yêu cầu" dài nên dưới 480 px nằm dưới ô nhập, ô nhập đủ rộng cho chữ gợi ý 16 px */
+.ask{margin-top:6px;min-height:44px;border:0;background:none;padding:0;font-size:var(--fz-3);font-weight:600;color:var(--brand);cursor:pointer;text-align:left}
+:root[data-theme=dark] .ask{color:var(--gold2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ask{color:var(--gold2)}}
+.tag{font-size:var(--fz-2);font-weight:700;border-radius:var(--r-pill);padding:3px 10px;white-space:nowrap}
+.tag.g{background:var(--up-bg);color:var(--up)}.tag.r{background:var(--dn-bg);color:var(--dn)}.tag.n{background:var(--chip);color:var(--mute)}.tag.w{background:var(--gold-bg);color:var(--gold-text)}
+details>summary{cursor:pointer;list-style:none;font-weight:600;font-size:var(--fz-4);min-height:44px;display:flex;align-items:center;justify-content:space-between}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"";flex:none;width:8px;height:8px;margin:0 6px 4px 0;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg)}details[open]>summary::after{transform:rotate(-135deg);margin:4px 6px 0 0}   /* V42 (10/12/2026): dấu mở, gập vẽ bằng viền CSS thay ký tự tam giác */
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.t{border-collapse:collapse;width:100%;font-size:var(--fz-3);font-variant-numeric:tabular-nums}
+table.t th,table.t td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.t th{font-size:11.5px;color:var(--mute);font-weight:600}
+table.t td:first-child,table.t th:first-child{text-align:left}
+.frm{width:100%;border:0;display:block;min-height:70vh;background:transparent;border-radius:var(--r-tile)}
+.foot{font-size:var(--fz-2);color:var(--mute);line-height:1.6;padding:18px 2px 0;border-top:1px solid var(--line);margin-top:6px}
+.foot b{color:var(--ink)}
+.foot .fl{display:flex;flex-wrap:wrap;align-items:center;column-gap:14px}
+.foot .fh{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:6px}
+.foot a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:2px}   /* V34 (soát 10/12/2026): vùng chạm 44 px là chính liên kết; bỏ ::after lấn 13 px vì khi hàng xuống dòng ở 360–375 px vùng chạm tên miền phủ lên số hotline */
+.skel{height:120px;border-radius:var(--r-card);background:linear-gradient(90deg,var(--chip),var(--card),var(--chip));background-size:200% 100%;animation:sk 1.2s infinite}
+@keyframes sk{to{background-position:-200% 0}}
+.err{padding:var(--sp-4);border-radius:var(--r-tile);background:var(--chip);font-size:var(--fz-4)}
+img.ch{width:100%;border-radius:var(--r-ctl);border:1px solid var(--line);background:#fff;margin-top:10px}
+.split{display:flex;flex-direction:column;gap:var(--sp-3)}
+.rr{display:flex;flex-direction:column;gap:var(--sp-3)}
+#tvnqa-b{display:none!important}
+.hdb{display:flex;align-items:center;gap:var(--sp-3);width:100%;min-height:54px;padding:0;border:0;background:none;cursor:pointer;text-align:left}
+.hdb img{flex:none;width:96px;height:54px;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--chip)}
+.hdb span{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.hdb b{font-size:14.5px}.hdb small{font-size:var(--fz-2);color:var(--mute);line-height:1.4}
+.hdb i{flex:none;width:44px;text-align:center;font-style:normal;font-size:18px;color:var(--goldt)}.hdb i svg{display:block;margin:0 auto}
+@media (min-width:1024px){
+  #app{display:grid;grid-template-columns:232px minmax(0,1fr)}
+  #rail{display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh;background:var(--brand);padding:18px 12px}
+  #rail .brand{display:flex;align-items:center;gap:var(--sp-3);padding:0 8px 18px;color:var(--on-navy)}
+  #rail .brand b{font-size:var(--fz-6)}#rail .brand small{display:block;font-size:var(--fz-1);color:var(--on-navy-mute)}
+  #rail .nv{display:flex;align-items:center;gap:var(--sp-3);min-height:46px;padding:0 14px;border-radius:var(--r-ctl);font-size:var(--fz-4);text-align:left}
+  #rail .nv[aria-current=page]{background:var(--navy2)}
+  #bnav{display:none}
+  #top .lg{display:none}
+  #main{padding:22px 28px 40px}
+  .split{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;align-items:start}
+  .split>.l{display:flex;flex-direction:column;gap:var(--sp-3);min-width:0}
+  .rr{position:sticky;top:120px}
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .rd{max-width:1040px}   /* T1 (16/11/2026): cột đọc 820 → 1040 px, bỏ khoảng trống bên phải ở khổ 1333 */
+  /* V12 (09/12/2026): dải số lưới 5 cột (kỳ của số + 4 ô), chú thích xuống dòng hai, không cuộn, không cắt chữ */
+  #tick{display:grid;grid-template-columns:max-content repeat(4,minmax(0,1fr));column-gap:20px;align-items:start;overflow:visible;white-space:normal;padding:7px 28px}
+  #tick>span{min-width:0}
+  #tick>span>span{display:block;font-size:var(--fz-1);line-height:1.35;overflow-wrap:break-word}
+  #sub.mac-dinh{display:none}   /* V28: thanh bên đã có tên "TVN Insight", đầu trang chỉ còn tên màn */
+}
+/* V33 (anh Vũ duyệt 09/12/2026): dưới 1024 px Kịch bản lên ngay sau Đọc nhanh; từ 1024 px Kịch bản đứng đầu cột phải */
+@media (max-width:1023.98px){.split>.l,.split>.rr{display:contents}.split>.l>*,.split>.rr>*{order:2}.split>.l>.card.hi{order:0}.split .kb{order:1}}
+/* V30: Số cũ lọc theo loại, nhóm theo tháng; câu kết luận một dòng */
+.ao{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:var(--fz-2,12px);color:var(--mute);margin-top:2px}
+details.thg>summary{border-top:1px solid var(--line)}
+details.thg:first-of-type>summary{border-top:0}
+/* V33: dòng tiêu đề bản tin cạnh nút Đọc bản tin, tối đa hai dòng */
+.bt1{flex:1 1 200px;min-width:0;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* Biểu đồ SVG theo màu nền (C3, 16/11/2026): màu lấy từ biến chung nên tự đổi sáng, tối */
+.chv{display:block;width:100%;height:auto;margin-top:8px;overflow:visible}
+.chv text{font:500 10.5px var(--f);fill:var(--mute)}
+.chv .ax{stroke:var(--chart-grid);stroke-width:1}
+.chv .ln{fill:none;stroke:var(--navy);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chv .ln2{fill:none;stroke:var(--gold-text);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chv .cl{fill:var(--chart-axis);opacity:.3}   /* V44: cột thanh khoản nhạt, thấp hơn (22% chiều cao vùng vẽ), không đè đường giá */
+.chv .mk{stroke-width:1.2;stroke-dasharray:4 3}
+.chl{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--mute);margin-top:4px}
+.chl i{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.src{font-size:11.5px;color:var(--mute);line-height:1.5;margin-top:8px}
+.live{display:flex;gap:8px;align-items:center;padding:5px 14px 6px;background:var(--strip);border-top:1px solid rgba(227,192,112,.32);color:var(--gold2);font-size:var(--fz-2);font-weight:600}
+.live a{color:var(--gold2);position:relative}
+.live a::after{content:"";position:absolute;left:-8px;right:-8px;top:-13px;bottom:-13px}   /* V24: vùng chạm 44 px, dải vẫn cao 30 px */
+
+.cols2{display:flex;flex-direction:column;gap:var(--sp-3)}
+#back[hidden]{display:none}
+#tick[hidden]{display:none}
+@media (min-width:700px){.cols2{display:block;column-count:2;column-gap:var(--sp-3)}.cols2>*{break-inside:avoid;margin:0 0 12px;width:100%;box-sizing:border-box}.cols2>a.card{display:block}}
+/* Báo tin mới (thư Vũ max h-20261114-190306-fm, 15/11/2026): nhãn Mới trên thẻ bản tin chưa xem, chấm đỏ ở mục Bản tin của thanh 5 mục */
+.tm-nhan{display:inline-flex;align-items:center;height:18px;padding:0 6px;margin-left:6px;border-radius:9px;background:#C62828;color:#fff;font-size:var(--fz-1);font-weight:600;line-height:1;white-space:nowrap;vertical-align:middle;text-transform:none;letter-spacing:0}
+.tmw{display:inline-flex;align-items:center;min-width:0}
+#bnav button.co-moi::after{content:"";position:absolute;top:7px;left:calc(50% + 7px);width:9px;height:9px;border-radius:50%;background:#C62828;box-shadow:0 0 0 2px var(--brand)}
+#rail .nv.co-moi span::after{content:"Mới";display:inline-flex;align-items:center;height:18px;padding:0 6px;margin-left:6px;border-radius:9px;background:#C62828;color:#fff;font-size:var(--fz-1);font-weight:600;line-height:1;vertical-align:middle}
+/* V24 (09/12/2026): viền tiêu điểm bàn phím; trên nền navy dùng vàng nhạt */
+:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+#top :focus-visible,#bnav :focus-visible,#rail :focus-visible,.dk :focus-visible,.live :focus-visible{outline-color:var(--gold-light,#E3C070)}
+/* GoldenKey (10/12/2026, DANH_GIA.md ý 1–4): dòng phụ "so mốc" của ô số; dòng "Khi:" của kịch bản, "Sai khi:" dưới Hành động; số trước, số sau và mục lục ở màn đọc.
+   Cỡ chữ, màu dùng biến sẵn có; dải số dưới 1024 px không hiện dòng so mốc (dải cuộn ngang hoặc lưới hai cột ở điện thoại, so mốc đủ ở ô Nhịp phiên) */
+.tile .mo{font-size:var(--fz-1);color:var(--mute);margin-top:2px;line-height:1.35;overflow-wrap:anywhere}
+#tick .mo{color:var(--on-navy-mute)}
+@media (max-width:1023.98px){#tick .mo{display:none}}
+.khi{font-size:var(--fz-2);color:var(--mute);line-height:1.45;margin-top:3px;overflow-wrap:anywhere}
+.sotr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3);margin-top:12px}
+.sotr a{display:block;min-width:0;text-decoration:none}.sotr .n2{grid-column:2}
+.sotr .hd{font-size:var(--fz-4);line-height:1.4;margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+@media (max-width:599.98px){.sotr{grid-template-columns:minmax(0,1fr)}.sotr .n2{grid-column:auto}}
+.mlb{margin-bottom:12px}.mlb .chips{margin-top:8px}.mlb .chip{min-width:0;overflow-wrap:anywhere;text-align:left}
+</style>
+<style>/*tvn-mot-logo*/html.trong-web #top .lg,html.trong-web #sub.mac-dinh{display:none!important}@media (min-width:1024px){html.trong-web #rail .brand svg,html.trong-web #rail .brand small{display:none}html.trong-web #rail .brand{padding:4px 12px 18px}html.trong-web #rail .brand b{font-size:20px;letter-spacing:.2px}html.trong-web #rail{box-shadow:inset -1px 0 0 rgba(200,153,47,.35)}}</style>
+</head>
+<body>
+<div id="app">
+  <aside id="rail" aria-label="Mục chính">
+    <div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 217" width="56.8" height="44" role="img" aria-label="TVN &amp; Partners"><g transform="translate(0,217) scale(1,-1)" fill="#C8992F"><path d="M144 206 c-22 -16 -25 -20 -28 -31 -2 -7 -3 -171 -1 -172 0 -1 3 -1 6 0 3 0 9 1 13 2 12 2 23 4 25 5 2 1 3 207 1 207 0 0 -7 -5 -16 -11z m-10 -109 c7 -11 7 -12 6 -14 -2 -2 -2 -2 -11 13 -6 10 -8 13 -6 13 3 1 5 0 11 -12z m21 12 c0 -1 -11 -20 -12 -20 -4 0 -2 8 5 18 2 2 5 3 7 2z"/><path d="M204 205 c-31 -22 -28 -12 -29 -111 0 -49 0 -80 1 -80 0 0 7 2 15 5 87 27 116 69 62 86 -9 2 -9 2 -4 -2 12 -9 11 -20 -3 -33 -6 -6 -22 -17 -24 -16 0 0 0 37 0 81 0 45 0 81 -1 81 0 1 -8 -5 -17 -11z m11 -105 c0 -9 0 -11 -4 -7 -4 4 -3 17 1 17 2 -1 3 -1 3 -10z m-15 -1 c16 -14 16 -14 14 -16 -2 -1 -2 -1 -7 3 -23 18 -25 20 -23 22 1 2 4 0 16 -9z m-14 0 c3 -2 3 -17 0 -17 -2 0 -3 1 -3 10 0 9 0 10 3 7z"/><path d="M84 152 c-30 -21 -29 -19 -29 -83 0 -52 2 -47 -12 -42 -23 7 -30 20 -16 35 5 6 2 5 -7 -2 -31 -24 -25 -47 14 -56 16 -3 51 -5 63 -3 l4 0 0 81 c0 52 -1 80 -1 81 -1 0 -8 -5 -16 -11z m-10 -43 c2 0 2 0 1 -3 -2 -3 -12 -3 -13 0 0 3 7 5 12 3z m20 -2 c0 -3 -3 -4 -10 -3 -2 0 -2 -2 -3 -12 0 -9 -1 -10 -3 -10 -2 0 -3 20 -1 23 4 5 16 7 17 2z"/></g></svg><div><b>TVN Insight</b><small>TVN &amp; Partners</small></div></div>
+    <div id="railnav"></div>
+  </aside>
+  <div id="col">
+    <header id="top">
+      <button id="back" type="button" aria-label="Quay lại" hidden>‹</button>
+      <span class="lg" id="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 217" width="41.3" height="32" role="img" aria-label="TVN &amp; Partners"><g transform="translate(0,217) scale(1,-1)" fill="#C8992F"><path d="M144 206 c-22 -16 -25 -20 -28 -31 -2 -7 -3 -171 -1 -172 0 -1 3 -1 6 0 3 0 9 1 13 2 12 2 23 4 25 5 2 1 3 207 1 207 0 0 -7 -5 -16 -11z m-10 -109 c7 -11 7 -12 6 -14 -2 -2 -2 -2 -11 13 -6 10 -8 13 -6 13 3 1 5 0 11 -12z m21 12 c0 -1 -11 -20 -12 -20 -4 0 -2 8 5 18 2 2 5 3 7 2z"/><path d="M204 205 c-31 -22 -28 -12 -29 -111 0 -49 0 -80 1 -80 0 0 7 2 15 5 87 27 116 69 62 86 -9 2 -9 2 -4 -2 12 -9 11 -20 -3 -33 -6 -6 -22 -17 -24 -16 0 0 0 37 0 81 0 45 0 81 -1 81 0 1 -8 -5 -17 -11z m11 -105 c0 -9 0 -11 -4 -7 -4 4 -3 17 1 17 2 -1 3 -1 3 -10z m-15 -1 c16 -14 16 -14 14 -16 -2 -1 -2 -1 -7 3 -23 18 -25 20 -23 22 1 2 4 0 16 -9z m-14 0 c3 -2 3 -17 0 -17 -2 0 -3 1 -3 10 0 9 0 10 3 7z"/><path d="M84 152 c-30 -21 -29 -19 -29 -83 0 -52 2 -47 -12 -42 -23 7 -30 20 -16 35 5 6 2 5 -7 -2 -31 -24 -25 -47 14 -56 16 -3 51 -5 63 -3 l4 0 0 81 c0 52 -1 80 -1 81 -1 0 -8 -5 -16 -11z m-10 -43 c2 0 2 0 1 -3 -2 -3 -12 -3 -13 0 0 3 7 5 12 3z m20 -2 c0 -3 -3 -4 -10 -3 -2 0 -2 -2 -3 -12 0 -9 -1 -10 -3 -10 -2 0 -3 20 -1 23 4 5 16 7 17 2z"/></g></svg></span>
+      <div class="tt"><h1 id="ttl">Hôm nay</h1><small id="sub" class="mac-dinh">TVN Insight</small></div>
+      <span class="pill" id="upd" hidden></span>
+      <button class="ib" id="thm" type="button" aria-label="Đổi giao diện sáng, tối"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+    </header>
+    <div id="tick" aria-label="Chỉ số chính"></div>
+    <main id="main"><div class="skel"></div></main>
+  </div>
+  <nav id="bnav" aria-label="Mục chính"></nav>
+</div>
+<script>
+/* tin-moi BAT DAU v1 */
+// Báo tin mới trên web TVN (việc 4b, anh Vũ duyệt 14/11/2026 "Làm cả hai lớp"; thiết kế ~/.claude/ban-giao-phien/20261114-1700_thong-bao-thiet-ke.md).
+// Tệp gốc: C:\hermes\tools\tin-moi\tin-moi.js; chép nguyên văn vào từng web giữa hai dòng đánh dấu, kiểm bằng tools\tin-moi\kiem.py.
+// Nhớ mã tin đã xem trong localStorage "tvn_tin_moi" (mỗi web một nguồn nên một kho riêng); kho bị chặn thì nhớ trong bộ nhớ.
+// Lần đầu thấy một mục: coi mọi tin hiện có là đã xem (không báo tràn).
+const TinMoi = (() => {
+  const KHOA = 'tvn_tin_moi', TOI_DA = 60;
+  let kho = {v: 1, muc: {}}, web = '', goc = document.title;
+  const chua = {}, phan = {}, hien = {};
+  const doc = () => { try { const x = JSON.parse(localStorage.getItem(KHOA) || 'null'); if (x && x.v === 1 && x.muc) kho = x; } catch (e) { } };
+  const ghi = () => { try { localStorage.setItem(KHOA, JSON.stringify(kho)); } catch (e) { } };
+  const dem = () => Object.values(chua).reduce((a, b) => a + b, 0);
+  function veTieuDe() {
+    const n = dem();
+    document.title = (n ? '(' + Math.min(n, 99) + ') ' : '') + goc;
+    try {
+      const r = document.referrer || '', o = (r.match(/^https:\/\/(www\.)?tvnpartners\.com\.vn/) || [])[0];
+      if (window.top !== window && o) parent.postMessage({tvn: 'tin_moi', web, n}, o);
+    } catch (e) { }
+  }
+  function ve(muc) {
+    const p = phan[muc]; if (!p || !p.el) return;
+    const n = chua[muc] || 0;
+    if (p.kieu === 'nhan') {
+      let s = p.el.querySelector(':scope > .tm-nhan');
+      if (n && !s) { s = document.createElement('span'); s.className = 'tm-nhan'; s.textContent = 'Mới'; s.setAttribute('aria-label', 'có tin mới'); p.el.appendChild(s); }
+      if (!n && s) s.remove();
+    } else p.el.classList.toggle('co-moi', !!n);
+  }
+  return {
+    khai(ten) { web = ten; goc = document.title.replace(/^\(\d+\) /, ''); doc(); },
+    // ds_ma: mảng mã các tin đang có; trả số tin chưa xem của mục
+    bao(muc, ds_ma, el, kieu) {
+      ds_ma = (ds_ma || []).map(String); hien[muc] = ds_ma;
+      if (el) phan[muc] = {el, kieu: kieu || 'cham'};
+      const da = kho.muc[muc];
+      if (!da) { kho.muc[muc] = ds_ma.slice(-TOI_DA); ghi(); chua[muc] = 0; }
+      else chua[muc] = ds_ma.filter(m => !da.includes(m)).length;
+      ve(muc); veTieuDe();
+      return chua[muc];
+    },
+    moi(muc, ds_ma) { const da = kho.muc[muc]; return da ? (ds_ma || []).map(String).filter(m => !da.includes(m)) : []; },
+    // người dùng vừa mở mục: mọi tin đang có (lần bao() gần nhất, hoặc ds_ma truyền vào) là đã xem
+    daXem(muc, ds_ma) {
+      if (!ds_ma && !hien[muc]) return; // chưa bao() lần nào (mở mục trước khi số về): chưa biết tin nào, không ghi kho rỗng
+      const cu = kho.muc[muc] || [], them = (ds_ma || hien[muc] || []).map(String);
+      kho.muc[muc] = [...cu.filter(m => !them.includes(m)), ...them].slice(-TOI_DA);
+      chua[muc] = 0; ghi(); ve(muc); veTieuDe();
+    },
+    dem
+  };
+})();
+/* tin-moi HET */
+</script>
+<script>
+(function () {
+  "use strict";
+  var NAV = [
+    ["homnay", "Hôm nay", "M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"],
+    ["thitruong", "Thị trường", "M4 19V9M10 19V5M16 19v-7M22 19H2"],
+    ["bantin", "Bản tin", "M5 4h11l3 3v13H5zM8 9h8M8 13h8M8 17h5"],
+    ["hoi", "Hỏi TVN", "M4 5h16v11H9l-5 4zM8 9h8M8 12h5"],   /* nhãn thanh mục rút gọn 12/11/2026 (trước xuống hai dòng trên điện thoại); 15/11/2026 tiêu đề màn đổi theo thành "Hỏi TVN" (thư Vũ max h-20261115-125227-da) */
+    ["khuyennghi", "Khuyến nghị", "M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"]
+  ];
+  /* V25 (09/12/2026): biểu tượng nút cùng kiểu nét với thanh mục, thay biểu tượng cảm xúc */
+  var IC = {
+    nghe: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13.5" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="13.5" width="4.5" height="7" rx="1.6"/></svg>',
+    clip: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M8 5.5v13l10.5-6.5z"/></svg>'
+  };
+  var ED = { sang: "Bản tin sáng", phien: "Chốt phiên", tuan: "Chốt tuần" };
+  var HUB = "/tvn-hub/";
+  var TGEMB = "/tvn-hub/thegioi/?embed=1&theme=";   /* trang Thế giới của Vũ max, chế độ embed=1 (14/11/2026 anh Vũ: mở trong khung như các mục khác; trước mở thẳng theo thư x8) */
+  var main = document.getElementById("main");
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- tiện ích ---------- */
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function rich(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }
+  function plain(s) { return String(s || "").replace(/\*\*/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim(); }
+  function num(x, d) { x = +x; if (!isFinite(x)) return "–"; return x.toLocaleString("vi-VN", { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); }
+  /* V11 (kế hoạch giao diện 09/12/2026): dấu, màu lấy theo chuỗi đã làm tròn; số ra "0,0" thì không dấu, không màu.
+     Làm tròn giữ cách của toLocaleString (đối xứng: −11,15 ra −11,2 như +11,15 ra +11,2), không dùng Math.round vì nó kéo số âm ở điểm giữa về phía 0 */
+  function sg(x, d) { x = +x; if (!isFinite(x)) return "–"; var s = num(Math.abs(x), d || 0); return (/[1-9]/.test(s) ? (x > 0 ? "+" : "−") : "") + s; }
+  function cls(x, d) { x = +x; if (!isFinite(x)) return ""; if (d != null && !/[1-9]/.test(num(Math.abs(x), d))) return ""; return x > 0 ? "up" : x < 0 ? "dn" : ""; }
+  /* màu ô số theo cờ g/r; ô dạng "173/352" mà tỷ lệ in ra trái chiều cờ và chú thích chưa ghi "dưới N" thì in màu mực (cờ đúng quy tắc trên/dưới giá bình quân, thiếu ở chú thích) */
+  function kCls(k) { var c = k[3] === "r" ? "dn" : k[3] === "g" ? "up" : "", m = /^(\d+)\s*\/\s*(\d+)$/.exec(String(k[1] || "").trim()); if (m && +m[2] > 0 && !/dưới\s+\d/i.test(k[2] || "")) { var tl = +m[1] / +m[2]; if ((c === "up" && tl < 0.5) || (c === "dn" && tl > 0.5)) c = ""; } return c; }
+  /* dấu trừ U+2212 trước chữ số; khoảng "50-55%", "1.630 - 1.655 điểm" giữ gạch nối */
+  function tru(s) { return String(s == null ? "" : s).replace(/(^|[\s(,·])-(?=\d)/g, "$1−"); }
+  /* nhãn khuyến nghị sang màu (mục 2.7): Mua mới, Tăng tỷ trọng xanh; Nắm giữ, Đứng ngoài, Chờ mua, Bỏ khỏi danh mục xám; Giảm tỷ trọng, Bán, Cắt lỗ đỏ */
+  function tagCls(a) { a = String(a || "").toLowerCase(); return /chờ mua/.test(a) ? "n" : /mua|tăng tỷ trọng/.test(a) ? "g" : /bán|giảm tỷ trọng|cắt lỗ/.test(a) ? "r" : "n"; }
+  /* V9: giá mục tiêu, cắt lỗ có nghĩa (bỏ "—", "không áp dụng") */
+  function coGia(v) { v = String(v == null ? "" : v).trim(); return !!v && !/^(—|–|-|không áp dụng|n\/a)$/i.test(v); }
+  function dmy(iso) { var p = String(iso || "").slice(0, 10).split("-"); return p.length === 3 ? p[2] + "/" + p[1] : String(iso || ""); }
+  function hm(iso) { return String(iso || "").slice(11, 16); }
+  function zone(v) { return v <= -50 ? "Rất sợ" : v <= -15 ? "Lo ngại" : v < 15 ? "Bình thường" : v < 50 ? "Lạc quan" : "Hưng phấn"; }
+  function zcls(v) { return v <= -15 ? "wn" : v >= 15 ? "up" : ""; }
+  function cap(t) { t = String(t || "").trim(); return t.charAt(0).toUpperCase() + t.slice(1); }
+  function cut(t, n) { t = plain(t); if (t.length <= n) return t; t = t.slice(0, n); return t.replace(/\s+\S*$/, "") + "…"; }
+  var RX_CAU = /[.!?]\s(?=[A-ZĐÂĂÊÔƠƯÁÀẢÃẠ0-9])/;   /* ranh giới câu; không dùng lookbehind vì Safari trước 16.4 không đọc được, hỏng cả trang */
+  function cau(t) { t = plain(t); var o = [], m; while ((m = RX_CAU.exec(t))) { o.push(t.slice(0, m.index + 1)); t = t.slice(m.index + 2); } if (t) o.push(t); return o; }
+  function first(t) { return cau(t)[0] || ""; }
+  /* kết luận đọc trong một hơi, giữ vế hành động sau "vì vậy/nên" (anh Vũ duyệt 26/10/2026) */
+  function concl(j) {
+    var kn = edTruong(j, "ket_luan_ngan"); kn = typeof kn === "string" ? plain(kn).replace(/[,;:\s]+$/, "") : "";   /* V53: câu ngắn bộ sinh ghi sẵn (không quá 220 ký tự) đọc trước */
+    if (kn && kn.length <= 220) return cap(kn).replace(/([^.…!?])$/, "$1.");
+    var t = first(j.key || j.headline || "").replace(/^[^:]{0,70}(kết luận|takeaway|conclusion)[^:]{0,70}:\s*/i, "").trim();
+    t = t.replace(/[,;:\s]+$/, ""); if (!t) return "";   /* soát Fable 10/12: số cũ thiếu key, headline thì không in dấu chấm trơ */
+    t = cap(t).replace(/\.?$/, ".");
+    /* V2 (09/12/2026): giới hạn 220 ký tự; cắt ở ranh giới vế (ưu tiên "; "), không cắt ngay sau chữ số, dấu %, chữ "tỷ"; không kết bằng liên từ */
+    var LIM = 220; if (t.length <= LIM) return t;
+    var m = /[;,]\s*((?:vì vậy|do đó|nên)\s+.+)$/i.exec(t), tail = m && m[1].length <= 90 ? m[1] : "", head = tail ? t.slice(0, m.index) : t, lim = tail ? Math.max(60, LIM - 10 - tail.length) : LIM - 20;
+    if (head.length > lim) {
+      var xau = /(?:[\d%(]|điểm %|\btỷ|\btỷ đồng)$/, tim = function (ds) { var best = -1; ds.forEach(function (sp) { var k = head.lastIndexOf(sp, lim); while (k >= 40 && xau.test(head.slice(0, k))) k = head.lastIndexOf(sp, k - 1); if (k >= 40 && k > best) best = k; }); return best; };
+      var k = tim(["; "]); if (k < 100) { var k2 = tim([", ", " và ", " nhưng "]); if (k2 > k) k = k2; }
+      head = k > 0 ? head.slice(0, k) : cut(head, lim).replace(/…$/, "").replace(/\s+(?:và|nhưng|vì|còn|nên|khi|là|của|với|trong|ở|từ|do)$/i, "");
+    }
+    head = head.replace(/[,;:\s.]+$/, "");
+    return tail ? head + "; " + tail.replace(/\.?$/, ".") : head + "…";
+  }
+  /* V45 (10/12/2026): câu rút gọn bỏ "Vì/Do/Nhờ" đứng đầu ở cả ba nhánh (vế trước dấu hai chấm, vế trước dấu chấm phẩy, câu cắt 140 ký tự) để không còn vế nguyên nhân treo;
+     giữ "Do đó", "Vì vậy", "Nhờ đó" (từ nối, không phải vế nguyên nhân) */
+  function clause(t) { t = plain(t); var bo = function (x) { return x.replace(/^(?:vì|do|nhờ)\s+(?!(?:đó|vậy)(?:[\s,.;:]|$))/i, ""); }, m = /:(?!\d)/.exec(t), i = m ? m.index : -1; if (i > 8 && i < 90) return cap(bo(t.slice(0, i))) + "."; var sc = t.indexOf(";"); if (sc > 40 && sc <= 140) return cap(bo(t.slice(0, sc))) + "."; return cap(cut(bo(t), 140)); }
+  function bust() { return "?t=" + Math.floor(Date.now() / 60000); }
+
+  /* ---------- đánh giá bố cục 16/11/2026 (thư Vũ max h-20261116-103317-en, anh Vũ duyệt C1–T4) ---------- */
+  var TVN_TRADING = "https://tvnpartners.com.vn/tvn-trading-live/";   /* V1 (anh Vũ chốt 16/11/2026 11:40, thư h-20261116-115211-dm): trang khóa theo gói thành viên nên chữ trung tính, không hứa miễn phí; mở tab mới vì khung nằm trong trang ban-tin-live. Để trống thì chỉ hiện chữ */
+  /* V46 (10/12/2026): ngày nghỉ giao dịch rơi vào thứ Hai đến thứ Sáu, dạng "yyyy-mm-dd", nhập theo thông báo lịch nghỉ lễ của HOSE mỗi năm
+     (không tự điền; năm 2027 chờ thông báo chính thức). Để rỗng thì dải "Phiên đang diễn ra" chỉ bỏ thứ Bảy, Chủ Nhật như trước */
+  var NGHI = [];
+  function vnNow() { var d = new Date(Date.now() + 7 * 36e5); return { iso: d.toISOString().slice(0, 10), h: d.getUTCHours() + d.getUTCMinutes() / 60, wd: d.getUTCDay() }; }
+  /* tuần La bàn chưa có số chính thức: tuần kết thúc sau hôm nay, hoặc thứ Sáu đó trước lượt chiều (C3b, thư h-20261116-115211-dm) */
+  function tuanTam(w) { if (!w) return false; if (w.tam_tinh === true || /tạm/i.test(w.loai || "")) return true; var t = vnNow(), s = String(w.tuan || w || "").slice(0, 10); return s > t.iso || (s === t.iso && t.h < 18); }
+  /* La bàn (thư h-20261116-123626-v7, 16/11/2026): đọc cờ toan_canh_mobile.la_ban.tam_tinh (true/false) hoặc la_ban.loai ("tam_tinh" | "chinh_thuc") trước;
+     cờ áp cho tuần tuan_ket_thuc (tuần cuối của sau_tuan), các tuần trước là số chính thức. Chỉ dùng mốc giờ (tuanTam) khi thiếu khóa */
+  function laCo(O) { if (!O) return null; if (O.tam_tinh === true || O.tam_tinh === false) return O.tam_tinh; var l = String(O.loai || ""); return /^tam_tinh$|tạm/i.test(l) ? true : /^chinh_thuc$|chính thức/i.test(l) ? false : null; }
+  function laTam(X, w) { var s = String(w && w.tuan || w || "").slice(0, 10), t = X && X.tuan ? String(X.tuan).slice(0, 10) : ""; if (X && X.tt != null && t && s) return s === t ? X.tt : s > t; return tuanTam(w && w.tuan ? w : { tuan: s }); }
+  /* V31 (09/12/2026): "đến 11/12, tạm tính", hết ngoặc lồng ngoặc và hết kiểu ghi một ngày chưa tới mà không có chữ "đến" */
+  function tuanNhan(iso, X) { return "đến " + dmy(iso) + (laTam(X, iso) ? ", tạm tính" : ""); }
+  var MOT = '<span class="sm mute" style="font-weight:400">/100</span>';   /* V31: thang đo cạnh số của các thước −100…+100 */
+  function wday(iso) { var p = String(iso || "").slice(0, 10).split("-"); return p.length === 3 ? new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay() : -1; }
+  /* nhãn ngày của số đo theo ngày: ngày nghỉ thì "đến CN 15/11", ngày thường "phiên 13/11" (C2, T4) */
+  function ngayNhan(iso, tienTo) { var w = wday(iso); return w === 0 ? "đến CN " + dmy(iso) : w === 6 ? "đến T7 " + dmy(iso) : (tienTo || "phiên") + " " + dmy(iso); }
+  /* V31 (anh Vũ chốt 09/12/2026): thước giọng báo chí, diễn đàn, chính sách (radar.dong_ho) gọi "Đồng hồ tâm lý TVN" như bản tin và ô Hỏi TVN,
+     nhãn vùng theo zone() (Rất sợ, Lo ngại, Bình thường, Lạc quan, Hưng phấn); thước của La bàn luôn gọi đủ "Tâm lý La bàn" (hai thước, hai tên như C2) */
+  /* ghi chú cách tính trong ngoặc ("tạm tính lúc 15:22", "TVN cộng từ 431 mã") gom ra dòng nguồn mờ cuối khối (T4).
+     V8 (09/12/2026): chỉ gỡ vế ghi chú; vế số so sánh cùng ngoặc ("cuối phiên 08/12 chỉ 25,9%", "điều chỉnh từ 1.837,8 tạm tính") ở lại câu */
+  var RX_NB = /\s*\(([^()]*)\)/g, RX_GHI = /tạm tính|TVN cộng|TVN tự tính|gồm thỏa thuận|ước tính|lúc \d{1,2}:\d\d/i;
+  /* V8 (soát 09/12/2026): vế chỉ là ghi chú khi bỏ từ khóa ghi chú và giờ ("lúc 11:30", "đến 11:30") thì không còn chữ số; vế còn chữ số
+     ("lúc 11:30 chỉ 2/30", "tổng 13.587,7 tỷ gồm thỏa thuận", "+0,95% lúc 15:40 giờ Hồng Kông") là số so sánh, giữ trong ngoặc tại chỗ.
+     Giờ kèm múi ("15:40 giờ Hồng Kông", "17:30 ET") là giờ của số thế giới, không coi là giờ ghi chú */
+  var RX_BO_GHI = /TVN cộng(?:\s+từ\s+\d+\s+mã)?|TVN tự tính|tạm tính|gồm thỏa thuận|ước tính|(?:lúc|đến)\s+\d{1,2}:\d\d(?!\s*(?:giờ|ET))/gi;
+  function laVeGhi(v) { return RX_GHI.test(v) && !/\d/.test(v.replace(RX_BO_GHI, " ")); }
+  function tach(s, ghi) {
+    return String(s || "").replace(RX_NB, function (m, x) {
+      if (!RX_GHI.test(x)) return m;
+      var giu = [], bo = 0;
+      x.split(/\s*[;,]\s+/).forEach(function (v) {
+        v = v.replace(/\s+/g, " ").trim(); if (!v) return;
+        if (laVeGhi(v)) { bo++; if (ghi && ghi.indexOf(v) < 0) ghi.push(v); } else giu.push(v);
+      });
+      if (!bo) return m;   /* không gỡ vế nào thì giữ nguyên ngoặc, cả dấu phẩy gốc */
+      return giu.length ? " (" + giu.join("; ") + ")" : "";
+    });
+  }
+  /* dòng nguồn gọn: giờ gom một lần ("số tạm tính lúc 11:30"), các vế khác không lặp. Chỉ gom giờ của vế "tạm tính lúc hh:mm",
+     "TVN tự tính lúc hh:mm" hoặc "lúc hh:mm" đứng riêng; vế còn một chữ sau khi cắt giờ ("lấy lúc 15:26") thì bỏ chữ đó; vế dài khác giữ nguyên cả giờ */
+  function ghiGon(ghi) {
+    var gio = [], tam = false, con = [];
+    var them = function (v) { if (v && con.indexOf(v) < 0) con.push(v); };
+    ghi.forEach(function (v) {
+      v = String(v).replace(/^số\s+/i, "").trim();
+      var m = /^(.*?)\s*(?:đến|lúc)\s+(\d{1,2}:\d\d)$/i.exec(v), dau = m ? m[1].trim() : null;
+      if (m && (dau === "" || /^(?:tạm tính|TVN tự tính)$/i.test(dau) || !/\s/.test(dau))) {
+        if (gio.indexOf(m[2]) < 0) gio.push(m[2]);
+        if (/^tạm tính$/i.test(dau)) tam = true; else if (/^TVN tự tính$/i.test(dau)) them(dau);
+        return;
+      }
+      if (/^tạm tính$/i.test(v)) { tam = true; return; }
+      them(v);
+    });
+    return (gio.length ? [(tam ? "số tạm tính lúc " : "số lúc ") + gio.join(", ")] : tam ? ["số tạm tính"] : []).concat(con);
+  }
+  /* câu Tóm tắt rút còn vế đầu, dưới 25 từ (C3d) */
+  /* V45 (10/12/2026): cắt ở ranh giới vế gần nhất (", ", "; ", " vì ", " nên ", " nhưng ") khi vế đó quá nửa câu; không để ngoặc mở chưa đóng, không kết bằng dấu câu treo */
+  function ngan(s, n) {
+    var t = plain(tach(s)); n = n || 25;
+    var m = /^(.{25,}?)(?::\s|;\s)/.exec(t); if (m) t = m[1].replace(/^(?:vì|do|nhờ)\s+/i, "");
+    var w = t.split(/\s+/);
+    if (w.length > n) {
+      t = w.slice(0, n).join(" ");
+      var k = Math.max(t.lastIndexOf(", "), t.lastIndexOf("; "), t.lastIndexOf(" vì "), t.lastIndexOf(" nên "), t.lastIndexOf(" nhưng "));
+      if (k > t.length * 0.5) t = t.slice(0, k);
+      var mo = t.lastIndexOf("("); if (mo >= 0 && t.indexOf(")", mo) < 0) t = t.slice(0, mo);
+      t = t.replace(/[,;:\s]+$/, "") + "…";
+    }
+    return cap(t).replace(/([^.…])$/, "$1.");
+  }
+  /* toan_canh_mobile.json (Vũ max): số chốt phiên và La bàn chính thức */
+  function TCJ() { return J(HUB + "data/toan_canh_mobile.json"); }
+  /* V47 (10/12/2026): dm.json (khoảng 500 KB) chỉ cần cho biểu đồ VN-Index khi Toàn cảnh thiếu chuỗi vni (xem vniSeries); J() nhớ theo đường dẫn nên gọi TCJ() lần nữa không tải thêm. Màn Khuyến nghị vẫn tải dm.json như cũ */
+  function DMV() { return TCJ().then(function (tc) { return tc && tc.vni && tc.vni.length > 1 ? null : J("dm.json"); }); }
+  /* La bàn: số chính thức của Vũ max (toan_canh_mobile.la_ban, cùng bản Hub, Toàn cảnh) đè lên la_ban.json của Kho, để một tuần chỉ có một bộ số (C2) */
+  function laBan(TC, LBf) {
+    var O = TC && TC.la_ban, F = LBf && (LBf.latest || LBf.chinh_thuc), X;
+    if (!O || O.da == null) X = F ? { da: F.da_thi_truong && F.da_thi_truong.diem, da_tt: F.da_thi_truong && F.da_thi_truong.trang_thai, tl: F.tam_ly && F.tam_ly.diem, tl_muc: F.tam_ly && F.tam_ly.muc, tuan: F.tuan_ket_thuc, kl: F.ket_luan, hist: F.sau_tuan || [], F: F, tt: laCo(F) } : null;
+    else {   /* V6 (09/12/2026): Kho cùng tuần mà lệch Hub quá 3 điểm ở đà hoặc tâm lý thì không dùng phần của Kho (tín hiệu, mốc đáy) trên cùng màn */
+      var Fw = F && F.tuan_ket_thuc === O.tuan_ket_thuc ? F : null, cach = function (a, b) { return a != null && b != null ? Math.abs(a - b) : 0; };
+      var lech = !!Fw && (cach(Fw.tam_ly && Fw.tam_ly.diem, O.tam_ly) > 3 || cach(Fw.da_thi_truong && Fw.da_thi_truong.diem, O.da) > 3);
+      if (lech && window.console) console.warn("TVN: La bàn tuần " + O.tuan_ket_thuc + " lệch giữa Hub và Kho");
+      X = { da: O.da, da_tt: O.da_tt, tl: O.tam_ly, tl_muc: O.tam_ly_muc, tuan: O.tuan_ket_thuc, kl: O.ket_luan, hist: O.sau_tuan || [], F: lech ? null : Fw, tt: laCo(O), lech: lech };
+    }
+    if (X) X.ghi = laGhi([O, LBf && LBf.chinh_thuc, LBf && LBf.latest, LBf], X.tuan);
+    return X;
+  }
+  /* La bàn ghi_chu (thư Vũ max h-20261123-202703-93, Team trả lời i-20261123-lb7g): bản chính thức của tuần có thứ Sáu nghỉ có trường cấp đầu ghi_chu
+     ("Thứ Sáu ... nghỉ giao dịch; bản chính thức dựng từ phiên ..."). Tùy chọn: chỉ lấy khi chuỗi không rỗng và bản đó cùng tuần đang hiện; tuần thường không có thì không hiện gì */
+  function laGhi(ds, tuan) {
+    var t = String(tuan || "").slice(0, 10);
+    for (var i = 0; i < ds.length; i++) { var o = ds[i], g = o && typeof o.ghi_chu === "string" ? o.ghi_chu.trim() : ""; if (g && (!t || !o.tuan_ket_thuc || String(o.tuan_ket_thuc).slice(0, 10) === t)) return g; }
+    return "";
+  }
+  /* chuỗi VN-Index 20 phiên: toan_canh_mobile.vni đọc theo vni_cot ["ngay","dong_cua","gt_tong_ty"] (thư h-20261116-115211-dm). gt_tong_ty là GTGD HOSE GỒM thỏa thuận, không phải khớp;
+     số khớp chỉ có cho phiên mới nhất (market.gt_khop_ty cùng ngày). Khóa vni có sau lượt toan_canh khoảng 17:0x; chưa có thì lấy đường chỉ số của dm.json, quy về điểm theo giá đóng cửa toan_canh cùng ngày */
+  function vniSeries(TC, DM) {
+    var v = TC && TC.vni, cot = (TC && TC.vni_cot) || ["ngay", "dong_cua", "gt_tong_ty"], iN = cot.indexOf("ngay"), iC = cot.indexOf("dong_cua"), iG = cot.indexOf("gt_tong_ty");
+    if (iN < 0) iN = 0; if (iC < 0) iC = 1;
+    if (v && v.length > 1) {
+      var o = v.slice(-20).map(function (r) { return { d: String(r[iN]).slice(0, 10), c: +r[iC], g: iG < 0 || r[iG] == null ? null : +r[iG], k: null }; }), z = o[o.length - 1], M = TC.market;
+      if (M && M.gt_khop_ty != null && TC.ngay === z.d) z.k = +M.gt_khop_ty;
+      return o;
+    }
+    var ch = DM && DM.chart, K = TC && TC.market;
+    if (!ch || !ch.days || !ch.vni || !K || K.vnindex == null) return null;
+    var i = ch.days.indexOf(TC.ngay); if (i < 0) return null;
+    var f = K.vnindex / ch.vni[i];
+    return ch.days.slice(0, i + 1).map(function (d, j) { return { d: d, c: ch.vni[j] * f, g: null, k: null }; }).slice(-20);
+  }
+  /* hai ngưỡng hành động trong câu kết luận của bản tin ("dưới 1.730 điểm", "trên 1.756 điểm") */
+  function mocKey(t) { var o = [], re = /(dưới|trên)\s+(\d\.\d{3}(?:,\d+)?)\s*điểm/g, m; t = plain(t); while ((m = re.exec(t))) { var y = +m[2].replace(/\./g, "").replace(",", "."); if (!o.some(function (x) { return x.y === y; })) o.push({ y: y, up: m[1] === "trên" }); } return o.slice(0, 2); }
+  /* câu hành động ngắn: "Giữ 30% cổ phiếu · trên 1.700 lên 35% · dưới 1.640 về 25%" (V1, 09/12/2026: khớp cả "Giữ 30% cổ phiếu", "lên ... khi trên", "về ... nếu dưới") */
+  function hanhDong(t) {
+    t = plain(t);
+    var g = /giữ\s+(?:tỷ trọng\s+)?(?:cổ phiếu\s+)?(\d+\s*[-–]\s*\d+%|\d+%)/i.exec(t),
+      len = /(?:nâng|trở lại|lên)\s+(?:lên\s+)?(\d+\s*[-–]\s*\d+%|\d+%)[^.;,]*?trên\s+(\d\.\d{3}(?:,\d+)?)\s*điểm/i.exec(t),
+      ve = /(?:hạ|về)\s+(?:tiếp\s+)?(?:về\s+)?(\d+\s*[-–]\s*\d+%|\d+%)[^.;,]*?dưới\s+(\d\.\d{3}(?:,\d+)?)\s*điểm/i.exec(t);
+    if (!g) return "";
+    var gon = function (s) { return s.replace(/\s*[-–]\s*/, "–"); };
+    return "Giữ " + gon(g[1]) + " cổ phiếu" + (len ? " · trên " + len[2] + " lên " + gon(len[1]) : "") + (ve ? " · dưới " + ve[2] + " về " + gon(ve[1]) : "");
+  }  /* V53 (10/12/2026): trường có cấu trúc bộ sinh ghi sẵn (chỉ THÊM trường): có thì đọc trước, không có thì tách chữ như cũ (V1, V2, V4, V5, V45 giữ làm dự phòng).
+     Bản tin (ở gốc số hoặc trong snap): hanh_dong {"giu": "30%", "len": ["35%", 1700], "ve": ["25%", 1640]}, ket_luan_ngan, loai_ngay ("cuoi_tuan").
+     Nhịp: so_den ("11:30"), bot.tom_tat_ngan (mảng câu, mỗi câu không quá 140 ký tự; nhận cả bot.sections.tom_tat_ngan). dm.json: kpi.nhom.{open_long, open_avoid, done_long, done_avoid} dạng {"n", "lai", "dung", "bq"} (xem vReco) */
+  function edTruong(j, k) { var v = j ? j[k] : null; if (v == null && j && j.snap) v = j.snap[k]; return v; }
+  function soMoc(v) { var x = typeof v === "number" ? v : +String(v == null ? "" : v).replace(/\s|điểm/g, "").replace(/\./g, "").replace(",", "."); return isFinite(x) && x > 0 ? x : null; }
+  function hdCT(j) { var H = edTruong(j, "hanh_dong"); return H && typeof H === "object" && !Array.isArray(H) && H.giu != null && String(H.giu).trim() ? H : null; }
+  function hdVe(H, k) { var a = H[k]; return Array.isArray(a) && a[0] != null && String(a[0]).trim() && soMoc(a[1]) ? [a[0], soMoc(a[1])] : null; }
+  function tyLe(s) { s = String(s).trim().replace(/\s*[-–]\s*/, "–"); return /%$/.test(s) ? s : s + "%"; }
+  /* câu hành động của một số bản tin: snap.hanh_dong trước, không có thì tách từ câu kết luận (hanhDong) */
+  function hanhDongEd(j) {
+    var H = hdCT(j); if (!H) return j ? hanhDong(j.key) : "";
+    var len = hdVe(H, "len"), ve = hdVe(H, "ve"), d = function (x) { return num(x, x % 1 ? Math.min(2, (String(x).split(".")[1] || "").length) : 0); };   /* giữ phần lẻ như câu kết luận ("1.689,84") */
+    return "Giữ " + tyLe(H.giu) + " cổ phiếu" + (len ? " · trên " + d(len[1]) + " lên " + tyLe(len[0]) : "") + (ve ? " · dưới " + d(ve[1]) + " về " + tyLe(ve[0]) : "");
+  }
+  /* ngưỡng vẽ trên biểu đồ VN-Index: snap.hanh_dong trước; dưới 2 mốc (câu chỉ tách được một vế) thì bổ sung từ câu kết luận (mocKey), bỏ mốc trùng */
+  function mocEd(j) { var H = hdCT(j), o = []; if (H) { var len = hdVe(H, "len"), ve = hdVe(H, "ve"); if (len) o.push({ y: len[1], up: true }); if (ve) o.push({ y: ve[1], up: false }); }
+    if (o.length < 2 && j) mocKey(j.key).forEach(function (m) { if (o.length < 2 && !o.some(function (x) { return x.y === m.y; })) o.push(m); }); return o; }
+  /* tóm tắt ngắn của nhịp do bộ sinh ghi sẵn; rỗng thì nơi gọi rút câu bằng clause, ngan */
+  function ttNgan(S, B) { var a = (B && B.tom_tat_ngan) || (S && S.tom_tat_ngan); return Array.isArray(a) ? a.filter(function (x) { return typeof x === "string"; }).map(function (x) { x = plain(tach(x)); return x ? cap(x.length > 140 ? cut(x, 140) : x).replace(/([^.…!?])$/, "$1.") : ""; }).filter(Boolean) : []; }
+
+  /* GoldenKey ý 2 (10/12/2026): điều kiện kích hoạt từng kịch bản, chỉ đọc trường tùy chọn scen_khi (ở gốc số hoặc snap; bd.snapshot chép từ C["scen_khi"] do phiên viết, spec mục TRƯỜNG CÓ CẤU TRÚC).
+     Mảng chuỗi cùng thứ tự, cùng số thẻ với snap.scen; lệch số thẻ hay không có thì trả mảng rỗng, khối Kịch bản ra như cũ. Không tự tách điều kiện từ chữ của bản tin */
+  function khiKB(j, n) { var a = edTruong(j, "scen_khi"); return Array.isArray(a) && a.length === n ? a.map(function (x) { return typeof x === "string" ? plain(x) : ""; }) : []; }
+  function dongKB(s, i, khi) { var c = ["var(--navy)", "var(--up)", "var(--dn)"][i] || "var(--mute)"; return '<div style="margin-top:' + (i ? 10 : 0) + 'px"><div class="row" style="font-size:13.5px"><b>' + esc(s[0]) + "</b><span>" + esc(s[2]) + " · <b>" + esc(s[1]) + '%</b></span></div><div class="bar"><i style="width:' + (+s[1] || 0) + "%;background:" + c + '"></i></div>' + (khi && khi[i] ? '<div class="khi">Khi: ' + esc(tru(khi[i])) + "</div>" : "") + "</div>"; }
+  /* khuyến nghị gom theo bậc: "8 mã Nắm giữ (POW, NLG, HPG…) · FPT Đứng ngoài" (V4) */
+  function recoNhom(rc) {
+    var G = {}, od = []; rc.forEach(function (r) { var k = String(r[1] || ""); if (!G[k]) { G[k] = []; od.push(k); } G[k].push(r[0]); });
+    return od.map(function (k) { var a = G[k]; return a.length === 1 ? a[0] + " " + k : a.length + " mã " + k + " (" + a.slice(0, 3).join(", ") + (a.length > 3 ? "…" : "") + ")"; }).join(" · ");
+  }
+  /* P1 (10/12/2026, anh Vũ duyệt THIET_KE_P1_VIP.md 13:05; hợp đồng trường HOP_DONG_TRUONG_P1.md): bản công khai chỉ giữ tỷ trọng chung và thành tích tổng, mọi phần theo mã chỉ cho VIP.
+     Trường mới (chỉ THÊM, khóa cũ giữ tên nhưng rỗng): sang/phien/tuan.json, archive.json: snap.reco = [], snap.reco_dem {"Nắm giữ": 4, "Đứng ngoài": 9} (chỉ đếm), snap.khoa_ma true;
+     dm.json: positions, calls, issues[].rows rỗng, px {}, khoa_ma true, kpi.dem_bac {nhãn: số}, kpi.nhom (xem vReco). Dữ liệu cũ còn reco, positions thì mọi màn hiện như trước.
+     Bước 2 (VIP đọc bản đủ qua máy chủ tài khoản): chỉ sửa DMK, recoEd (nạp, ghép bản đủ ở đó; lỗi hay hết hạn thì trả bản công khai), nơi gọi không đổi */
+  var ZALO_VIP = "https://zalo.me/g/rkkgxm238";
+  /* dn=1 do trang WordPress truyền khi khách đã đăng nhập (?dn=1 hoặc đoạn # có dn=1), nhớ trong sessionStorage tvn_dn; không bí mật, chỉ để ẩn câu giá và Zalo */
+  function daDangNhap() {
+    var co = /(?:^|[?&])dn=1(?:&|$)/.test(location.search) || /(?:^#|[?&#\/])dn=1(?:[&#]|$)/.test(location.hash);
+    try { if (co) sessionStorage.setItem("tvn_dn", "1"); return co || sessionStorage.getItem("tvn_dn") === "1"; } catch (e) { return co; }
+  }
+  function DMK() { return J("dm.json"); }   /* dữ liệu màn Khuyến nghị (bước 2: bản đủ cho VIP) */
+  function recoEd(j) { var r = j && j.snap && j.snap.reco; return Array.isArray(r) ? r : []; }   /* bảng khuyến nghị của một số (bước 2: bản đủ cho VIP) */
+  var BAC_TEN = { nam_giu: "Nắm giữ", cho_mua: "Chờ mua", dung_ngoai: "Đứng ngoài", mua_moi: "Mua mới" };
+  /* số mã theo bậc khi bảng mã đã gỡ: "4 mã Nắm giữ · 9 mã Đứng ngoài" (snap.reco_dem, ở gốc số hoặc snap; nhận cả khóa dạng nam_giu) */
+  function recoDem(j) {
+    var o = edTruong(j, "reco_dem"); if (!o || typeof o !== "object" || Array.isArray(o)) return "";
+    return Object.keys(o).filter(function (k) { return +o[k] > 0 && isFinite(+o[k]); }).map(function (k) { return num(+o[k]) + " mã " + (BAC_TEN[k] || k); }).join(" · ");
+  }
+  function khoaMa(j) { return !!(j && (j.khoa_ma === true || (j.snap && j.snap.khoa_ma === true))); }
+  /* số đã gỡ bảng mã: có cờ khoa_ma, hoặc reco rỗng mà có reco_dem */
+  function edKhoa(j) { return !!j && !recoEd(j).length && (khoaMa(j) || !!recoDem(j)); }
+  /* dòng mời VIP: đã đăng nhập WordPress thì chỉ ghi câu chính (bước 2 nạp bản đủ), chưa thì thêm giá gói và nhóm Zalo */
+  function vipMoi(cau, dai) {
+    var dn = daDangNhap();
+    return '<div style="font-size:14.5px;line-height:1.55">' + esc(dn ? cau : dai || cau) + "</div>" +
+      (dn ? "" : '<div class="acts" style="margin-top:10px;align-items:center"><a class="btn au" href="' + ZALO_VIP + '" target="_blank" rel="noopener">Nhóm Zalo TVN ›</a><span class="sm"><b>Gói VIP từ 1 triệu/tháng</b></span></div>');
+  }
+  /* đính chính tiêu đề số cũ (C1c): 299,3/320,6 = 93,4%, không phải 96% */
+  /* T4: số chốt phiên làm vào ngày nghỉ ghi "Cuối tuần · CN 15/11", không ghi "Chốt phiên · 15/11" */
+  function edIso(j) { var m = /(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(j && j.date || ""); return m ? m[3] + "-" + ("0" + m[2]).slice(-2) + "-" + ("0" + m[1]).slice(-2) : String(j && (j.iso || j.updated) || "").slice(0, 10); }
+  function edNhan(j, sep) { var k = j._k || j.ed, iso = edIso(j), w = wday(iso); if (cuoiTuan(j)) return "Cuối tuần" + (sep || " · ") + (w === 0 ? "CN " : w === 6 ? "T7 " : "") + dmy(iso); return (ED[k] || "Bản tin") + (sep || " · ") + (j.date_short || dmy(iso)); }
+  /* V7 (09/12/2026): "Thứ Tư 09/12/2026", "Chủ Nhật 06/12/2026" cho danh sách Số cũ và tiêu đề màn đọc */
+  function ngayDay(j) { var iso = edIso(j), w = wday(iso), p = iso.split("-"); return w < 0 ? String(j.date || "") : ["Chủ Nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"][w] + " " + p[2] + "/" + p[1] + "/" + p[0]; }
+  function cuoiTuan(j) { var ln = edTruong(j, "loai_ngay"); if (typeof ln === "string" && ln) return ln === "cuoi_tuan"; return (j._k || j.ed) === "phien" && [0, 6].indexOf(wday(edIso(j))) >= 0; }   /* V53: loai_ngay của bộ sinh đọc trước */
+  var DINH_CHINH = { "20261113-phien": [/^96% lượng mua ròng 320,6 tỷ/, "93% lượng mua ròng 320,6 tỷ"] };
+  function tieuDe(j) { var h = plain(j && j.headline), d = j && DINH_CHINH[j.id || ((j.iso || String(j.updated || "").slice(0, 10)).replace(/-/g, "") + "-" + (j._k || j.ed))]; return d ? h.replace(d[0], d[1]) : h; }
+  /* số chốt phiên (C1a): sau khi toan_canh có market.nguon "chot" cùng ngày, ô khối ngoại của Nhịp phiên đọc số chốt; trước đó ghi "tạm tính hh:mm"; sang ngày sau không còn chữ "tạm tính" */
+  /* khối ngoại (thư h-20261116-203752-xt, 16/11/2026): đọc market.ngoai_nguon ("chot" | "tam_tinh") trước, thiếu khóa thì theo market.nguon.
+     "tam_tinh": số tạm tính (market.ngoai_rong_ty, rỗng hay 0 thì market.tam_tinh.ngoai_rong_ty), ghi chữ "tạm tính" dù nguon "chot".
+     Không coi 0 là số chốt: thiếu ngoai_nguon mà ngoai_rong_ty 0 và tam_tinh.ngoai_rong_ty khác 0 thì hiện số tạm tính.
+     Chuỗi phiên liền (ngoai_lien, ngoai_lien_tu): chốt lấy theo market, tạm tính lấy theo market.tam_tinh */
+  function ngoaiTC(M) {
+    if (!M) return null;
+    var T0 = M.tam_tinh || {}, n = M.ngoai_nguon, v = M.ngoai_rong_ty, c0 = function (x) { return x == null || x === "" || +x === 0; };
+    if (n !== "chot" && n !== "tam_tinh") { n = M.nguon; if (v != null && +v === 0 && !c0(T0.ngoai_rong_ty)) { n = "tam_tinh"; v = T0.ngoai_rong_ty; } }
+    else if (n === "tam_tinh" && c0(v) && T0.ngoai_rong_ty != null) v = T0.ngoai_rong_ty;
+    if (v == null || v === "" || !isFinite(+v)) return null;
+    var S = n === "tam_tinh" ? T0 : M;
+    return { v: +v, nguon: n || "", lien: S.ngoai_lien != null ? S.ngoai_lien : null, lien_tu: S.ngoai_lien_tu || null };
+  }
+  function kpiChot(LL, TC) {
+    var K = (LL && LL.kpi || []).map(function (k) { return k.slice(); }), ngay = String(LL && LL.updated || "").slice(0, 10), M = TC && TC.market;
+    var N = M && TC.ngay === ngay ? ngoaiTC(M) : null, homNay = ngay === vnNow().iso;
+    if (N && N.nguon !== "chot" && N.nguon !== "tam_tinh") N = null;
+    var tt = plain(((LL && LL.bot && LL.bot.sections && LL.bot.sections.tom_tat) || []).join(" ")), gk = /khối ngoại[^()]{0,80}\([^()]*tạm tính lúc (\d{1,2}:\d\d)/i.exec(tt);
+    K.forEach(function (k) {
+      k[2] = String(k[2] || "").replace(/\s*\(?tạm tính[^)]*\)?/i, "");
+      if (!/khối ngoại/i.test(k[0])) return;
+      if (N) { var nL = Math.abs(+N.lien || 0), cung = N.lien && (N.v > 0) === (N.lien > 0); k[1] = (N.v < 0 ? "−" : "") + num(Math.abs(N.v), 1) + " tỷ"; k[2] = (N.v < 0 ? "bán ròng" : "mua ròng") + (cung && nL > 1 ? " " + nL + " phiên liền" : "") + (N.nguon === "chot" ? " · chốt" + (M.luc ? " " + hm(M.luc) : "") : " · tạm tính"); k[3] = N.v < 0 ? "r" : "g"; }
+      else if (homNay) k[2] = (k[2] ? k[2] + " · " : "") + "tạm tính " + (gk ? gk[1] : soDen(LL));
+    });
+    return K;
+  }
+  /* GoldenKey ý 1 (10/12/2026): dòng phụ "so mốc" của ô VN-Index, chỉ tính từ chuỗi vni của toan_canh_mobile (giá đóng cửa từng phiên).
+     MA20 tính như bot nhịp: 19 phiên chốt liền trước cộng số của ô (09/12 khớp đúng "MA20 1.683,89" của nhịp sáng). Đỉnh 20 phiên cùng cửa sổ đó.
+     Ô ngày D: chuỗi có D thì số của ô phải bằng giá chốt D; chuỗi chưa có D thì phiên cuối của chuỗi phải là phiên giao dịch liền trước D (bỏ T7, CN, ngày trong NGHI)
+     và số của ô khác giá chốt phiên đó. Thiếu một điều kiện thì không có dòng phụ. Các ô khác (VN30, HNX, khối ngoại...) chưa có chuỗi mốc nên không có dòng phụ */
+  function phienTruoc(iso) { var t = Date.parse(String(iso || "") + "T00:00:00Z"); if (isNaN(t)) return ""; for (var i = 0; i < 14; i++) { t -= 864e5; var d = new Date(t), s = d.toISOString().slice(0, 10), w = d.getUTCDay(); if (w && w !== 6 && NGHI.indexOf(s) < 0) return s; } return ""; }
+  function mocVNI(TC, v, iso) {
+    var r = TC && TC.vni, cot = (TC && TC.vni_cot) || ["ngay", "dong_cua"], iN = cot.indexOf("ngay"), iC = cot.indexOf("dong_cua"), i = -1, tr;
+    if (!Array.isArray(r) || r.length < 20 || !(v > 0) || !/^\d{4}-\d\d-\d\d$/.test(String(iso || ""))) return "";
+    if (iN < 0) iN = 0; if (iC < 0) iC = 1;
+    var o = r.map(function (x) { return { d: String(x && x[iN]).slice(0, 10), c: +(x && x[iC]) }; }).filter(function (x) { return x.c > 0; });
+    for (var k = 0; k < o.length; k++) if (o[k].d === iso) i = k;
+    if (i >= 0) { if (Math.abs(o[i].c - v) > 0.005) return ""; tr = o.slice(0, i); }
+    else { tr = o.filter(function (x) { return x.d < iso; }); var z = tr[tr.length - 1]; if (!z || z.d !== phienTruoc(iso) || o[o.length - 1].d > iso || Math.abs(z.c - v) <= 0.005) return ""; }
+    tr = tr.slice(-19); if (tr.length < 19) return "";
+    var c = tr.map(function (x) { return x.c; }).concat([v]), ma = c.reduce(function (a, b) { return a + b; }, 0) / 20, dinh = Math.max.apply(null, c), p = (v / dinh - 1) * 100;
+    var dd = v >= dinh ? "đỉnh 20 phiên" : num(Math.abs(p), 1) === "0,0" ? "sát đỉnh 20 phiên" : sg(p, 1) + "% so đỉnh 20 phiên";
+    var mS = num(ma, 2), vS = num(v, 2);
+    return dd + " · " + (vS === mS ? "bằng" : v > ma ? "trên" : "dưới") + " MA20\u00a0" + mS;   /* MA20 và số không tách dòng */
+  }
+  /* ô nào có dòng so mốc: VN-Index theo ngày (không phải ô tuần) */
+  function moKpi(k, TC, iso) { return k && /^VN-Index(?:\s+\d{1,2}\/\d{1,2})?$/i.test(String(k[0] || "").trim()) && !/tuần/i.test(String(k[2] || "")) ? mocVNI(TC, soMoc(k[1]), iso) : ""; }
+  function oKpi(k, TC, iso) { var mo = moKpi(k, TC, iso); return '<div class="tile"><div class="t">' + esc(k[0]) + '</div><div class="n ' + kCls(k) + '">' + esc(tru(k[1])) + '</div><div class="s">' + esc(tru(k[2] || "")) + "</div>" + (mo ? '<div class="mo">' + esc(mo) + "</div>" : "") + "</div>"; }
+  /* ---------- biểu đồ SVG vẽ theo bề rộng thật của khung (C3) ---------- */
+  var CH = {}, chN = 0;
+  function chBox(spec) { var id = "ch" + (++chN); CH[id] = spec; return '<div class="chw" id="' + id + '" role="img" aria-label="' + esc(spec.alt || "Biểu đồ") + '"></div>'; }
+  function chVe() { Object.keys(CH).forEach(function (id) { var el = $(id); if (!el) { delete CH[id]; return; } el.innerHTML = svgVe(CH[id], Math.max(240, el.clientWidth || 320)); }); }
+  var chTm = 0; window.addEventListener("resize", function () { clearTimeout(chTm); chTm = setTimeout(chVe, 200); });
+  function svgVe(S, W) {
+    var H = S.h || 190, L = 44, R = 10, T = 10, B = 22, ph = H - T - B, pw = W - L - R, n = S.x.length;
+    var all = []; S.lines.forEach(function (s) { s.v.forEach(function (x) { if (x != null && isFinite(x)) all.push(x); }); }); (S.marks || []).forEach(function (m) { all.push(m.y); });
+    var mn = S.min != null ? S.min : Math.min.apply(null, all), mx = S.max != null ? S.max : Math.max.apply(null, all), pad = (mx - mn) * 0.08 || 1; if (S.min == null) mn -= pad; if (S.max == null) mx += pad;
+    var X = function (i) { return L + (n > 1 ? i * pw / (n - 1) : pw / 2); }, Y = function (v) { return T + (mx - v) / (mx - mn) * ph; };
+    var o = '<svg class="chv" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">';
+    /* V44 (10/12/2026): biểu đồ khoảng cố định (La bàn −100…+100) giữ ba vạch; biểu đồ tự tính khoảng đặt vạch ở số tròn bước 1, 2, 5 × 10^k, 2 đến 6 vạch */
+    var vach = [mx, (mx + mn) / 2, mn];
+    if (S.min == null && S.max == null) {
+      var rng = mx - mn, p10 = Math.pow(10, Math.floor(Math.log(rng / 3) / Math.LN10)), st = [1, 2, 5, 10].map(function (k) { return k * p10; }).filter(function (s) { return rng / s <= 5; })[0];
+      /* nhãn trục làm tròn (num không lẻ) mà bước nhỏ hơn đơn vị nhãn thì ra "100 | 100": nâng bước 1 → 2 → 5 → 10 tới khi hai vạch liền nhau khác nhãn;
+         còn dưới 2 vạch thì nới khoảng ra bội số của bước (vẫn 2 đến 6 vạch) */
+      var nh = function (v) { return S.yf ? S.yf(v) : num(v); }, dung = function () { vach = []; for (var tv = Math.ceil(mn / st - 1e-9) * st; tv <= mx + st * 1e-6; tv += st) vach.push(+tv.toFixed(6)); };
+      for (var lap = 0; lap < 12; lap++) {
+        dung();
+        if (vach.length < 2) { mn = Math.floor(mn / st + 1e-9) * st; mx = Math.ceil(mx / st - 1e-9) * st; if (mx - mn < st) mx = mn + st; dung(); }
+        if (!vach.some(function (v, i) { return i && nh(v) === nh(vach[i - 1]); })) break;
+        var e10 = Math.pow(10, Math.floor(Math.log(st) / Math.LN10 + 1e-9)), mt = Math.round(st / e10); st = (mt === 1 ? 2 : mt === 2 ? 5 : 10) * e10;
+      }
+    }
+    vach.forEach(function (v) { var y = Y(v); o += '<line class="ax" x1="' + L + '" x2="' + (W - R) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '"/><text x="' + (L - 6) + '" y="' + (y + 3.5).toFixed(1) + '" text-anchor="end">' + (S.yf ? S.yf(v) : num(v)) + "</text>"; });
+    if (S.bars) { var bm = Math.max.apply(null, S.bars.filter(function (x) { return x != null; }).concat([1])), bw = Math.max(2, pw / n * 0.6); S.bars.forEach(function (b, i) { if (b == null) return; var hh = b / bm * ph * 0.22; o += '<rect class="cl" x="' + (X(i) - bw / 2).toFixed(1) + '" y="' + (T + ph - hh).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + hh.toFixed(1) + '" rx="1"/>'; }); }
+    /* nhãn ngưỡng ở mép phải, phía trên vạch; điểm cuối của đường giá sát vạch (dưới 16 px) thì nhãn sang mép trái nếu điểm đầu không sát, để không đè điểm cuối */
+    var v0 = (S.lines[0] && S.lines[0].v || []).filter(function (x) { return x != null && isFinite(x); }), sat = function (v, y) { return v != null && Math.abs(Y(v) - y) < 16; };
+    (S.marks || []).forEach(function (m) { var y = Y(m.y).toFixed(1), trai = v0.length && sat(v0[v0.length - 1], +y) && !sat(v0[0], +y), ty = Math.max(+y - 4, T + 9); o += '<line class="mk" x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '" style="stroke:' + m.c + '"/><text x="' + (trai ? L + 4 : W - R - 4) + '" y="' + ty.toFixed(1) + '" text-anchor="' + (trai ? "start" : "end") + '" style="fill:' + m.c + ';paint-order:stroke;stroke:var(--card);stroke-width:3px;stroke-linejoin:round">' + esc(m.t) + "</text>"; });
+    if (S.zero) { var yz = Y(0).toFixed(1); o += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + yz + '" y2="' + yz + '" style="stroke:var(--mute);stroke-width:1;opacity:.6"/>'; }
+    S.lines.forEach(function (s) { var p = []; s.v.forEach(function (v, i) { if (v != null && isFinite(v)) p.push(X(i).toFixed(1) + "," + Y(v).toFixed(1)); }); o += '<polyline class="' + (s.cls || "ln") + '" points="' + p.join(" ") + '"/>'; var lv = s.v[s.v.length - 1]; if (lv != null) o += '<circle cx="' + X(n - 1).toFixed(1) + '" cy="' + Y(lv).toFixed(1) + '" r="3" class="' + (s.cls || "ln") + '" style="fill:var(--surface)"/>'; });
+    var xi = n > 6 ? [0, Math.floor((n - 1) / 2), n - 1] : S.x.map(function (_, i) { return i; });
+    xi.forEach(function (i, j) { o += '<text x="' + X(i).toFixed(1) + '" y="' + (H - 6) + '" text-anchor="' + (i === 0 ? "start" : i === n - 1 ? "end" : "middle") + '">' + esc(dmy(S.x[i])) + "</text>"; });
+    return o + "</svg>";
+  }
+  /* VN-Index 20 phiên + cột GTGD HOSE gồm thỏa thuận + vạch ngưỡng hành động (C3a, C3d); dòng dưới ghi khớp lệnh của phiên mới nhất */
+  function chVNI(sr, moc) {
+    if (!sr || sr.length < 2) return "";
+    var coG = sr.some(function (r) { return r.g != null; }), z = sr[sr.length - 1];
+    var mk = (moc || []).map(function (m) { return { y: m.y, c: m.up ? "var(--up)" : "var(--dn)", t: (m.up ? "trên " : "dưới ") + num(m.y, m.y % 1 ? 1 : 0) }; });
+    return chBox({ alt: "VN-Index " + sr.length + " phiên" + (coG ? " và giá trị giao dịch HOSE gồm thỏa thuận" : ""), x: sr.map(function (r) { return r.d; }), lines: [{ v: sr.map(function (r) { return r.c; }), cls: "ln" }], bars: coG ? sr.map(function (r) { return r.g; }) : null, marks: mk }) +
+      '<div class="chl"><span><i style="background:var(--navy)"></i>VN-Index ' + sr.length + " phiên</span>" + (coG ? '<span><i style="background:var(--chart-axis)"></i>GTGD HOSE (gồm thỏa thuận), tỷ đồng</span>' : "") + (mk.length ? '<span><i style="background:var(--mute)"></i>Ngưỡng hành động của bản tin</span>' : "") + "</div>" +
+      (z.k != null ? '<div class="sm mute" style="margin-top:4px">Phiên ' + esc(dmy(z.d)) + ": " + (z.g != null ? "GTGD HOSE " + num(z.g) + " tỷ, trong đó " : "") + "khớp lệnh " + num(z.k) + " tỷ.</div>" : "");
+  }
+  /* dòng phiên đang diễn ra (V1): ngày giao dịch 9:00–15:00, số trên trang còn là số chốt phiên trước */
+  /* V46: ngày có trong NGHI không hiện dải; 11:30–13:00 ghi "nghỉ trưa" (t.h là giờ số lẻ, 11,5 là 11:30) */
+  /* V55 11/12/2026: dải tắt lúc 14:45 (hết khớp lệnh ATC), không còn ghi "đang diễn ra" tới 15:00 */
+  function liveLine() { var t = vnNow(); if (t.wd === 0 || t.wd === 6 || t.h < 9 || t.h >= 14.75 || NGHI.indexOf(t.iso) >= 0) return ""; var s = "Phiên " + dmy(t.iso) + (t.h >= 11.5 && t.h < 13 ? " · nghỉ trưa" : " đang diễn ra") + " · số trực tiếp trên TVN-Trading"; return '<div class="live" id="livel">' + (TVN_TRADING ? '<a href="' + TVN_TRADING + '" target="_blank" rel="noopener">' + s + " ›</a>" : s) + "</div>"; }
+
+  /* ---------- dữ liệu: tải theo mục, nhớ trong phiên ---------- */
+  var C = {};
+  function J(path) {
+    if (!C[path]) C[path] = fetch((path.charAt(0) === "/" ? path : "../" + path) + bust(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(function () { delete C[path]; return null; });
+    return C[path];
+  }
+  /* bản gọn (C13, 12/11/2026): live_gon.json chỉ có nhịp mới nhất, radar_gon.json chỉ có mục ngày mới nhất, đủ cho mọi màn của khung;
+     trang chưa có bản gọn thì dùng bản đầy đủ (live.json 767 KB, radar.json 1,25 MB) */
+  function JG(gon, full) { return J(gon).then(function (j) { return j && j.gon ? j : J(full); }); }
+  function LIVE() { return JG("live_gon.json", "live.json"); }
+  function RADAR() { return JG("radar_gon.json", "radar.json"); }
+  function eds() { return Promise.all([J("sang.json"), J("phien.json"), J("tuan.json")]).then(function (a) { var o = {}; ["sang", "phien", "tuan"].forEach(function (k, i) { if (a[i]) { o[k] = a[i]; a[i]._k = k; } }); return o; }); }
+  /* ---------- báo tin mới: mã "<loại>:<yyyy-mm-dd>" (sang, phien, tuan), kiểm khi mở trang, mỗi 10 phút lúc tab đang hiện và khi quay lại tab ---------- */
+  var TM = typeof TinMoi !== "undefined" ? TinMoi : null, TM_DS = [], TM_MA = {};
+  function edMa(j) { var m = /(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(j.date || ""); return j._k + ":" + (m ? m[3] + "-" + ("0" + m[2]).slice(-2) + "-" + ("0" + m[1]).slice(-2) : String(j.updated || "").slice(0, 10)); }
+  function tmNav() { var n = TM ? TM.dem() : 0; [].forEach.call(document.querySelectorAll('.nv[data-go="bantin"]'), function (b) { b.classList.toggle("co-moi", !!n); }); }
+  function tmBao(E) { if (!TM || !E) return; TM_MA = {}; TM_DS = []; ["sang", "phien", "tuan"].forEach(function (k) { if (E[k]) { TM_MA[k] = edMa(E[k]); TM_DS.push(TM_MA[k]); } }); try { TM.bao("ban_tin", TM_DS); } catch (e) { } tmNav(); }
+  function tmNhan(k) { return TM && TM_MA[k] && TM.moi("ban_tin", [TM_MA[k]]).length ? '<span class="tm-nhan" aria-label="có tin mới">Mới</span>' : ""; }
+  function tmTieuDe() { if (!TM) return; try { TM.khai("bantin"); if (TM_DS.length) TM.bao("ban_tin", TM_DS); } catch (e) { } tmNav(); }
+  function tmKiem() { if (document.hidden) return; ["sang.json", "phien.json", "tuan.json"].forEach(function (f) { delete C[f]; }); eds().then(tmBao); }
+  if (TM) { setInterval(tmKiem, 600000); document.addEventListener("visibilitychange", function () { if (!document.hidden) tmKiem(); }); }
+  function latestEd(o) { var b = null; Object.keys(o).forEach(function (k) { if (!b || String(o[k].updated) > String(b.updated)) b = o[k]; }); return b; }
+  function recoLine(rc, n) { n = n || 4; return rc.slice(0, n).map(function (r) { return r[0] + " " + String(r[1]).toLowerCase(); }).join(", ") + (rc.length > n ? " và " + (rc.length - n) + " mã nữa" : ""); }
+
+  /* ---------- hỏi đáp: một ô duy nhất, dùng trạm hỏi đáp sẵn có ---------- */
+  function askTVN(q) {
+    var tries = 0;
+    (function go() {
+      var b = $("tvnqa-b"), p = $("tvnqa-p");
+      if (!b) { if (tries++ < 40) return setTimeout(go, 150); return; }
+      if (!document.documentElement.classList.contains("tvnqa-open")) b.click();
+      setTimeout(function () {
+        p = $("tvnqa-p"); if (!p || !q) return;
+        var ta = p.querySelector("textarea"), g = p.querySelector(".q-go");
+        if (ta) { ta.value = q; ta.dispatchEvent(new Event("input", { bubbles: true })); }
+        if (g) { g.disabled = false; g.click(); }
+      }, 260);
+    })();
+  }
+  window.tvnAsk = askTVN;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("[data-ask]"); if (a) { e.preventDefault(); askTVN(a.getAttribute("data-ask")); }
+  });
+
+  /* ---------- khung ---------- */
+  function navHTML(k) { return NAV.map(function (n) { return '<button type="button" class="nv" data-go="' + n[0] + '"' + (k === n[0] ? ' aria-current="page"' : "") + '><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + n[2] + '"/></svg><span>' + n[1] + "</span></button>"; }).join(""); }
+  function setFrame(sec, title, sub, back) {
+    $("bnav").innerHTML = navHTML(sec); $("railnav").innerHTML = navHTML(sec);
+    $("ttl").textContent = title; $("sub").textContent = sub || "TVN Insight"; $("sub").classList.toggle("mac-dinh", $("sub").textContent === "TVN Insight");
+    $("back").hidden = !back; $("lg").style.display = back ? "none" : "";
+    document.title = title + " · TVN Insight";
+    tmTieuDe();
+  }
+  document.addEventListener("click", function (e) { var rl = e.target.closest("[data-rl]"); if (rl) { C = {}; route(); return; } var b = e.target.closest("[data-go]"); if (b) { e.preventDefault(); location.hash = "#" + b.getAttribute("data-go"); } });
+  $("back").addEventListener("click", function () { if (history.length > 1) history.back(); else location.hash = "#" + (location.hash.slice(1).split("/")[0] || "homnay"); });
+  $("thm").addEventListener("click", function () {
+    var r = document.documentElement, cur = r.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"), nx = cur === "dark" ? "light" : "dark";
+    r.setAttribute("data-theme", nx); try { localStorage.setItem("tvn-theme", nx); } catch (e) { }
+    document.querySelectorAll("iframe").forEach(function (f) { try { f.contentWindow.postMessage({ tvn: "theme", theme: nx }, "*"); } catch (e) { } });   /* trang trong khung (Toàn cảnh, Hub, Vĩ mô) đổi theo */
+  });
+  /* V34 (09/12/2026): hotline là liên kết gọi; tên miền mở ở cửa sổ ngoài (target=_top), không mở trong khung trang ban-tin-live */
+  function foot() { return '<div class="foot"><b>TVN &amp; Partners</b> · Kiến tạo giá trị, nâng tầm niềm tin.<div class="fl"><span class="fh">Hotline <a href="tel:0936090649">0936 090 649</a><span aria-hidden="true">·</span><a href="tel:0938004541">093 800 4541</a></span><a href="https://tvnpartners.com.vn/" target="_top" rel="noopener">tvnpartners.com.vn</a></div>Thông tin tham khảo, không phải lời mời mua bán chứng khoán.</div>'; }
+  /* V5 (09/12/2026): giờ của số liệu, lấy từ nhãn "tạm tính đến 11:30" của nhịp; không có thì giờ đăng tệp */
+  function soDen(LL) { var sd = String(LL && LL.so_den || "").trim(); if (/^\d{1,2}:\d\d$/.test(sd)) return sd;   /* V53: giờ của số liệu do bộ sinh ghi sẵn */
+    var lb = (LL && LL.bot && LL.bot.labels) || {}, m = /tạm tính đến (\d{1,2}:\d\d)/i.exec(Object.keys(lb).map(function (k) { return lb[k]; }).join(" ")); return m ? m[1] : hm(LL && LL.updated); }
+  function tick(L, ed, TC) {
+    if (TC === undefined) TCJ().then(function (tc) { tick(L, ed, tc || null); });   /* dải đọc nhãn khối ngoại theo toan_canh_mobile (16/11/2026); chưa tải xong thì hiện số của Kho trước */
+    var h = [];
+    var LL = L && L.latest, useL = LL && ed && String(LL.updated) > String(ed.updated);
+    /* V5: cuối tuần dải của bản Chốt tuần toàn ô "tuần" (chỉ còn Vàng, Bitcoin) nên dùng số chốt phiên gần nhất của nhịp; không có số nào thì ẩn dải */
+    var locTuan = function (a) { return (a || []).filter(function (k) { return !/tuần/i.test(k[2] || ""); }); };
+    var liveK = function () { return TC ? kpiChot(LL, TC) : (LL.kpi || []); };
+    var K = useL ? liveK() : locTuan(ed && (ed.strip || ed.kpi)), tuL = !!useL;
+    if (!useL && LL && LL.kpi && LL.kpi.length && (K.length < 3 || (ed && ed._k === "tuan"))) { K = liveK(); tuL = true; }
+    if (!K.length && LL && LL.kpi) { K = LL.kpi; tuL = true; }
+    var tk = $("tick"), lv = $("livel"), ln = liveLine(); if (lv) lv.remove();
+    tk.hidden = !K.length;
+    if (!K.length) { tk.innerHTML = ""; if (ln) tk.insertAdjacentHTML("afterend", ln); return; }
+    /* V1 (16/11/2026): dải ghi kỳ của số ("chốt 13/11" hoặc "tạm tính 10:05"); ô có % tuần (UPCoM bản sáng) không đứng chung với % ngày, thay bằng ô kế tiếp */
+    var kd = String(LL && LL.updated || (ed && ed.updated) || "").slice(0, 10), kh = LL && String(LL.updated) || "";
+    var chotL = LL && (/chốt/i.test(LL.slot || "") || (/hết phiên/i.test(LL.slot || "") && !/sáng/i.test(LL.slot || "")) || hm(kh) >= "15:00");   /* "Hết phiên sáng" 11:30 là số tạm tính, không phải chốt (16/11/2026) */
+    var kyE = !LL && (/(?:phiên|ngày)\s+(\d{1,2}\/\d{1,2})/.exec(K.map(function (k) { return k[2] || ""; }).join(" ")) || [])[1];   /* thiếu nhịp: kỳ của số lấy theo chú thích ô ("phiên 08/12" của bản sáng), không theo ngày đăng bản tin */
+    h.push('<span><i>' + (tuL && !chotL ? "tạm tính " + soDen(LL) + " " + dmy(kd) : "chốt " + (kyE || dmy(kd))) + "</i></span>");
+    /* V28: chú thích dài hơn 9 ký tự thì phần sau số đứng đầu (vd "−0,90%" của "−0,90% phiên 08/12") mang lớp dai, ẩn dưới 480 px; số đứng đầu luôn hiện.
+       V48: ô "Trên giá bình quân" kèm định nghĩa trong title (spec/phien.md) */
+    var DN_TGBQ = "Số mã có giá khớp cao hơn giá bình quân trong phiên của chính mã đó, trên tổng số mã HOSE có khớp lệnh";
+    /* GoldenKey ý 1: ngày của số trong ô để tính so mốc: số của nhịp theo ngày nhịp; số của bản tin theo "phiên dd/mm" trong chú thích ô, không có thì theo ngày bản tin */
+    var edI = ed ? edIso(ed) : "", ngayO = function (k) {
+      if (tuL) return kd;
+      var m = /(?:phiên|ngày)\s+(\d{1,2})\/(\d{1,2})/.exec(k[2] || "") || (kyE ? /(\d{1,2})\/(\d{1,2})/.exec(kyE) : null);
+      if (!m || !/^\d{4}-\d\d/.test(edI)) return edI;
+      var y = +edI.slice(0, 4); if (+m[2] > +edI.slice(5, 7)) y--;
+      return y + "-" + ("0" + m[2]).slice(-2) + "-" + ("0" + m[1]).slice(-2);
+    };
+    K.slice(0, 4).forEach(function (k) {
+      var mo = TC ? moKpi(k, TC, ngayO(k)) : "";
+      var c = kCls(k), ct = tru(k[2] || ""), ttl = k[0] + " " + tru(k[1]) + " " + ct + (/trên giá bình quân/i.test(k[0] || "") ? " · " + DN_TGBQ : "") + (mo ? " · " + mo : "");
+      c = c === "dn" ? "r" : c === "up" ? "g" : "";
+      var dau = ct.length > 9 ? (/^[+−]?\d[\d.,]*\s*(?:%|tỷ|điểm)?/.exec(ct) || [""])[0] : "", sau = ct.slice(dau.length);
+      var ctH = ct.length > 9 ? esc(dau) + (sau ? '<span class="dai">' + esc(sau) + "</span>" : "") : esc(ct);
+      h.push('<span title="' + esc(ttl) + '"><i>' + esc(k[0]) + "</i> <b>" + esc(tru(k[1])) + '</b> <span class="' + c + '">' + ctH + "</span>" + (mo ? '<span class="mo">' + esc(mo) + "</span>" : "") + "</span>");
+    });
+    tk.innerHTML = h.join("");
+    if (ln) tk.insertAdjacentHTML("afterend", ln);   /* V5: bỏ viên giờ #upd, giờ đã ghi ở ô đầu dải */
+  }
+  /* V10 (09/12/2026): nút Tải lại xóa bộ nhớ đệm C rồi dựng lại màn (trong khung WordPress, app cài vào máy không kéo để tải lại được) */
+  var NUT_TL = '<button class="btn" type="button" data-rl="1" style="margin-top:8px">Tải lại</button>';
+  function load(p, fn) {
+    main.innerHTML = '<div class="v"><div class="skel"></div><div class="skel"></div></div>';
+    var tok = {}; load.cur = tok;
+    p.then(function (d) { if (load.cur !== tok) return; main.innerHTML = fn(d) + foot(); after(); })
+      .catch(function (e) { if (load.cur !== tok) return; main.innerHTML = '<div class="err">Chưa tải được số liệu. ' + NUT_TL + "</div>" + foot(); });
+  }
+  var afterQ = [];
+  function after() { var q = afterQ; afterQ = []; q.forEach(function (f) { try { f(); } catch (e) { } }); try { chVe(); } catch (e) { } }
+
+  /* ---------- HÔM NAY ---------- */
+  /* dòng tin quốc tế liên quan CK VN (anh Vũ duyệt 03/11/2026, thư h-20261103-213959-zo): nhip_tin.lien_he_vn và ten_lien_he_vn;
+     05:00 tới trước 12:00 giờ VN mà có dem_qua thì hiện dòng Đêm qua (thư h-20261103-220543-y1). Nhóm viet_nam (không có mã) không xếp hạng; không nói chiều tác động */
+  function lienHeVN(D) {
+    var TN = (D && D.ten_lien_he_vn) || {}, DQ = D && D.dem_qua, LV = D && D.nhip_tin && D.nhip_tin.lien_he_vn, h = "";
+    var top = function (g) { var b = null; Object.keys(g || {}).forEach(function (k) { var t = TN[k] || {}, n = +g[k] || 0; if (!(t.ma || []).length) return; if (!b || n > b.n) b = { k: k, n: n, t: t }; }); return b; };
+    var tail = function (b) { return b ? "nhiều nhất " + esc(b.t.nganh || b.k) + " " + esc(b.n) + " tin (" + esc(b.t.ma.slice(0, 5).join(" ")) + ")" : ""; };
+    var vh = (new Date().getUTCHours() + 7) % 24;
+    if (DQ && +DQ.so_tin > 0 && vh >= 5 && vh < 12) { var b = top(DQ.nganh); h = 'Đêm qua: <b style="color:var(--navy)">' + esc(DQ.so_tin) + '</b> tin quốc tế, <b style="color:var(--navy)">' + esc(+DQ.so_tin_lien_he || 0) + "</b> tin liên quan CK VN" + (b ? ", " + tail(b) : ""); }
+    else if (LV && +LV.so_tin_48h > 0) { var b2 = top(LV.nhom); h = '<b style="color:var(--navy)">' + esc(LV.so_tin_48h) + "</b> tin quốc tế liên quan CK VN" + (b2 ? " · " + tail(b2) : ""); }
+    return h ? '<div class="sm" style="margin-top:8px;line-height:1.45">' + h + "</div>" : "";
+  }
+  function vHome() {
+    setFrame("homnay", "Hôm nay", "TVN Insight", false);
+    load(Promise.all([eds(), LIVE(), RADAR(), J("la_ban.json"), J(HUB + "data/the_gioi_mobile.json"), TCJ(), DMV()]), function (d) {
+      var E = d[0], ed = latestEd(E), L = d[1], R = d[2], TG = d[4], TC = d[5], LBx = laBan(TC, d[3]);
+      tmBao(E);
+      tick(L, ed, TC);
+      var LL = L && L.latest, h = "", q = [];
+      if (ed) q.push(["", "Kết luận · " + (cuoiTuan(ed) ? "cuối tuần" : ED[ed._k].toLowerCase()) + " " + esc(ed.date_short || ""), esc(concl(ed))]);
+      if (LL && ed && String(LL.updated) > String(ed.updated)) { var tt = (LL.bot && LL.bot.sections && LL.bot.sections.tom_tat) || [], tn = ttNgan(LL.bot && LL.bot.sections, LL.bot); q.push(["", "Phiên · số lúc " + soDen(LL), esc(tn[0] || (tt[0] ? clause(tt[0]) : cut(LL.headline, 140)))]); }
+      var rc = recoEd(ed), hd0 = ed ? hanhDongEd(ed) : "";   /* V4: câu hành động chính của bản tin lên màn đầu; mã gom theo bậc, không lặp chữ */
+      var rcT = rc.length ? recoNhom(rc) : recoDem(ed);   /* P1: bảng mã đã gỡ thì chỉ đếm theo bậc ("4 mã Nắm giữ · 9 mã Đứng ngoài"), không tên mã */
+      /* GoldenKey ý 3 (10/12/2026): dòng "Sai khi:" chỉ đọc trường tùy chọn sai_khi (gốc số hoặc snap; bd.snapshot chép từ C["sai_khi"]); không tự suy từ mốc hạ của hanh_dong (dòng Hành động đã ghi mốc đó) */
+      var saiK = ed ? edTruong(ed, "sai_khi") : null; saiK = typeof saiK === "string" ? plain(saiK) : "";
+      if (hd0 || rcT) q.push(["", "Hành động", esc(hd0) + (hd0 && rcT ? "<br>" : "") + esc(rcT) + (saiK ? '<div class="khi">Sai khi: ' + esc(tru(saiK)) + "</div>" : "")]);
+      /* V33 (anh Vũ duyệt 09/12/2026): bỏ thẻ "Bản tin mới nhất"; tiêu đề bản tin thành dòng mờ cạnh nút "Đọc bản tin", nhãn Mới chuyển sang nút */
+      var L1 = '<section class="card hi"><h2 class="lab" style="margin-bottom:8px">Đọc nhanh</h2>' + q.map(function (x) { return '<div class="qi"><span class="e" aria-hidden="true"></span><div><b>' + x[1] + ".</b> " + x[2] + "</div></div>"; }).join("") +
+        (ed ? '<div class="acts" style="margin-top:12px;align-items:center"><a class="btn pr" href="#bantin/' + ed._k + '">Đọc bản tin ›' + tmNhan(ed._k) + '</a><span class="sm mute bt1">' + esc(edNhan(ed)) + ": " + esc(tieuDe(ed)) + "</span></div>" : "") + "</section>";
+      if (!ed) L1 = '<div class="err">Chưa tải được bản tin mới nhất. ' + NUT_TL + "</div>";   /* V10: thiếu bản tin thì báo lỗi kèm nút thay cho thẻ Đọc nhanh rỗng (kể cả khi live.json còn tải được); thẻ Nhịp phiên bên dưới vẫn hiện nếu có */
+      var nhip = "";
+      var sr = vniSeries(TC, d[6]), chH = sr ? '<section class="card"><div class="row"><span class="lab">VN-Index ' + sr.length + ' phiên</span><span class="sm mute">chốt ' + esc(dmy(sr[sr.length - 1].d)) + "</span></div>" + chVNI(sr, ed ? mocEd(ed) : []) + "</section>" : "";   /* C3a */
+      if (LL) nhip = '<a class="card" href="#thitruong/nhip"><div class="row"><span class="lab">Nhịp phiên · ' + esc(LL.slot || hm(LL.updated)) + '</span><span class="go">Chi tiết ›</span></div><div class="hd">' + rich(tach(LL.headline)) + '</div><div class="g2 g4" style="margin-top:10px">' +
+        kpiChot(LL, TC).slice(0, 4).map(function (k) { return oKpi(k, TC, String(LL.updated || "").slice(0, 10)); }).join("") + "</div></a>";   /* GoldenKey ý 1: ô kèm dòng so mốc */
+      var tg = "";
+      if (TG && TG.ap_luc) {   /* 28/10/2026 theo thư Vũ max x8, gv: dòng chính là câu móc tong_quan.moc; Xem › mở thẳng trang Thế giới của Vũ max */
+        var hy = (TG.ham_y || [])[0], mo = TG.tong_quan && TG.tong_quan.moc;
+        tg = '<a class="card" href="#thitruong/thegioi' + (mo ? "" : "?neo=dien-bien") + '"><div class="row"><span class="lab">Thế giới → Việt Nam</span><span class="go">Xem ›</span></div>' +
+          (mo ? '<div class="hd" style="font-size:15.5px;margin-top:6px">' + esc(mo) + '</div><div class="sm mute" style="margin-top:6px">Áp lực bên ngoài <b style="color:var(--goldt)">' + esc(TG.ap_luc.diem) + "</b>/100 · " + esc(String(TG.ap_luc.muc || "").toLowerCase()) + "</div>"
+            : '<div style="display:flex;align-items:baseline;gap:8px;margin-top:6px"><span class="big" style="color:var(--goldt)">' + esc(TG.ap_luc.diem) + '</span><b style="font-size:13.5px">áp lực bên ngoài · ' + esc(String(TG.ap_luc.muc || "").toLowerCase()) + "</b></div>" + (hy ? '<div style="font-size:13.5px;margin-top:4px">' + esc(hy.tin_hieu) + "</div>" : "")) + lienHeVN(TG) + "</a>";
+      }
+      /* C2 (16/11/2026), V31 (anh Vũ chốt 09/12/2026): hai thước khác nhau mang hai tên khác nhau. Đồng hồ tâm lý TVN = giọng báo chí, diễn đàn, chính sách (radar);
+         Tâm lý La bàn = số chính thức của La bàn (Hub là chuẩn, xem laBan) */
+      var R0 = R && R.ngay && R.ngay[0], tl = R0 && R0.dong_ho ? +R0.dong_ho.diem : null;
+      var nk = '<a class="card" href="#thitruong/nhiet"><div class="row"><span class="lab">Nhiệt kế thị trường</span><span class="go">Xem ›</span></div><div class="g2" style="margin-top:10px;gap:10px">' +
+        (LBx && LBx.da != null ? '<div><div class="sm mute">Xu hướng (La bàn)</div><div class="big ' + (LBx.da < 0 ? "dn" : "up") + '">' + sg(LBx.da) + MOT + '</div><div style="font-size:13px;font-weight:600">' + esc(LBx.da_tt || "") + '</div><div class="sm mute">tuần ' + tuanNhan(LBx.tuan, LBx) + "</div></div>" : "") +
+        (tl != null ? '<div><div class="sm mute">Đồng hồ tâm lý TVN</div><div class="big ' + zcls(tl) + '">' + sg(tl) + MOT + '</div><div style="font-size:13px;font-weight:600">' + zone(tl) + '</div><div class="sm mute">giọng báo chí, diễn đàn, chính sách · ' + ngayNhan(R0.den_ngay) + "</div></div>" : "") + "</div>" +
+        (LBx && LBx.tl != null ? '<div class="sm" style="margin-top:8px">Tâm lý La bàn <b>' + sg(LBx.tl) + "</b> · " + esc(String(LBx.tl_muc || "").toLowerCase()) + " · tuần " + tuanNhan(LBx.tuan, LBx) + "</div>" : "") + "</a>";
+      var sc = ed && ed.snap && ed.snap.scen || [], kbK = ed ? khiKB(ed, sc.length) : [];   /* GoldenKey ý 2: dòng "Khi:" khi bộ sinh có scen_khi */
+      /* V33 (09/12/2026): tên thẻ theo loại bản tin; bản sáng viết cho chính phiên hôm đó nên không ghi "phiên tới" */
+      var kbTen = ed && ed._k === "sang" ? "Kịch bản phiên " + (ed.date_short || "") : ed && ed._k === "tuan" ? "Kịch bản tuần tới · lập " + (ed.date_short || "") : "Kịch bản phiên kế tiếp · lập " + (ed && ed.date_short || "");
+      var kb = sc.length ? '<section class="card kb"><h2 class="lab" style="margin-bottom:8px">' + esc(kbTen) + '</h2>' + sc.map(function (s, i) { return dongKB(s, i, kbK); }).join("") + "</section>" : "";
+      var wt = LL && LL.watch ? '<section class="card"><h2 class="lab" style="margin-bottom:6px">Theo dõi tiếp</h2><div style="font-size:13.5px;line-height:1.55">' + esc(cap(cut(LL.watch, 260))) + "</div></section>" : "";
+      var ak = '<section class="card dk"><div style="font-weight:700;margin-bottom:8px">Hỏi TVN</div><form class="askf" style="display:flex;gap:8px"><label class="sr" for="hq" style="position:absolute;left:-9999px">Câu hỏi</label><input class="inp" id="hq" placeholder="Ví dụ: tỷ giá tác động gì?"><button class="btn au" type="submit">Hỏi</button></form></section>';
+      /* Hướng dẫn sử dụng (anh Vũ duyệt 12/11/2026): đặt cuối màn để không chen điều quan trọng; thiếu ảnh hdsd.jpg thì thẻ tự gỡ.
+         V47 (10/12/2026): thẻ dùng ảnh nhỏ hdsd_s.jpg (192x108, build_site xuất từ hdsd.jpg, hàm hdsd_nho); thiếu thì lùi về hdsd.jpg, thiếu cả hai thì gỡ thẻ. hdsd.jpg vẫn là ảnh bìa của clip */
+      var hd = '<section class="card" id="hdsd" style="margin-top:12px"><button type="button" class="hdb" id="hdb" aria-label="Xem clip hướng dẫn sử dụng TVN Insight, 2 phút"><img src="../hdsd_s.jpg" alt="" loading="lazy" width="96" height="54" onerror="if(this.getAttribute(\'data-l\')){var s=document.getElementById(\'hdsd\');if(s)s.remove()}else{this.setAttribute(\'data-l\',\'1\');this.src=\'../hdsd.jpg\'}"><span><b>Hướng dẫn sử dụng</b><small>Clip 2 phút: cài app, đọc bản tin, hỏi TVN, khuyến nghị</small></span><i aria-hidden="true">' + IC.clip + '</i></button><div id="hdv"></div></section>';
+      /* V33: thẻ giới thiệu cho lần vào đầu tiên (cờ trong localStorage; kho bị chặn thì chỉ nhớ trong phiên). Không hứa "miễn phí" (anh Vũ chưa chốt câu chữ đó) */
+      var gt = daGT() ? "" : '<section class="card" id="gtc" aria-label="Giới thiệu TVN Insight"><h2 class="lab" style="margin-bottom:6px">Chào mừng</h2><div style="font-size:14px;line-height:1.55">TVN Insight: bản tin chứng khoán của TVN &amp; Partners. Sáng 06:00 · Chốt phiên 17:00 · Chốt tuần thứ Bảy 08:00.</div><div class="acts" style="margin-top:10px"><button class="btn pr" type="button" data-gt="hd">Xem hướng dẫn 2 phút</button><button class="btn" type="button" data-gt="ok">Đã hiểu</button></div></section>';
+      /* V33: thứ tự khối: từ 1024 px Kịch bản đứng đầu cột phải; dưới 1024 px CSS đưa Kịch bản lên ngay sau Đọc nhanh. Thẻ Thế giới đứng riêng (một thẻ thì không chia cột) */
+      return gt + '<div class="split"><div class="l">' + L1 + chH + nhip + tg + "</div><div class=\"rr\">" + kb + nk + wt + ak + "</div></div>" + hd;
+    });
+  }
+  var GT_KHOA = "tvn-gioi-thieu", gtNho = false;
+  function daGT() { if (gtNho) return true; try { return localStorage.getItem(GT_KHOA) === "1"; } catch (e) { return false; } }
+  function ghiGT() { gtNho = true; try { localStorage.setItem(GT_KHOA, "1"); } catch (e) { } }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-gt]"); if (!b) return;
+    ghiGT(); var c = $("gtc"); if (c) c.remove();
+    if (b.getAttribute("data-gt") === "hd") { var s = $("hdsd"), hb = $("hdb"); if (s && hb) { if (!$("hdv").firstChild) hb.click(); s.scrollIntoView({ behavior: "smooth", block: "start" }); } }
+  });
+  document.addEventListener("click", function (e) {   /* bấm lần nữa thì đóng clip */
+    var b = e.target.closest("#hdb"), w = $("hdv"); if (!b || !w) return;
+    w.innerHTML = w.firstChild ? "" : '<video controls autoplay playsinline preload="metadata" poster="../hdsd.jpg" src="../hdsd.mp4" style="display:block;width:100%;border-radius:12px;margin-top:10px;background:#000"></video>';
+  });
+  document.addEventListener("submit", function (e) { var f = e.target.closest(".askf"); if (!f) return; e.preventDefault(); var i = f.querySelector("input,textarea"); var v = i && i.value.trim(); askTVN(v || ""); if (i) i.value = ""; });
+
+  /* ---------- THỊ TRƯỜNG ---------- */
+  var MSEG = [["nhip", "Nhịp phiên"], ["nhiet", "Nhiệt kế"], ["thegioi", "Thế giới"], ["vimo", "Vĩ mô"], ["nganh", "Ngành & bộ lọc"]];   /* 15/11/2026 thư Vũ max h-20261115-125227-da (ý anh Vũ): Vĩ mô dời từ Hỏi TVN sang đây, là bối cảnh thị trường. V48 (anh Vũ duyệt 09/12/2026): "Ngành, lọc" thành "Ngành & bộ lọc" */
+  /* V43 (10/12/2026): tab cấp hai là nav gồm các liên kết #mục/mục-con (khung điều hướng bằng địa chỉ sau dấu #); mục đang mở có aria-current="page" */
+  function segHTML(list, cur, base) { return '<nav class="seg" aria-label="Mục con">' + list.map(function (s) { return '<a href="#' + base + "/" + s[0] + '"' + (s[0] === cur ? ' aria-current="page"' : "") + ">" + esc(s[1]) + "</a>"; }).join("") + "</nav>"; }
+  /* V48 (09/12/2026): thử tải trang nhúng trước khi gắn khung; không tải được hoặc máy chủ trả mã lỗi thì thay khung bằng thẻ báo có nút Tải lại (V10),
+     không để trang lỗi của máy chủ hiện trong khung */
+  function nhung(w, src, ten, tenTrang, css) {
+    if (!w) return;
+    fetch(src, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); }).then(function () {
+      if (!w.isConnected) return;
+      var fr = document.createElement("iframe"); fr.className = "frm"; fr.title = ten; fit(fr, css); fr.src = src; w.innerHTML = ""; w.appendChild(fr);
+    }).catch(function () { if (w.isConnected) w.innerHTML = '<div class="err">Chưa tải được trang ' + esc(tenTrang) + ". " + NUT_TL + "</div>"; });
+  }
+  /* V48: thẻ "Hàm ý & chính sách" (dời từ Hỏi TVN sang Thị trường): tiêu đề báo cáo gần nhất nếu trong 7 ngày (V6 16/11/2026), không thì câu mô tả cho khách (V32) */
+  function hamyMoTa(BC) { var n = BC && BC.ngay ? T0(BC.ngay) : 99, MT = "Chính sách và tin doanh nghiệp vừa ra hàm ý gì cho thị trường, kèm điều kiện để xác nhận hoặc bác bỏ."; return BC && n <= 7 ? dmy(BC.ngay) + " · " + cut(BC.tieu_de, 160) : MT + (BC && BC.ngay ? " Báo cáo gần nhất ngày " + dmy(BC.ngay) + "." : ""); }
+  function vMarket(sub, qs) {
+    if (["thegioi", "vimo", "nganh", "hamy"].indexOf(sub) >= 0) load.cur = {};   /* màn nhúng dựng ngay: lượt tải còn dở của màn trước không được ghi đè lên màn này */
+    var thM = document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    if (sub === "hamy") {   /* V48 (anh Vũ duyệt 09/12/2026): Hàm ý & chính sách nằm ở Thị trường, mở từ thẻ trong tab Vĩ mô; có nút Quay lại */
+      setFrame("thitruong", SUBS.hamy[0], "Thị trường", true);
+      main.innerHTML = '<div class="v"><div id="nhw"><div class="skel"></div></div></div>' + foot();
+      nhung($("nhw"), SUBS.hamy[1] + "&theme=" + thM, SUBS.hamy[0], "Hàm ý & chính sách", SUBCSS);
+      return;
+    }
+    sub = sub || "nhip"; if (!MSEG.some(function (s) { return s[0] === sub; })) sub = "nhip";
+    setFrame("thitruong", "Thị trường", MSEG.filter(function (s) { return s[0] === sub; })[0][1], false);
+    var seg = segHTML(MSEG, sub, "thitruong");
+    if (sub === "nhip") load(Promise.all([LIVE(), eds(), TCJ(), DMV()]), function (d) {
+      var L = d[0], LL = L && L.latest, TC = d[2], edx = latestEd(d[1]); tick(L, edx, TC || null);
+      if (!LL) return seg + (L === null ? '<div class="err">Chưa tải được Nhịp phiên. ' + NUT_TL + "</div>" : '<div class="err">Chưa có Nhịp phiên hôm nay.</div>');   /* V10: lỗi tải khác với chưa có nhịp */
+      var S = (LL.bot && LL.bot.sections) || {}, LBL = (LL.bot && LL.bot.labels) || {}, ghi = [];
+      var NDL = { quan_diem: "Quan điểm", co_so: "Cơ sở", tich_cuc: "Tích cực", tieu_cuc: "Tiêu cực", hanh_dong: "Hành động", moc: "Mốc theo dõi" };
+      var nd = function (x) {   /* mục dạng {tieu_de, y} hay {quan_diem, ...} hiện thành chữ, không hiện JSON thô */
+        if (typeof x === "string") return rich(tach(x, ghi));
+        if (x && x.tieu_de) return "<b>" + esc(x.tieu_de) + ":</b> " + (x.y || []).map(function (y) { return rich(tach(y, ghi)); }).join(" ");
+        if (x && typeof x === "object") return Object.keys(x).map(function (k) { return "<b>" + esc(NDL[k] || k) + ":</b> " + rich(tach(String(x[k]), ghi)).replace(/\n/g, "<br>"); }).join("<br>");
+        return esc(x);
+      };
+      /* C3d (16/11/2026): bỏ ảnh PNG nền trắng (chú thích sai, không có khối ngoại), thay bằng biểu đồ SVG theo màu nền; số chốt phiên theo C1 */
+      var sr = vniSeries(TC, d[3]);
+      var h = '<section class="card"><div class="lab">' + esc(LL.slot || "") + (String(LL.updated || "").slice(0, 10) !== vnNow().iso && String(LL.slot || "").indexOf(dmy(LL.updated)) < 0 ? " " + dmy(LL.updated) : "") + " · số đến " + soDen(LL) + " · đăng " + hm(LL.updated) + '</div><div class="hd" style="font-size:19px">' + rich(tach(LL.headline, ghi)) + '</div><div class="g2 g4" style="margin-top:12px">' +
+        kpiChot(LL, TC).map(function (k) { return oKpi(k, TC, String(LL.updated || "").slice(0, 10)); }).join("") + "</div>" +   /* GoldenKey ý 1 */
+        (sr ? chVNI(sr, edx ? mocEd(edx) : []) : "") + "</section>";
+      /* Tóm tắt: tối đa 3 câu, mỗi câu dưới 25 từ; bản đầy đủ gập lại; ghi chú cách tính gom về dòng nguồn mờ (T4) */
+      var tn = ttNgan(S, LL.bot), tt = tn.length ? tn.slice(0, 3) : (S.tom_tat || []).slice(0, 3).map(function (x) { return ngan(x); });   /* V53: tom_tat_ngan của bộ sinh đọc trước */
+      if (tt.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">Tóm tắt</h2><ul class="b">' + tt.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" + ((S.tom_tat || []).length ? '<details style="margin-top:4px"><summary>Đọc đủ Tóm tắt</summary><ul class="b" style="margin-bottom:8px">' + S.tom_tat.map(function (x) { return "<li>" + rich(tach(x, ghi)) + "</li>"; }).join("") + "</ul></details>" : "") + "</section>";
+      /* V3 (09/12/2026): nhan_dinh dạng object không còn bị lọc rơi; thẻ riêng ngay sau Tóm tắt. Chốt chặn đóng mặc định: chỉ in nguyên dòng Hành động
+         của nhịp khi đọc được tỷ trọng ở cả nhịp lẫn bản tin mới nhất và hai số bằng nhau; mọi trường hợp khác (lệch, không đọc được một bên,
+         chưa tải được bản tin) thì dòng Hành động in theo bản tin, các mốc của nhịp ghi là mốc kỹ thuật trong phiên (bản tin là nguồn chuẩn của tỷ trọng, mốc);
+         không tách được câu hành động của bản tin thì bỏ dòng của nhịp, dẫn sang bản tin */
+      var co = function (v) { return Array.isArray(v) ? v.length > 0 : v && typeof v === "object" ? Object.keys(v).length > 0 : !!v; };
+      var tyTrong = function (s) { var m = /giữ\s+(?:tỷ trọng\s+)?(?:cổ phiếu\s+)?(\d+)(?:\s*[-–]\s*\d+)?\s*%/i.exec(plain(s)); return m ? +m[1] : null; };
+      var ND = S.nhan_dinh, ndObj = ND && typeof ND === "object" && !Array.isArray(ND) && co(ND);
+      /* soát 10/12/2026: mỗi trường tách theo dòng; dòng sau mở đầu bằng nhãn ngắn có dấu hai chấm ("Ngành và mã: ...") in thành mục riêng ngay sau,
+         để không nằm dưới nhãn của trường (danh sách mã đáng theo dõi không bị đọc là kịch bản Tiêu cực); bỏ tiền tố "Kết luận:" ở đầu Quan điểm */
+      var ndDong = function (k) {
+        var s0 = String(ND[k]); if (k === "quan_diem") s0 = s0.replace(/^\s*Kết luận:\s*/i, "");
+        var muc = [[NDL[k], []]];
+        s0.split(/\n+/).forEach(function (d, i) {
+          var m = i ? /^\s*([^\s:\d][^:\d\n]{0,30}):\s+(\S[\s\S]*)$/.exec(d) : null;
+          if (m && m[1].trim().split(/\s+/).length <= 5) muc.push([m[1].trim(), [m[2]]]); else if (d.trim()) muc[muc.length - 1][1].push(d);
+        });
+        return muc.filter(function (x, i) { return !i || x[1].length; }).map(function (x, i) { return "<li><b>" + (i ? esc(x[0]) : x[0]) + ":</b> " + x[1].map(function (d) { return rich(tach(d, ghi)); }).join("<br>") + "</li>"; }).join("");
+      };
+      if (ndObj) {
+        var tN = tyTrong(ND.hanh_dong), tB = edx ? (hdCT(edx) ? tyTrong("giữ " + tyLe(hdCT(edx).giu)) : tyTrong(edx.key)) : null, khopTT = tN != null && tB != null && tN === tB, lechTT = !khopTT;
+        if (lechTT && window.console) console.warn("TVN: chốt chặn Hành động của nhịp: tỷ trọng nhịp " + (tN != null ? tN + "%" : "không đọc được") + ", bản tin " + (!edx ? "chưa tải được" : tB != null ? tB + "%" : "không đọc được") + "; dòng Hành động in theo bản tin");
+        var hdB = lechTT && edx ? (hanhDongEd(edx) || (tB != null ? "Giữ " + tB + "% cổ phiếu" : "")) : "";
+        var dong = Object.keys(NDL).filter(function (k) { return ND[k] && !(k === "moc" && plain(ND[k]) === plain(LL.watch)); }).map(function (k) {
+          if (k !== "hanh_dong" || khopTT) return ndDong(k);
+          var v = hdB ? esc(hdB) + ' <span class="mute">(theo ' + esc(edNhan(edx).toLowerCase()) + ")</span>"
+            : 'xem <a href="#bantin' + (edx ? "/" + esc(edx._k) : "") + '">' + (edx ? esc(edNhan(edx).toLowerCase()) : "bản tin mới nhất") + "</a> (tỷ trọng, mốc theo bản tin)";
+          return "<li><b>" + NDL[k] + ":</b> " + v + "</li>";
+        });
+        h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">' + esc(LBL.nhan_dinh || "Nhận định") + (lechTT ? " · mốc kỹ thuật trong phiên" : "") + '</h2><ul class="b">' + dong.join("") + "</ul></section>";
+      }
+      var rest = Object.keys(S).filter(function (k) { return k !== "tom_tat" && k !== "tom_tat_ngan" && !(k === "nhan_dinh" && ndObj) && co(S[k]); });
+      if (rest.length) h += '<section class="card" style="padding:4px 14px">' + rest.map(function (k) { var v = S[k]; return '<details' + (k === "nhan_dinh" ? " open" : "") + "><summary>" + esc(LBL[k] || k) + '</summary><ul class="b" style="margin-bottom:10px">' + (Array.isArray(v) ? v : [v]).map(function (x) { return "<li>" + nd(x) + "</li>"; }).join("") + "</ul></details>"; }).join("") + "</section>";
+      if (LL.watch) h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">Theo dõi tiếp</h2><div style="font-size:14px">' + esc(cap(tach(LL.watch, ghi))) + "</div></section>";
+      var M = TC && TC.market, ng = M && TC.ngay === String(LL.updated).slice(0, 10) && M.nguon_ghi ? M.nguon_ghi : "";
+      if (ghi.length || ng) h += '<div class="src">Nguồn, cách tính: ' + esc(ghiGon(ghi).concat(ng ? [ng] : []).join("; ")) + ".</div>";
+      return seg + '<div class="v rd" style="margin-top:12px">' + h + '<button class="ask" type="button" data-ask="Giải thích nhịp phiên ' + esc(LL.slot || "") + ' và nên làm gì?">Hỏi TVN về phiên này ›</button></div>';
+    });
+    if (sub === "nhiet") load(Promise.all([RADAR(), J("la_ban.json"), eds(), LIVE(), TCJ()]), function (d) {
+      var R = d[0], X = laBan(d[4], d[1]), LB = X && X.F, R0 = R && R.ngay && R.ngay[0]; tick(d[3], latestEd(d[2]), d[4] || null);
+      var g = function (name, v, label, c, note) { var x = Math.max(-100, Math.min(100, +v || 0)); return '<div style="margin-bottom:14px"><div class="row" style="font-size:14px"><b>' + name + '</b><b class="' + c + '">' + esc(label) + " · " + sg(x) + MOT + '</b></div><div class="gauge"><i style="' + (x < 0 ? "right:50%" : "left:50%") + ";width:" + Math.abs(x) / 2 + "%;background:" + (c === "dn" ? "var(--dn)" : c === "wn" ? "var(--warn)" : c === "up" ? "var(--up)" : "var(--mute)") + '"></i><b></b></div><div class="sm mute" style="margin-top:4px;line-height:1.45">' + note + "</div></div>"; };
+      /* C2, C3b (16/11/2026): ba thước, ba tên. Xu hướng và Tâm lý La bàn là số chính thức của La bàn (toan_canh_mobile của Vũ max, cùng bản Hub);
+         Đồng hồ tâm lý TVN là radar báo chí, diễn đàn, chính sách (V31, tên anh Vũ chốt 09/12/2026). Thanh −100…+100 kèm lịch sử các tuần có trong La bàn */
+      var h = '<section class="card"><h2 class="lab" style="margin-bottom:10px">Nhiệt kế</h2>' + (X && X.ghi ? '<div class="sm mute" style="margin:-4px 0 12px;line-height:1.45">' + (/^ghi chú/i.test(X.ghi) ? "" : "Ghi chú: ") + esc(X.ghi) + "</div>" : "");   /* ghi_chu La bàn: một dòng xám dưới tiêu đề, in nguyên văn */
+      if (X && X.da != null) h += g("Xu hướng (La bàn)", X.da, X.da_tt || "", X.da < 0 ? "dn" : "up", "Đà thị trường từ kỹ thuật, dòng tiền, mức rơi cổ phiếu và vĩ mô. Tuần " + tuanNhan(X.tuan, X) + ".");
+      if (X && X.tl != null) h += g("Tâm lý La bàn (đọc ngược chiều)", X.tl, X.tl_muc || "", "", "Diễn đàn, người nội bộ, khối ngoại, tin thắt chặt. Đám đông càng sợ, về sau càng hay tăng; cực đoan từ ±50. Tuần " + tuanNhan(X.tuan, X) + ".");
+      if (R0 && R0.dong_ho) h += g("Đồng hồ tâm lý TVN", R0.dong_ho.diem, zone(+R0.dong_ho.diem), zcls(+R0.dong_ho.diem) || "", "Giọng báo chí, diễn đàn và chính sách, " + ngayNhan(R0.den_ngay) + ". Thước này khác Tâm lý La bàn.");
+      var hs = (X && X.hist || []).filter(function (w) { return w && w.tuan; }).slice(-26), hz = hs[hs.length - 1], hzT = laTam(X, hz);   /* C3b: đọc đủ 26 tuần của la_ban.sau_tuan; phần tử cuối có thể là tuần đang chạy */
+      if (hs.length > 1) h += '<div class="lab" style="margin-top:4px">' + hs.length + " tuần gần nhất" + (hzT ? " · tuần " + dmy(hz.tuan) + " tạm tính" : "") + "</div>" + chBox({ alt: "Xu hướng và Tâm lý La bàn " + hs.length + " tuần", h: 170, min: -100, max: 100, zero: 1, yf: function (v) { return sg(v); }, x: hs.map(function (w) { return w.tuan; }), lines: [{ v: hs.map(function (w) { return w.da; }), cls: "ln" }, { v: hs.map(function (w) { return w.tam_ly; }), cls: "ln2" }] }) +
+        '<div class="chl"><span><i style="background:var(--navy)"></i>Xu hướng</span><span><i style="background:var(--gold-text)"></i>Tâm lý La bàn</span>' + (hzT ? "<span>Điểm cuối: tuần " + dmy(hz.tuan) + " tạm tính, số chính thức sau lượt chiều thứ Sáu</span>" : "") + "</div>";
+      h += '<div class="src">Thang −100 đến +100, 0 là trung tính.</div></section>';   /* V31: thang đo */
+      if (X && X.kl) { var TH = LB && LB.tin_hieu, ty = TH && TH.dieu_kien_day; h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">Đáy hay đỉnh · theo La bàn</h2><div style="font-size:14.5px;line-height:1.55">' + (X.lech ? "" : "<b>" + esc(TH && TH.hien_tai ? "Tín hiệu: " + TH.hien_tai : "Chưa có tín hiệu đáy hay đỉnh.") + "</b> ") + esc(X.kl) + '</div><div class="sm mute" style="margin-top:6px">Dùng thước Xu hướng ' + sg(X.da) + " và Tâm lý La bàn " + sg(X.tl) + ", tuần " + tuanNhan(X.tuan, X) + ", không dùng Đồng hồ tâm lý TVN." + (!X.lech && ty && ty.nguong_vnindex && String(X.kl).indexOf(num(ty.nguong_vnindex, 0)) < 0 ? " Mốc đáy: VN-Index đóng cửa tuần trên " + num(ty.nguong_vnindex, 0) + "." : "") + "</div></section>"; }   /* V31: mốc đáy chỉ in khi câu kết luận chưa có, cùng kiểu số với câu kết luận */
+      if (R0) {
+        var cd = R0.cau_dong_lai || [], ct = R0.chu_de || [];
+        if (cd.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">Thị trường đang bàn gì · ' + dmy(R0.den_ngay) + '</h2><ul class="b">' + cd.map(function (x) { return "<li>" + rich(x) + "</li>"; }).join("") + "</ul></section>";
+        if (ct.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:8px">Chủ đề nóng</h2>' + ct.slice(0, 6).map(function (c) { return '<div class="li row" style="font-size:14px"><span>' + esc(c.ten) + '</span><span class="mute sm">' + esc(c.so_tin) + " tin · " + esc(c.giong || "") + "</span></div>"; }).join("") + "</section>";
+      }
+      return seg + '<div class="v rd" style="margin-top:12px">' + h + '<button class="ask" type="button" data-ask="Nhiệt kế thị trường hôm nay nói gì, nên làm gì?">Hỏi TVN về Nhiệt kế ›</button></div>';
+    });
+    if (sub === "thegioi") {   /* 14/11/2026 anh Vũ: Thế giới mở trong khung TVN Insight như các mục khác (trước chuyển hẳn sang trang của Vũ max, theo thư x8 ngày 28/10) */
+      var neo = (/(?:^|&)neo=([a-z-]{1,30})/.exec(qs || "") || [])[1];
+      var thTG = document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");   /* trang Thế giới đọc sáng tối qua ve=sang|toi */
+      main.innerHTML = seg + '<div class="v" style="margin-top:12px"><div id="nhw"><div class="skel"></div></div><button class="ask" type="button" data-ask="Tin thế giới đêm qua tác động gì tới chứng khoán Việt Nam hôm nay?">Hỏi TVN về Thế giới ›</button></div>' + foot();
+      nhung($("nhw"), TGEMB + thTG + "&ve=" + (thTG === "dark" ? "toi" : "sang") + (neo ? "#" + neo : ""), "Thế giới → Việt Nam", "Thế giới", SUBCSS);   /* V48 */
+      Promise.all([LIVE(), eds()]).then(function (d) { tick(d[0], latestEd(d[1])); });   /* V1: mọi màn một đầu trang chung */
+      return;
+    }
+    if (sub === "vimo") {   /* trang Vĩ mô của Vũ max (jukytwo/vimo, chế độ embed=1) trong khung; số doanh nghiệp, KQKD ở web Vĩ mô – KQKD (Research) */
+      var thVM = document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      main.innerHTML = seg + '<div class="v" style="margin-top:12px"><div class="cols2"><a class="card" style="display:block" href="https://tvnpartners.com.vn/vimo-kqkd/" target="_blank" rel="noopener"><div class="row"><span class="lab">Vĩ mô – KQKD doanh nghiệp</span><span class="go">Mở ›</span></div><div class="sm mute" style="margin-top:4px;font-size:13px;line-height:1.5">Số GDP, CPI đi cùng kết quả kinh doanh của doanh nghiệp niêm yết, cùng kỳ, cùng nguồn.</div></a>' +
+        '<a class="card" href="#thitruong/hamy"><div class="row"><span class="lab">Hàm ý &amp; chính sách</span><span class="go">Xem ›</span></div><div class="sm mute" id="hmy" style="margin-top:4px;font-size:13px;line-height:1.5">' + esc(hamyMoTa(null)) + "</div></a></div>" +   /* V48: thẻ dời từ Hỏi TVN */
+        '<div id="nhw"><div class="skel"></div></div><button class="ask" type="button" data-ask="Số vĩ mô mới nhất (GDP, CPI, lãi suất) tác động gì tới cổ phiếu?">Hỏi TVN về Vĩ mô ›</button></div>' + foot();
+      /* V5, T3 phần Vĩ mô: trang Vĩ mô tự gập và tự dùng Lora khi nhúng (commit c22dc70 của Vũ max, Team giữ theo thư h-20261116-110947-6s); khung đọc lại chiều cao bằng ResizeObserver khi bấm "Mở đủ 9 mục" */
+      nhung($("nhw"), "/vimo/?embed=1&theme=" + thVM, "Vĩ mô", "Vĩ mô", SUBCSS);   /* V48 */
+      J(HUB + "data/bc/index.json").then(function (x) { var el = $("hmy"), BC = x && x.bao_cao && x.bao_cao[0]; if (el && BC) el.textContent = hamyMoTa(BC); });
+      Promise.all([LIVE(), eds()]).then(function (d) { tick(d[0], latestEd(d[1])); });
+      return;
+    }
+    if (sub === "nganh") {
+      /* Toàn cảnh thị trường (trang của TVN Insight, cùng nền sáng): hiện nguyên trang trong khung, không rút gọn (28/10/2026) */
+      main.innerHTML = seg + '<div class="v" style="margin-top:12px"><iframe class="frm" title="Toàn cảnh thị trường" src="../toancanh/?embed=1&theme=' + (document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) + '"></iframe><button class="ask" type="button" data-ask="Dòng tiền và ngành hôm nay nói gì, nên làm gì?">Hỏi TVN về Toàn cảnh ›</button></div>' + foot();
+      fit(main.querySelector("iframe"), ".wrap>header.top,#tvnqa-b,#tvnqa-p,#tvnqa-sh,.tvn-back{display:none!important}html,body{background:transparent!important}body{padding-bottom:0!important}.wrap{padding:0!important}");
+      Promise.all([LIVE(), eds()]).then(function (d) { tick(d[0], latestEd(d[1])); });
+      return;
+    }
+  }
+
+  /* ---------- BẢN TIN ---------- */
+  function vNews() {
+    setFrame("bantin", "Bản tin", "TVN Insight", false);
+    load(Promise.all([eds(), J("archive.json"), LIVE()]), function (d) {
+      var E = d[0], A = (d[1] && d[1].items) || [], list = Object.keys(E).map(function (k) { return E[k]; }).sort(function (a, b) { return String(b.updated).localeCompare(String(a.updated)); });
+      tick(d[2], latestEd(E)); tmBao(E);
+      /* V30 (09/12/2026): dưới tiêu đề (thường là câu hỏi) có câu kết luận; dòng tệp là chữ mô tả, không giống nút */
+      var h = list.map(function (j) {
+        var f = j.files || {}, co = [f.nghe ? "có bản nghe" : "", f.clip ? "có clip" : "", f.full ? "có PDF" : ""].filter(Boolean).join(" · ");
+        return '<a class="card" href="#bantin/' + j._k + '"><div class="row"><span class="tmw"><span class="lab">' + esc(edNhan(j)) + '</span>' + tmNhan(j._k) + '</span><span class="sm mute">' + hm(j.updated) + '</span></div><div class="hd">' + esc(tieuDe(j)) + '</div><div class="sm mute" style="margin-top:6px;font-size:13px;line-height:1.5">' + esc(concl(j)) + "</div>" + (co ? '<div class="sm mute" style="margin-top:6px">' + co + "</div>" : "") + "</a>";
+      }).join("");
+      var cur = {}; list.forEach(function (j) { cur[String(j.updated).slice(0, 10) + j._k] = 1; });
+      var old = A.filter(function (x) { return !cur[String(x.iso) + x.ed]; });
+      /* V30: Số cũ có chip lọc theo loại (chip nào không có số thì không hiện), nhóm theo tháng (tháng gần nhất mở sẵn, mỗi nhóm hiện 10 số, còn lại sau nút Xem thêm);
+         ô tìm có chữ thì mở mọi nhóm, bỏ giới hạn 10, lọc theo cả chip và chữ; số đếm trên đầu thẻ và đầu nhóm theo số dòng sau lọc */
+      var LOAI = [["", "Tất cả"], ["sang", "Sáng"], ["phien", "Chốt phiên"], ["tuan", "Chốt tuần"], ["cuoituan", "Cuối tuần"]];
+      var edOf = function (x) { return cuoiTuan(x) ? "cuoituan" : String(x.ed || ""); }, coL = {}, TH = {}, thang = [];
+      old.forEach(function (x) { coL[edOf(x)] = 1; var m = edIso(x).slice(0, 7); if (!/^\d{4}-\d\d$/.test(m)) m = ""; if (!TH[m]) { TH[m] = []; thang.push(m); } TH[m].push(x); });
+      thang.sort(function (a, b) { return a === "" ? 1 : b === "" ? -1 : b.localeCompare(a); });
+      var dongCu = function (x) { return '<a class="li" href="#bantin/' + esc(x.id) + '" data-ed="' + esc(edOf(x)) + '" data-s="' + esc((tieuDe(x) + " " + (x.key || "") + " " + x.date + " " + ED[x.ed] + (cuoiTuan(x) ? " cuối tuần" : "")).toLowerCase()) + '"><div class="sm mute">' + esc(edNhan(x).split(" · ")[0]) + " · " + esc(ngayDay(x)) + '</div><div style="font-weight:600;font-size:14px;line-height:1.4">' + esc(tieuDe(x)) + '</div>' + (concl(x) ? '<div class="ao">' + esc(concl(x)) + "</div>" : "") + "</a>"; };
+      var chipL = LOAI.filter(function (l) { return !l[0] || coL[l[0]]; });
+      h += '<section class="card"><div class="row"><span class="lab">Số cũ</span><span class="sm mute" id="asn">' + old.length + ' số</span></div>' +
+        (chipL.length > 2 ? '<div class="chips" id="ach" role="group" aria-label="Lọc số cũ theo loại bản tin" style="margin-top:10px">' + chipL.map(function (l) { return '<button type="button" class="chip" data-f="' + l[0] + '" aria-pressed="' + !l[0] + '">' + l[1] + "</button>"; }).join("") + "</div>" : "") +
+        '<input class="inp" id="as" type="search" aria-label="Tìm trong số cũ" placeholder="Từ khóa hoặc ngày, ví dụ 23/10" style="margin:10px 0 4px;width:100%"><div id="al">' +
+        thang.map(function (m, i) { var p = m.split("-"); return '<details class="thg" data-m="' + m + '"' + (i ? "" : " open") + "><summary><span>" + (m ? "Tháng " + p[1] + "/" + p[0] : "Khác") + ' · <span class="tn">' + TH[m].length + "</span> số</span></summary><div>" + TH[m].map(dongCu).join("") + '</div><button class="btn" type="button" data-xt="1" style="width:100%;margin:6px 0 10px;display:none"></button></details>'; }).join("") + "</div></section>";
+      /* V30: lịch phát hành (theo mục hỏi đáp lịch bản tin của kho_public.py) */
+      h += '<div class="src">Bản tin sáng 06:00 thứ Hai đến thứ Sáu · Chốt phiên 17:00 các ngày giao dịch · Chốt tuần 08:00 thứ Bảy · Nhịp thị trường 11:50 và 15:20.</div>';
+      afterQ.push(function () {
+        var s = $("as"), al = $("al"), ach = $("ach"), loc = "", mo = {}; if (!al) return;
+        var ap = function () {
+          var v = s ? s.value.trim().toLowerCase() : "", tong = 0;
+          [].forEach.call(al.querySelectorAll("details.thg"), function (g) {
+            var n = 0, an = 0, gioi = v || mo[g.getAttribute("data-m")] ? 1e9 : 10;
+            [].forEach.call(g.querySelectorAll("a.li"), function (a) {
+              var ok = (!loc || a.getAttribute("data-ed") === loc) && (!v || a.getAttribute("data-s").indexOf(v) >= 0);
+              if (ok) n++;
+              a.style.display = ok && n <= gioi ? "" : "none"; if (ok && n > gioi) an++;
+              a.style.borderTop = ok && n === 1 ? "0" : "";   /* dòng hiện đầu tiên của nhóm sau lọc không có vạch trên */
+            });
+            tong += n; g.style.display = n ? "" : "none"; g.querySelector(".tn").textContent = n;
+            var b = g.querySelector("[data-xt]"); b.style.display = an ? "" : "none"; b.textContent = "Xem thêm " + an + " số";
+            if (v && n) g.open = true;
+          });
+          $("asn").textContent = tong + " số";
+        };
+        if (s) s.addEventListener("input", ap);
+        if (ach) ach.addEventListener("click", function (e) { var c = e.target.closest("[data-f]"); if (!c) return; loc = c.getAttribute("data-f"); [].forEach.call(ach.children, function (x) { x.setAttribute("aria-pressed", String(x === c)); }); ap(); });
+        al.addEventListener("click", function (e) { var b = e.target.closest("[data-xt]"); if (!b) return; mo[b.parentNode.getAttribute("data-m")] = 1; ap(); });
+        ap();
+      });
+      return '<div class="v rd">' + h + "</div>";
+    });
+  }
+  /* V29 (09/12/2026): dải số của bài nhúng "Đọc toàn bài" khoác da khung: hàng chữ trên nền trang, không còn là dải tối thứ hai dưới dải số của khung
+     (số cũ vẫn cần dải số của chính nó). Chỉ chèn khi bài nằm trong khung; bài mở riêng và bản PDF không đổi */
+  var DA_TICK = ".tick{background:transparent!important;color:var(--tx,#1B2130)!important;border-top:1px solid var(--ln,#E2DDD2);border-bottom:1px solid var(--ln,#E2DDD2)}.ti{border-right-color:var(--ln,#E2DDD2)!important}.ti .l,.ti .c{color:var(--mu,#5F687A)!important}.ti .c.up{color:var(--up,#1E7A46)!important}.ti .c.dn{color:var(--down,#A93434)!important}.ti .c.up:before{border-bottom-color:var(--up,#1E7A46)!important}.ti .c.dn:before{border-top-color:var(--down,#A93434)!important}";
+  /* V49 (10/12/2026): thẻ trong bài nhúng cùng góc (14 px), cùng màu viền (#DCE2EC) với thẻ của khung. Chỉ đổi --ln ở nền sáng:
+     luật nền tối của bài (:root:not([data-theme=light]), :root[data-theme=dark]) ưu tiên cao hơn :root nên vẫn giữ màu viền tối của bài */
+  var DA_THE = ":root{--ln:#DCE2EC}.site .card{border-radius:14px}";
+  /* GoldenKey ý 4 (10/12/2026): số trước, số sau cùng loại bản tin (Sáng, Chốt phiên, Chốt tuần, Cuối tuần như chip Số cũ) theo archive.json, xếp theo ngày.
+     Số đang có ở sang.json, phien.json, tuan.json thì mở bằng khóa ngắn (#bantin/phien) để có đủ tệp và nhãn Mới */
+  function soTS(j, E, A) {
+    var loai = function (x) { return cuoiTuan(x) ? "cuoituan" : String(x.ed || x._k || ""); }, ma = function (x) { return x.id || (edIso(x).replace(/-/g, "") + "-" + (x._k || x.ed)); };
+    var L = loai(j), m0 = ma(j), d0 = edIso(j), idE = {};
+    Object.keys(E || {}).forEach(function (k) { idE[ma(E[k])] = k; });
+    var ds = A.filter(function (x) { return x && x.id && x.id !== m0 && loai(x) === L && /^\d{4}-\d\d-\d\d$/.test(edIso(x)); }).sort(function (a, b) { return edIso(a).localeCompare(edIso(b)) || String(a.updated).localeCompare(String(b.updated)); });
+    var tr = null, sau = null;
+    ds.forEach(function (x) { var d = edIso(x); if (d < d0) tr = x; else if (d > d0 && !sau) sau = x; });
+    var the = function (x, nhan, c) { return '<a class="card' + c + '" href="#bantin/' + esc(idE[x.id] || x.id) + '"><span class="lab">' + nhan + " · " + esc(ngayDay(x)) + '</span><div class="hd">' + esc(tieuDe(x)) + "</div></a>"; };
+    return tr || sau ? '<nav class="sotr" aria-label="Số trước và số sau">' + (tr ? the(tr, "Số trước", "") : "") + (sau ? the(sau, "Số sau", " n2") : "") + "</nav>" : "";
+  }
+  /* GoldenKey ý 4: mục lục của bài nhúng "Đọc toàn bài" (cùng nguồn), dựng từ section[data-title] của chính bài, chỉ khi bài có hơn 3 phần; bấm thì cuộn trang tới phần đó (khung cao theo nội dung, không cuộn lồng) */
+  function mucLuc(fr) {
+    try {
+      var dd = fr.contentDocument; if (!dd || fr.__ml) return;
+      var ps = [].filter.call(dd.querySelectorAll("section[data-title][id]"), function (x) { return x.id !== "top" && String(x.getAttribute("data-title") || "").trim(); });
+      if (ps.length <= 3) return; fr.__ml = 1;
+      fr.insertAdjacentHTML("beforebegin", '<nav class="card mlb" aria-label="Mục lục bài"><h2 class="lab">Mục lục · ' + ps.length + ' phần</h2><div class="chips">' + ps.map(function (x) { return '<button type="button" class="chip" data-ml="' + esc(x.id) + '">' + esc(String(x.getAttribute("data-title")).trim()) + "</button>"; }).join("") + "</div></nav>");
+    } catch (e) { }
+  }
+  function vReader(id) {
+    setFrame("bantin", "Bản tin", "Đang mở", true);
+    load(Promise.all([eds(), J("archive.json"), LIVE()]), function (d) {
+      var E = d[0], j = E[id], A = (d[1] && d[1].items) || [];
+      if (!j) { j = A.filter(function (x) { return x.id === id; })[0]; if (j) j._k = j.ed; }
+      tick(d[2], latestEd(E));
+      tmBao(E); if (TM && E[id]) { try { TM.daXem("ban_tin", [TM_MA[id]]); } catch (e) { } tmNav(); }
+      if (!j) return '<div class="err">Không tìm thấy số bản tin này.</div>';
+      var name = cuoiTuan(j) ? "Cuối tuần" : (ED[j._k] || "Bản tin"), f = j.files || {};   /* V7: số chốt phiên làm vào thứ Bảy, Chủ Nhật gọi là "Cuối tuần" */
+      setFrame("bantin", name + " " + (j.date_short || dmy(j.iso || j.updated)), "Bản tin", true);
+      var h = '<div class="lab">' + esc(name) + " · " + esc(ngayDay(j)) + (hm(j.updated) ? " · ra lúc " + hm(j.updated) : "") + '</div><h2 class="hd hd1">' + esc(tieuDe(j)) + "</h2>";
+      /* 14/11/2026: PDF, ảnh mở trong khung xem/ có nút Quay lại về đúng màn này (trước mở thẳng tệp, trên app cài vào máy không có đường về) */
+      var xemTep = function (p, nhan) { return "../xem/?p=doc&f=" + encodeURIComponent(p) + "&n=" + encodeURIComponent(nhan + " · " + name + " " + (j.date_short || "")) + "&b=" + encodeURIComponent(location.hash || "#homnay"); };
+      /* 13/11/2026: số cũ đã chuyển clip, nghe lên GitHub Releases (khóa rel trong archive.json, quy trình releases.yml của Vũ max): URL tuyệt đối, không thêm ../ */
+      var R = j.rel || {}, md = function (k) { return f[k] ? "../" + f[k] : (typeof R[k] === "string" && /^https:\/\//.test(R[k]) ? R[k] : ""); };
+      /* V29 (09/12/2026): hai hàng nút. Hàng phương tiện (Nghe, Clip) và trình phát ngay dưới tiêu đề, trước thẻ Kết luận; hàng tài liệu (PDF, Tóm tắt, Ảnh tóm gọn) sau thẻ Kết luận.
+         Số không có bản nghe và clip thì không có hàng trên */
+      var pt = [], acts = [];
+      if (md("nghe")) pt.push('<button class="btn" type="button" data-media="audio" data-src="' + esc(md("nghe")) + '">' + IC.nghe + ' Nghe</button>');
+      if (md("clip")) pt.push('<button class="btn" type="button" data-media="video" data-src="' + esc(md("clip")) + '">' + IC.clip + ' Clip</button>');
+      if (pt.length) h += '<div class="acts">' + pt.join("") + '</div><div id="media"></div>';
+      if (j.key) {   /* câu kết luận đứng riêng, in đậm; các câu diễn giải thành gạch đầu dòng (anh Vũ 18-19/10/2026: kết luận trước, không viết dài tuồn tuột) */
+        var kc = cau(plain(j.key).replace(/^[^:]{0,70}(kết luận)[^:]{0,70}:\s*/i, ""));
+        h += '<section class="card dk"><h2 class="lab" style="margin-bottom:6px">Kết luận</h2><div style="font-size:15px;line-height:1.6;font-weight:600">' + esc(cap(kc[0] || "")) + "</div>" +
+          (kc.length > 1 ? '<ul class="b" style="margin-top:10px;color:#D6DEEC">' + kc.slice(1).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") + "</section>";
+      }
+      if (f.full) acts.push('<a class="btn" href="' + xemTep(f.full, "PDF") + '">PDF</a>');
+      if (f.tomtat) acts.push('<a class="btn" href="' + xemTep(f.tomtat, "Tóm tắt") + '">Tóm tắt</a>');
+      if (f.tomgon) acts.push('<a class="btn" href="' + xemTep(f.tomgon, "Ảnh tóm gọn") + '">Ảnh tóm gọn</a>');
+      if (acts.length) h += '<div class="acts">' + acts.join("") + "</div>";
+      var sc = j.snap && j.snap.scen || [], rc = recoEd(j), kbK = khiKB(j, sc.length);   /* GoldenKey ý 2 */
+      /* V29: các dòng "Đứng ngoài" có ghi chú đúng nguyên mẫu "đứng ngoài, quan điểm không đổi (đóng X)" gom một dòng kèm giá đóng cửa trong ngoặc;
+         ghi chú có thêm chữ ("đã bán", "đã giảm một nửa", "chưa mua lại"...) giữ dòng riêng để không bớt chữ của bản tin đã phát hành (soát 10/12/2026); dưới 2 dòng khớp thì không gom */
+      var gomL = [], gomNhan = "", dsRc = [];
+      rc.forEach(function (r) { var m = /đứng ngoài/i.test(r[1] || "") ? /^\s*đứng ngoài,?\s*quan điểm không đổi\s*\(đóng ([\d.,]+)\)\s*\.?\s*$/i.exec(r[3] || "") : null; if (m) { if (!gomL.length) { dsRc.push(null); gomNhan = r[1]; } gomL.push(esc(r[0]) + " (" + esc(m[1]) + ")"); } else dsRc.push(r); });
+      if (gomL.length < 2) dsRc = rc;
+      var dongRc = function (r) {
+        if (!r) return '<div class="li"><div class="row"><b>' + gomL.length + ' mã</b><span class="tag ' + tagCls(gomNhan) + '">' + esc(gomNhan) + '</span></div><div class="sm" style="margin-top:3px">Quan điểm không đổi: ' + gomL.join(", ") + '.</div><div class="sm mute" style="margin-top:2px">Trong ngoặc là giá đóng cửa.</div></div>';
+        return '<div class="li"><div class="row"><b>' + esc(r[0]) + '</b><span class="tag ' + tagCls(r[1]) + '">' + esc(r[1]) + '</span></div><div class="sm" style="margin-top:3px">' + esc(r[3] || "") + (coGia(r[4]) || coGia(r[5]) ? ' <span class="mute">' + (coGia(r[4]) ? "· mục tiêu " + esc(r[4]) : "") + (coGia(r[4]) && coGia(r[5]) ? " " : "") + (coGia(r[5]) ? "· cắt lỗ " + esc(r[5]) : "") + "</span>" : "") + "</div></div>";
+      };
+      if (sc.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:8px">Kịch bản</h2>' + sc.map(function (s, i) { return dongKB(s, i, kbK); }).join("") + "</section>";
+      if (rc.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">Khuyến nghị trong số này</h2>' + dsRc.map(dongRc).join("") + "</section>";
+      else if (edKhoa(j)) { var dm0 = recoDem(j); h += '<div class="sm mute" style="margin:2px 0 12px">Khuyến nghị theo mã' + (dm0 ? " (" + esc(dm0) + ")" : "") + ' dành cho thành viên VIP.</div>'; }   /* P1: bảng mã đã gỡ thì một dòng ngắn thay khối */
+      if (f.dashboard) h += '<button class="btn pr" type="button" id="full" data-src="../' + esc(f.dashboard) + '" style="width:100%">Đọc toàn bài</button><div id="fullw"></div>';
+      h += '<button class="ask" type="button" data-ask="Tóm tắt và giải thích ' + esc(name.toLowerCase()) + " " + esc(j.date_short || dmy(edIso(j))) + ': điều quan trọng nhất là gì, nên làm gì?">Hỏi TVN về bản tin này ›</button>';
+      h += soTS(j, E, A);   /* GoldenKey ý 4: số trước, số sau ở cuối màn đọc */
+      afterQ.push(function () {
+        /* 10/12/2026: #main sống suốt phiên, mỗi lần mở màn đọc lại gắn thêm trình nghe nên sau N số đã xem, bấm "Đọc toàn bài" tải N khung bài chồng nhau (và N mục lục).
+           Trình nghe chỉ tra DOM (#media, #fullw, nút #full), không giữ biến của số đang mở, nên gắn một lần là đủ */
+        if (main.__docNghe) return; main.__docNghe = 1;
+        main.addEventListener("click", function m(e) {
+          var b = e.target.closest("[data-media]"); if (b) { var t = b.getAttribute("data-media"); $("media").innerHTML = t === "audio" ? '<audio controls autoplay style="width:100%;margin-top:6px" src="' + b.getAttribute("data-src") + '"></audio>' : '<video controls autoplay playsinline style="width:100%;border-radius:12px;margin-top:6px" src="' + b.getAttribute("data-src") + '"></video>'; }
+          var fb = e.target.closest("#full"); if (fb) { fb.remove(); var fr = document.createElement("iframe"); fr.className = "frm"; fr.title = "Toàn bài"; fr.src = fb.getAttribute("data-src"); $("fullw").appendChild(fr); fit(fr, ".mast,#tvnqa-b,#tvnqa-p,#tvnqa-sh,#tvnrn,.tvn-back,#tvg-b{display:none!important}body{background:transparent!important}" + DA_TICK + DA_THE); fr.addEventListener("load", function () { mucLuc(fr); }); }
+          var ml = e.target.closest("[data-ml]"), fw = ml && $("fullw"), fq = fw && fw.querySelector("iframe");
+          if (fq) { try { var el = fq.contentDocument.getElementById(ml.getAttribute("data-ml")), tp = $("top"), dinh = tp && /sticky|fixed/.test(getComputedStyle(tp).position) ? tp.getBoundingClientRect().height : 0;
+            if (el) window.scrollTo({ top: Math.max(0, fq.getBoundingClientRect().top + (window.scrollY || 0) + el.getBoundingClientRect().top - dinh - 8), behavior: "smooth" }); } catch (x) { } }
+        });
+      });
+      return '<div class="v rd">' + h + "</div>";
+    });
+  }
+  /* khung con cùng nguồn (jukytwo.github.io): ẩn đầu trang, thanh mục, nút hỏi riêng của trang con; cao theo nội dung, không cuộn lồng */
+  function fit(fr, css, font) {
+    fr.addEventListener("load", function () {
+      try {
+        var dd = fr.contentDocument; if (!dd) return;
+        var st = dd.createElement("style"); st.textContent = css || ""; dd.head.appendChild(st);
+        if (font) { var lk = dd.createElement("link"); lk.rel = "stylesheet"; lk.href = font; dd.head.appendChild(lk); }
+        dd.documentElement.classList.add("tvn-khung");
+        // chiều cao theo đáy nội dung thật (co được khi trang ngắn lại); trang có tvn-khung.js gửi số đo qua tin nhắn {tvn:"h"} thì dùng số đó
+        // 15/11/2026: cao lên thì đặt ngay, thấp xuống thì chờ nội dung đứng yên 1,5 giây mới thu. Trang Vĩ mô dựng lại khi khung đổi cỡ (sự kiện resize) rồi
+        // tự nới vùng chạm, nên đặt cao/thấp ngay lập tức tạo vòng lặp, nội dung nhảy liên tục (anh Vũ báo 15/11 22:24).
+        var last = 0, hTm = 0, ap = function (hh) { last = hh; fr.style.minHeight = "0"; fr.style.height = hh + "px"; };
+        var dat = function (hh) { hh = Math.min(40000, Math.max(120, Math.ceil(hh))); clearTimeout(hTm); if (hh > last + 4) ap(hh); else if (hh < last - 4) hTm = setTimeout(function () { ap(hh); }, 1500); };
+        var set = function () { if (fr.__tvnH || !fr.isConnected || !fr.contentWindow) return; var b = dd.body; if (!b) return; dat(b.getBoundingClientRect().bottom + (fr.contentWindow.scrollY || 0) + 2); };
+        if (!fr.__tvnNghe) { fr.__tvnNghe = 1; window.addEventListener("message", function (ev) { if (ev.source === fr.contentWindow && ev.data && (ev.data.tvn === "h" || ev.data.tvn === "cao") && ev.data.h > 0) { fr.__tvnH = 1; dat(ev.data.h); } }); }
+        set(); if (window.ResizeObserver) new ResizeObserver(set).observe(dd.body); setTimeout(set, 1500); setTimeout(set, 4000);
+        dd.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[href]"); if (!a) return; var href = a.getAttribute("href") || ""; if (/^(\.\.\/)*(index\.html)?(#|$)/.test(href) && /TVN Insight/.test(a.textContent)) { e.preventDefault(); location.hash = "#homnay"; } });
+      } catch (e) { fr.style.height = "calc(100vh - 160px)"; }
+    });
+  }
+
+  /* ---------- HỎI & PHÂN TÍCH ---------- */
+  /* V32 (anh Vũ duyệt 09/12/2026, đổi cùng Hub): "Cào tin & phân tích" thành "Phân tích theo yêu cầu". V48: "Hàm ý & chính sách" dời sang Thị trường (#thitruong/hamy), khóa hamy giữ ở đây làm nguồn chung */
+  var SUBS = {
+    hamy: ["Hàm ý & chính sách", HUB + "?embed=1&khoi=hamy,cs"],
+    baocao: ["Báo cáo đã làm", HUB + "?embed=1&khoi=bc"],
+    caotin: ["Phân tích theo yêu cầu", HUB + "?embed=1&khoi=run"]
+  };
+  var SUBCSS = "#tvnF-dau,#tvnF-day,.qa-fab,#vmBackF,#tvnqa-b,#tvnqa-p,.tvnF-dau{display:none!important}html,body{background:transparent!important}body{padding-bottom:0!important}";
+  function T0(iso) { var t = Date.parse(String(iso || "").slice(0, 10)); return isNaN(t) ? 99 : (Date.parse(vnNow().iso) - t) / 864e5; }
+  function vAsk(sub, qs) {
+    if (sub === "vimo") { location.replace("#thitruong/vimo"); return; }   /* đường dẫn cũ #hoi/vimo (trước 15/11/2026) */
+    if (sub === "hamy") { location.replace("#thitruong/hamy" + (qs ? "?" + qs : "")); return; }   /* V48: đường dẫn cũ #hoi/hamy (trước 09/12/2026) */
+    if (sub && SUBS[sub]) {
+      setFrame("hoi", SUBS[sub][0], "Hỏi TVN", true);
+      var th = document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      var u = SUBS[sub][1] + (SUBS[sub][1].indexOf("?") >= 0 ? "&" : "?") + "theme=" + th;
+      var m = /(?:^|&)ma=([^&]+)/.exec(qs || "");
+      var moKhung = function () {
+        main.innerHTML = '<div class="v"><iframe class="frm" title="' + esc(SUBS[sub][0]) + '" src="' + esc(u) + '"></iframe></div>' + foot();
+        fit(main.querySelector("iframe"), SUBCSS);
+      };
+      if (sub === "caotin" && m) {
+        /* P1 vá soát Fable (10/12/2026): đường #hoi/caotin?ma=<mã> mở thẳng phân tích theo mã; số mới nhất đã gỡ bảng mã (edKhoa) thì chặn như ô nhập (dòng mời VIP) */
+        u += "&the=dn&ma=" + m[1];
+        var tk = {}; load.cur = tk;
+        main.innerHTML = '<div class="v"><div class="skel"></div></div>';
+        var chan = function () {   /* không tải được số thì cũng chặn (không mở thẳng theo mã) */
+          main.innerHTML = '<div class="v rd"><section class="card"><h2 class="ct">Phân tích theo yêu cầu</h2><div style="margin-top:8px">' +
+            vipMoi("Phân tích theo mã cổ phiếu dành cho thành viên VIP.") + '</div><div class="acts" style="margin-top:10px"><a class="btn" href="#hoi">Hỏi TVN ›</a></div></section></div>' + foot();
+          after();
+        };
+        eds().then(function (E) {
+          if (load.cur !== tk) return;
+          if (edKhoa(latestEd(E))) chan(); else moKhung();
+        }).catch(function () { if (load.cur === tk) chan(); });
+        return;
+      }
+      moKhung();
+      return;
+    }
+    setFrame("hoi", "Hỏi TVN", "Hỏi TVN · phân tích theo yêu cầu", false);   /* 15/11/2026: tiêu đề trùng tên mục trên thanh (thư da, mục E); V32: dòng phụ theo tên mới */
+    load(Promise.all([eds(), LIVE()]), function (d) {
+      tick(d[1], latestEd(d[0]));
+      var h = '<section class="card dk"><h2 class="ct" style="font-size:var(--fz-6)">Hỏi TVN</h2><div class="sm" style="color:var(--on-navy-mute);margin:2px 0 12px">Một chỗ hỏi cho thị trường, mã cổ phiếu, vĩ mô.</div><form class="askf" style="display:flex;gap:8px"><label for="aq" style="position:absolute;left:-9999px">Câu hỏi</label><input class="inp" id="aq" placeholder="Ví dụ: tỷ giá tác động gì?"><button class="btn au" type="submit">Hỏi</button></form><div class="chips" style="margin-top:10px">' +
+        ["Hôm nay nên làm gì?", "Khối ngoại hôm nay mua bán gì?", "Khối ngoại đang mua ngành nào?", "Lãi suất, tỷ giá tác động gì tới cổ phiếu?"]   /* P1 (10/12/2026): bỏ câu gợi ý theo mã "HPG còn mua được không?" */.map(function (c) { return '<button type="button" class="chip" style="background:transparent;color:#E7ECF5;border-color:#7C8DB0" data-ask="' + esc(c) + '">' + esc(c) + "</button>"; }).join("") + "</div></section>";
+      /* P1 (10/12/2026): bản tin đã gỡ bảng mã (edKhoa) thì ẩn ô nhập mã, thay bằng dòng mời VIP; dữ liệu cũ giữ ô nhập như trước */
+      var khoaA = edKhoa(latestEd(d[0]));
+      h += '<section class="card"><div class="row" style="flex-wrap:wrap;row-gap:2px"><h2 class="ct">Phân tích theo yêu cầu</h2><span class="sm mute">báo cáo sau 10–70 phút</span></div>' +
+        (khoaA ? '<div style="margin-top:8px">' + vipMoi("Phân tích theo mã cổ phiếu dành cho thành viên VIP.") + "</div>"
+          : '<form id="ctf" style="display:flex;gap:8px;margin-top:10px"><label for="ctm" style="position:absolute;left:-9999px">Mã, ngành hoặc câu hỏi</label><input class="inp" id="ctm" placeholder="Mã hoặc ngành, ví dụ HPG"><button class="btn pr" type="submit">Gửi yêu cầu</button></form>') + "</section>";
+      /* V48 (anh Vũ duyệt 09/12/2026): thẻ "Hàm ý & chính sách" dời sang Thị trường (tab Vĩ mô); còn một thẻ nên không chia cột. V32: lời mô tả theo tên mới */
+      h += '<a class="card" href="#hoi/baocao"><div class="row"><h2 class="ct">Báo cáo đã làm</h2><span class="go">›</span></div><div class="sm mute" style="margin-top:4px;font-size:13px;line-height:1.5">Các báo cáo phân tích theo yêu cầu, kèm PDF và ảnh 1 trang.</div></a>';
+      afterQ.push(function () { var ctf = $("ctf"); if (ctf) ctf.addEventListener("submit", function (e) { e.preventDefault(); var v = $("ctm").value.trim().toUpperCase(); location.hash = "#hoi/caotin" + (v ? "?ma=" + encodeURIComponent(v) : ""); }); });
+      return '<div class="v rd">' + h + "</div>";
+    });
+  }
+
+  /* ---------- KHUYẾN NGHỊ ---------- */
+  function vReco() {
+    setFrame("khuyennghi", "Khuyến nghị", "TVN Insight", false);
+    load(Promise.all([DMK(), eds(), LIVE()]), function (d) {
+      var D = d[0]; tick(d[2], latestEd(d[1]));
+      if (!D) return '<div class="err">Chưa tải được danh mục khuyến nghị. ' + NUT_TL + "</div>";
+      var k = D.kpi || {}, P = Array.isArray(D.positions) ? D.positions : [];
+      /* P1 (10/12/2026): dm.json công khai đã gỡ phần theo mã (khoa_ma, positions rỗng): Đọc nhanh đọc kpi.open, kpi.dem_bac, kpi.nhom, kpi.ok_t2;
+         biểu đồ danh mục so VN-Index giữ; thẻ mã và bảng Đã kết thúc thay bằng một thẻ VIP (theVIP). Còn positions (dữ liệu cũ, bước 2 VIP) thì như trước */
+      var khoa = khoaMa(D) || !P.length;
+      var open = P.filter(function (p) { return !p.closed; }), done = P.filter(function (p) { return p.closed; });
+      /* V2 (16/11/2026): một định nghĩa, ghi rõ phạm vi: vị thế đã đóng và vị thế đang mở tính riêng; đếm đúng theo bậc (8 nắm giữ, không "nắm giữ hoặc mua") */
+      var bq = function (a) { var v = a.map(function (p) { return p.now; }).filter(function (x) { return x != null && isFinite(x); }); return v.length ? v.reduce(function (s, x) { return s + x; }, 0) / v.length : null; };
+      var so = function (v) { return v != null && v !== "" && isFinite(+v) ? +v : null; }, chon = function (o, ks) { for (var i = 0; i < ks.length; i++) if (so(o[ks[i]]) != null) return so(o[ks[i]]); return null; };
+      var dem = {}, od = []; open.forEach(function (p) { var a = (p.cur && p.cur.a) || "Khác"; if (!dem[a]) { dem[a] = 0; od.push(a); } dem[a]++; });
+      var DB = khoa && k.dem_bac && typeof k.dem_bac === "object" && !Array.isArray(k.dem_bac) ? k.dem_bac : null;   /* P1: số mã đang theo dõi theo bậc {"Nắm giữ": 4, "Đứng ngoài": 9} */
+      if (DB) Object.keys(DB).forEach(function (a) { if (so(DB[a]) > 0) { dem[a] = so(DB[a]); od.push(a); } });
+      var tong = !khoa ? open.length : so(k.open) != null ? so(k.open) : od.length ? od.reduce(function (s, a) { return s + dem[a]; }, 0) : null;
+      /* V4 (09/12/2026): tách thống kê mua, nắm giữ với khuyến nghị tránh theo trường g của dm.json ("long" | "avoid"); chỉ dùng chữ nhãn khi thiếu g.
+         Với nhóm tránh: "đúng hướng" = ok_now (giá đi đúng chiều tránh), số giá không tô màu tốt xấu */
+      var laTranh = function (p) { return p.g ? p.g === "avoid" : /tránh|đứng ngoài|bán|giảm/i.test((p.cur && p.cur.a) || ""); };
+      var oL = open.filter(function (p) { return !laTranh(p); }), oA = open.filter(laTranh), dL = done.filter(function (p) { return !laTranh(p); }), dA = done.filter(laTranh);
+      var lai = function (a) { return a.filter(function (p) { return p.now > 0; }).length; }, dung = function (a) { return a.filter(function (p) { return p.ok_now === true; }).length; };
+      var pt = function (a, b) { return b ? num(a / b * 100) + "%" : "–"; }, pc = function (v, d) { return v == null || !isFinite(v) ? "–" : sg(v, d) + "%"; };
+      /* V53: kpi.nhom.{open_long, open_avoid, done_long, done_avoid} của dm.json (build_dash track_update) dạng {"n": số lượng, "lai": số có lãi, "dung": số đúng hướng, "bq": bình quân %}
+         đọc trước: nhóm mua, nắm giữ lấy "lai", nhóm tránh lấy "dung"; trường nào thiếu thì đếm từ positions như cũ; "bq" tự tính từ positions khi có (trường đã làm tròn, đọc lại rồi làm tròn lần hai lệch 0,1 điểm), không có mới đọc trường. kpi.open_long, open_avoid là số đếm nên không đọc.
+         P1: positions rỗng thì n, lai/dung, bq đều đọc từ trường; thiếu "lai"/"dung" thì bỏ vế đó (không đếm từ mảng rỗng ra 0) */
+      var KN = k.nhom && typeof k.nhom === "object" ? k.nhom : {};
+      var nhom = function (x, a, f, kOk) { var o = x && typeof x === "object" && !Array.isArray(x) ? x : {}, n = chon(o, ["n", "so_luong"]); if (n == null) return { n: a.length, ok: f(a), bq: bq(a) }; var ok = chon(o, [kOk]), b = bq(a); return { n: n, ok: ok != null ? ok : a.length ? f(a) : null, bq: b != null ? b : chon(o, ["bq", "binh_quan"]) }; };
+      var GoL = nhom(KN.open_long, oL, lai, "lai"), GoA = nhom(KN.open_avoid, oA, dung, "dung"), GdL = nhom(KN.done_long, dL, lai, "lai"), GdA = nhom(KN.done_avoid, dA, dung, "dung");
+      var qi = function (b, t) { return '<div class="qi"><span class="e" aria-hidden="true"></span><div><b>' + b + ":</b> " + t + "</div></div>"; };   /* ô chấm vàng đầu dòng (V25) */
+      var h = '<section class="card hi"><h2 class="lab" style="margin-bottom:8px">Đọc nhanh</h2>' +
+        (tong != null && (!khoa || tong > 0) ? qi(num(tong) + " mã đang theo dõi", od.length ? od.map(function (a) { return num(dem[a]) + " " + esc(a.toLowerCase()); }).join(", ") + "." : (khoa ? "chi tiết từng mã dành cho thành viên VIP." : ".")) : "") +
+        (GoL.n ? qi(GoL.n + " vị thế " + (dem["Nắm giữ"] === GoL.n ? "nắm giữ" : "mua, nắm giữ") + " đang mở", "bình quân đến nay " + pc(GoL.bq, 1) + ".") : "") +
+        (GoA.n ? qi(GoA.n + " mã đang đứng ngoài", (GoA.ok != null ? GoA.ok + " đúng hướng, giá" : "giá") + " bình quân từ ngày khuyến nghị " + pc(GoA.bq, 1) + ".") : "") +
+        (GdL.n ? qi(GdL.n + " vị thế mua, nắm giữ đã đóng", (GdL.ok != null ? GdL.ok + " có lãi (" + pt(GdL.ok, GdL.n) + "), bình" : "bình") + " quân " + pc(GdL.bq, 2) + ".") : "") +
+        (GdA.n ? qi(GdA.n + " khuyến nghị tránh (đứng ngoài, giảm tỷ trọng, bán) đã kết thúc", (GdA.ok != null ? GdA.ok + " đúng hướng (" + pt(GdA.ok, GdA.n) + "), giá" : "giá") + " bình quân " + pc(GdA.bq, 2) + ".") : "") +
+        (Array.isArray(k.ok_t2) && so(k.ok_t2[0]) != null && so(k.ok_t2[1]) ? qi("Đúng hướng sau 2 phiên (T+2)", k.ok_t2[0] + "/" + k.ok_t2[1] + " (" + pt(k.ok_t2[0], k.ok_t2[1]) + "), gồm cả vị thế đã đóng và đang mở.") : "") +
+        (oL.length + oA.length ? '<div class="sm" style="margin-top:8px"><b>Nắm giữ</b> = giữ phần đang có; điểm mua mới xem TVN-Trading.</div>' : "") +   /* V3: một dòng, đặt một lần; không ghi bậc TVN-Trading từng mã (gói VIP). P1: chỉ khi có thẻ mã */
+        (D.updated_px || D.updated ? '<div class="sm mute" style="margin-top:6px">Giá đóng cửa tới ' + esc(dmy(D.updated_px || D.updated)) + "</div>" : "") + "</section>";
+      /* C3c: đường danh mục so VN-Index, ngay dưới Đọc nhanh (dm.json › chart, gốc 100) */
+      var CHd = D.chart;
+      if (CHd && CHd.days && CHd.days.length > 1 && Array.isArray(CHd.port) && Array.isArray(CHd.vni)) h += '<section class="card"><div class="row"><span class="lab">Danh mục khuyến nghị so VN-Index</span><span class="sm mute">gốc 100 ngày ' + esc(dmy(CHd.days[0])) + "</span></div>" + chBox({ alt: "Danh mục khuyến nghị so với VN-Index", h: 180, yf: function (v) { return num(v, 0); }, x: CHd.days, lines: [{ v: CHd.vni, cls: "ln" }, { v: CHd.port, cls: "ln2" }] }) +
+        '<div class="chl"><span><i style="background:var(--gold-text)"></i>Danh mục ' + num(CHd.port[CHd.port.length - 1], 2) + '</span><span><i style="background:var(--navy)"></i>VN-Index ' + num(CHd.vni[CHd.vni.length - 1], 2) + "</span></div></section>";
+      var px = function (v) { return v == null || v === "" ? "–" : typeof v === "number" ? num(v * 1000) : esc(v); };
+      var huong = function (p) { return p.ok_now === true ? '<span class="tag g">Đúng hướng</span>' : p.ok_now === false ? '<span class="tag n">Chưa đúng hướng</span>' : ""; };
+      if (!khoa) h += '<div class="cols2">' + oL.concat(oA).map(function (p) {   /* nắm giữ trước, đứng ngoài sau */
+        var c = p.cur || {}, tr = laTranh(p), c3 = function (v) { return tr ? "" : cls(v, 1); }, mg = [];
+        if (coGia(c.tgt)) mg.push("Mục tiêu " + px(c.tgt)); if (coGia(c.sl)) mg.push("cắt lỗ " + px(c.sl));   /* V9: vế nào thiếu thì bỏ vế đó */
+        return '<section class="card"><div class="row"><b style="font-size:18px">' + esc(p.tk) + '</b><span style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px"><span class="tag ' + tagCls(c.a) + '">' + esc(c.a || "") + "</span>" + (tr ? huong(p) : "") + '</span></div><div style="font-size:13.5px;margin-top:6px">' + esc(c.zone || "") + "</div>" + (mg.length ? '<div class="sm mute" style="margin-top:3px">' + cap(mg.join(" · ")) + "</div>" : "") +
+          '<div class="g2 g3k" style="margin-top:8px;grid-template-columns:repeat(3,minmax(0,1fr))"><div class="tile"><div class="t">Sau 2 phiên</div><div class="n ' + c3(p.t2) + '">' + pc(p.t2, 1) + '</div></div><div class="tile"><div class="t">' + (tr ? "Giá từ ngày khuyến nghị" : "Đến nay") + '</div><div class="n ' + c3(p.now) + '">' + pc(p.now, 1) + '</div></div><div class="tile"><div class="t">So VN-Index (điểm %)</div><div class="n ' + c3(p.alpha) + '">' + (p.alpha == null ? "–" : sg(p.alpha, 1)) + "</div></div></div>" +
+          '<div class="sm mute" style="margin-top:6px">Từ ' + esc(dmy((p.start || [])[0])) + " · giữ quan điểm qua " + num(p.n_calls) + ' bản tin</div><button class="ask" type="button" data-ask="Phân tích ' + esc(p.tk) + ': còn nên ' + esc(String(c.a || "").toLowerCase()) + ' không, vùng giá cần quan sát?">Hỏi TVN về ' + esc(p.tk) + " ›</button></section>";
+      }).join("") + "</div>";
+      /* bảng Đã kết thúc: hai khối gập, 4 cột để không cuộn ngang ở 375; ô Mã hai dòng (bậc cuối, khoảng ngày; khối tránh thêm kết quả hướng) */
+      var bangDong = function (a, tr, ten) {
+        return "<details><summary>" + ten + " · " + a.length + '</summary><div class="tw"><table class="t" style="margin-bottom:6px"><thead><tr><th>Mã</th><th style="white-space:normal">Sau 2 phiên</th><th>Đến lúc đóng</th><th>So VNI</th></tr></thead><tbody>' + a.map(function (p) {
+          var c = p.cur || {}, c3 = function (v) { return tr ? "" : cls(v, 1); }, kq = tr ? (p.ok_now === true ? " · đúng hướng" : p.ok_now === false ? " · chưa đúng hướng" : "") : "";
+          return '<tr><td style="white-space:normal"><b>' + esc(p.tk) + "</b>" + (c.a ? " · " + esc(c.a) : "") + '<br><span class="sm mute">' + esc(dmy((p.start || [])[0])) + (p.end_day ? " – " + esc(dmy(p.end_day)) : "") + kq + '</span></td><td class="' + c3(p.t2) + '">' + pc(p.t2, 1) + '</td><td class="' + c3(p.now) + '">' + pc(p.now, 1) + '</td><td class="' + c3(p.alpha) + '">' + (p.alpha == null ? "–" : sg(p.alpha, 1)) + "</td></tr>";
+        }).join("") + "</tbody></table></div></details>";
+      };
+      if (!khoa && done.length) h += '<section class="card" style="padding:4px 14px">' + (dL.length ? bangDong(dL, false, "Mua, nắm giữ đã đóng") : "") + (dA.length ? bangDong(dA, true, "Tránh đã kết thúc") : "") + '<div class="src" style="margin:4px 0 10px">So VNI: chênh lệch so với VN-Index, tính bằng điểm %.</div></section>';
+      /* P1: thẻ VIP thay thẻ mã và bảng Đã kết thúc; số vị thế đã đóng chỉ còn số tổng ở Đọc nhanh (kpi.nhom) */
+      if (khoa) h += '<section class="card" style="border-color:var(--gold)"><h2 class="lab" style="margin-bottom:6px">Khuyến nghị theo mã</h2>' +
+        vipMoi("Khuyến nghị theo mã dành cho thành viên VIP.", "Khuyến nghị theo mã (vùng mua, mục tiêu, cắt lỗ, kết quả từng mã) dành cho thành viên VIP.") + "</section>";
+      return '<div class="v">' + h + "</div>";
+    });
+  }
+
+  /* ---------- điều hướng bằng #: nút Back của máy quay lại màn trước ---------- */
+  function route() {
+    var raw = (location.hash || "#homnay").slice(1), qi = raw.indexOf("?"), qs = qi >= 0 ? raw.slice(qi + 1) : "", parts = (qi >= 0 ? raw.slice(0, qi) : raw).split("/"), sec = parts[0] || "homnay", sub = parts[1] || "";
+    var prev = route.sec; route.sec = sec + "/" + sub;
+    document.documentElement.classList.remove("tvnqa-open");
+    if (prev !== route.sec) window.scrollTo(0, 0);
+    if (sec === "thitruong") return vMarket(sub, qs);
+    if (sec === "bantin") return sub ? vReader(sub) : vNews();
+    if (sec === "hoi") return vAsk(sub, qs);
+    if (sec === "khuyennghi") return vReco();
+    return vHome();
+  }
+  window.addEventListener("hashchange", route);
+  daDangNhap();   /* P1: ghi nhớ dn=1 ngay khi mở, trước khi điều hướng đổi # */
+  route();
+})();
+</script>
+<!--tvn-qa--><script defer src="../qa/qa.js"></script>
+<!--tvn-brand--></body>
+</html>
