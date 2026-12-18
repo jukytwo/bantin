@@ -902,7 +902,7 @@ html[data-lay=v2] .v2hook{margin:0 0 10px;font:700 calc(17px*var(--fz))/1.5 var(
 (function(){ // Nhip thi truong (11:40, 15:10): khi mo tu trang Kho (cung nguon) thi lay live.json; tep mo rieng (Telegram) thi giu noi dung ban tin
  var H=document.documentElement; if(H.classList.contains('embed')||!/^https?:/.test(location.protocol))return;
  var box=document.getElementById('nhip'); if(!box)return; var bt=box.getAttribute('data-t')||'';
- fetch('../../live_gon.json?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(!j||!j.gon||!j.latest)throw 0;return{ok:true,json:function(){return j}}}).catch(function(){return fetch('../../live.json?t='+Date.now())}).then(function(r){return r.ok?r.json():null}).then(function(j){var L=j&&j.latest; if(!L||String(L.updated)<bt)return;
+ Promise.resolve({ok:false}).then(function(r){return r.ok?r.json():null}).then(function(j){var L=j&&j.latest; if(!L||String(L.updated)<bt)return;
   function es(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function rc(x){return es(x).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')}
   var h='<div class="lt"><i></i>Nhịp thị trường<span>'+es(L.slot||'')+'</span></div><p class="nh">'+rc(L.headline)+'</p>';
