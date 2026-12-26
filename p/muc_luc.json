@@ -2,345 +2,345 @@
  "tep": {
   "kn": {
    "duong": "kn.enc.json",
-   "sha256": "c96b85f34fc5dec3474273d45fdba570005e6ab998ca514bae07e4ca3bd787ea"
+   "sha256": "9f21d2b7c678b9dcc758b0cfbbda4994dde4f7ff882a58cd9ef9ac852830fbe3"
   },
   "danh_muc": {
    "duong": "danh_muc.enc.json",
-   "sha256": "9665708954cfd71d2ee0ddef40e13ab9e75715d8a8dec33e9a5b1502347c9d72"
+   "sha256": "a7aa0504cb416abbeaa36192e42cd1dc680d2ab5480c521897e5426158a80c52"
   },
   "radar": {
    "duong": "radar.enc.json",
-   "sha256": "d9bd1206c8564879ce79b0c827900a16b6b3c6f8b470d53de86a7638dc915119"
+   "sha256": "04b4b1302533acfe0bb4b550c2295c47293c5326be50c7c20ac97ae7a839a9f5"
   },
   "la_ban_insight": {
    "duong": "la_ban_insight.enc.json",
-   "sha256": "f3dafb16592e8b61ec1e6d8ac83d343069d6544750f84a27ab6435d4845261fe"
+   "sha256": "a0dc56df8b82b8c0b1dabbb5f8339c9de6162f60bb72d7bbda554000fa100e03"
   },
   "luu_tru": {
    "duong": "luu_tru.enc.json",
-   "sha256": "2e2c4887d1b446b83f900829bbcabfc96527e0ae2aba547ab2d752c2e24f9975"
+   "sha256": "bfa3758404616137f639e99d22430b67e40c2f168cf575a0f2ee4c6a2fb82b1f"
   },
   "nhip_ma": {
    "duong": "nhip_ma.enc.json",
-   "sha256": "47df67d94c865516efe063f463739e9097f28835b9e16585880f7dd625b13c5e"
+   "sha256": "7e0089ed636eb4c44b177ccfa5389487cffa18d39aa41d6b498355fb8b245dc7"
   },
   "gbq": {
    "duong": "gbq.enc.json",
-   "sha256": "e3a1b847aeee202ca54c2096f682ecb6c6891837d6206e9dc90824f6763168f5"
+   "sha256": "77178954b3c0df81ad8783019a55f4857dc71882c07d5377c0f15ff305f26c1b"
   },
   "luu_tru/20261226-tuan": {
    "duong": "luu_tru/20261226-tuan.enc.json",
-   "sha256": "45f5f2878421a3a362d63251fa217bcd3a362d7a502ca6b5f12171bd130ea36b"
+   "sha256": "4567598f7ffeb0a350fca153fb31f62031091ace84bae8f4a6a155069e6f101b"
   },
   "luu_tru/20261225-phien": {
    "duong": "luu_tru/20261225-phien.enc.json",
-   "sha256": "29fc90379a77957f775d355d405095459edc1ec269172bac4e93a7bb36432e32"
+   "sha256": "c3b507d84172460b2161d0b28750e5d03cee43cfd8246982e93030f8948f4c63"
   },
   "luu_tru/20261225-sang": {
    "duong": "luu_tru/20261225-sang.enc.json",
-   "sha256": "8f131c63e1a4e0fd4d722cb7492417013b48f840ad65dde722555bcf0a3497eb"
+   "sha256": "ded9a62b824618e00c6835f3a3c9da8d40e1fe47558304d7051524618443e005"
   },
   "luu_tru/20261224-phien": {
    "duong": "luu_tru/20261224-phien.enc.json",
-   "sha256": "7399c37bce72a858fa6037248a9e6a0f17ce65a9c883f8b4681cb75b82ac612c"
+   "sha256": "a239cb8cef258ed8fa2c99f56421dd2eaa91fb391f53ca26d3d5d66a68edd8ef"
   },
   "luu_tru/20261224-sang": {
    "duong": "luu_tru/20261224-sang.enc.json",
-   "sha256": "637142bd61f21d7af47156545762f37a06e9b39e2476bfff4738bd1e9b7f3faf"
+   "sha256": "aa206c3195d9143d9a9f48def246082f85d6bc08c7ac25c6dcd76d3dbb682c7f"
   },
   "luu_tru/20261223-phien": {
    "duong": "luu_tru/20261223-phien.enc.json",
-   "sha256": "486554952adf192617e5a7e487ad40d6ea277692fffab808e67b0af8e60045f0"
+   "sha256": "cdbcb25a3cfc86bdd478ba437f54582342f0b8eb5f17513335300565fb23724b"
   },
   "luu_tru/20261223-sang": {
    "duong": "luu_tru/20261223-sang.enc.json",
-   "sha256": "a36b70b78421c9296193ec9ef421ef7b218ff61a80730ccf9689585ccd328616"
+   "sha256": "b8d65cc6e72fd01ceb51234933aa36bdb0f7ffb4aa972765b3052376c963c7a7"
   },
   "luu_tru/20261222-phien": {
    "duong": "luu_tru/20261222-phien.enc.json",
-   "sha256": "f64f4972eb88362528a06c786a066eb884af6c0359ebe9d1f83c7e1d9e2de7d8"
+   "sha256": "009d6910a0fd3bc1d859f72d9469bd8c68874d8d5f88ef21d2081a8a6744466c"
   },
   "luu_tru/20261222-sang": {
    "duong": "luu_tru/20261222-sang.enc.json",
-   "sha256": "e2f6e90a0f50a77c0fcc15d1fa885112e422eb0333af4b62ed1f9e5999c6643e"
+   "sha256": "12d2265ce79f44745a8d60bdac41060e7b4ea3543d2fcff6208a1927092df80c"
   },
   "luu_tru/20261221-phien": {
    "duong": "luu_tru/20261221-phien.enc.json",
-   "sha256": "3481b4babd7c5b27e1083c501d701858470cf3aaa023cbd3759291482ceac279"
+   "sha256": "3fd914ad78295a9317a2026ee15b399e146a74dc7d870003b812ae01d5b15d35"
   },
   "luu_tru/20261221-sang": {
    "duong": "luu_tru/20261221-sang.enc.json",
-   "sha256": "ccc7ae38ffdc3cc31ae16bc266096ec2a9e6cc8e24124c127227612e468d4f65"
+   "sha256": "20a3b4671122f6ec473b8345f58a1e685824697785cfbc3faa7328c333e8552b"
   },
   "luu_tru/20261220-phien": {
    "duong": "luu_tru/20261220-phien.enc.json",
-   "sha256": "ff561d28115eb5b9d1d55aa4399a5dd64b1bf2c8473a443ecf99bc47449ffaed"
+   "sha256": "9f426b3e95a520f1b546eef9d0a61ec266c46b2c3661be458addb5252690064e"
   },
   "luu_tru/20261219-tuan": {
    "duong": "luu_tru/20261219-tuan.enc.json",
-   "sha256": "5069ea514f6ef93dda5631540ff5f57f65e02e22747a54721faba0f6a7670ca7"
+   "sha256": "814af3fa4699978f4fcc24d6ec8d2e1cf1d844f48985e478efcfe10212a32e2a"
   },
   "luu_tru/20261218-phien": {
    "duong": "luu_tru/20261218-phien.enc.json",
-   "sha256": "539f87f5a9847cfeb7ed898d62b19186573d6f5e52dec9b5ea556be796ea8fe2"
+   "sha256": "a68d1d85196e3b8fd7c43bc9ef1fde80efca2640a4a2958b2525ec34e24ce731"
   },
   "luu_tru/20261218-sang": {
    "duong": "luu_tru/20261218-sang.enc.json",
-   "sha256": "aaaa66869daf11868b352de27f14001886325965e77c1dc7b5f8ed4253d1f354"
+   "sha256": "97fea8bb8f9239a57ddcd2e54bcf68bbcce3b4179e30a449c29d02bcdf91464b"
   },
   "luu_tru/20261217-phien": {
    "duong": "luu_tru/20261217-phien.enc.json",
-   "sha256": "61e4353cb63d2b861556ca3a0ac47d367658d5a8ed74d63757e0189a32d5e2b1"
+   "sha256": "4dc63cff8ab7a0f021dc91a9493685882a03621401334a393e8de3432a406c5d"
   },
   "luu_tru/20261217-sang": {
    "duong": "luu_tru/20261217-sang.enc.json",
-   "sha256": "a631ab540d60fa4d2ca57fcdb0b631ddfe3431334ea3f35c285bf5be7dba9e17"
+   "sha256": "1f5398a03dd51d7a2de865857baa8a6c476466a70d7271085ea6bdd0420cbb95"
   },
   "luu_tru/20261216-phien": {
    "duong": "luu_tru/20261216-phien.enc.json",
-   "sha256": "a01f9adac92938785d339129627088f35577f818db57b9d94bb3c13aaf3b5307"
+   "sha256": "56f4bf31ec60f2c9dc815d603612efd2ba5b99ba5f0249726a0b49f3d6e13070"
   },
   "luu_tru/20261215-phien": {
    "duong": "luu_tru/20261215-phien.enc.json",
-   "sha256": "ec399a169691ece66e7e0bbfbe9f43d44d370638b5b4461177e1e444d6a4650c"
+   "sha256": "394ad900a9e5a67e3d90a4b24f7a8dea3ff16513a10efe518cc59a3a823ce1df"
   },
   "luu_tru/20261214-phien": {
    "duong": "luu_tru/20261214-phien.enc.json",
-   "sha256": "92c58342c6b5ef4b0b2288fd2a8416fccfd8fa8de753eb962fbd3175b1312d3a"
+   "sha256": "28454dda81795107ee380100d80c98a8d916dbbcb916fdf237256f31d310116e"
   },
   "luu_tru/20261213-phien": {
    "duong": "luu_tru/20261213-phien.enc.json",
-   "sha256": "4bf6886ede5c0174523f3dc54e4271e35c5b1d8c77760a1c8f8ba89a99e6d7e5"
+   "sha256": "4e19b5e307e56e45a80f61713a38f8b86491d7b274509c17149736cbf9a0133b"
   },
   "luu_tru/20261212-tuan": {
    "duong": "luu_tru/20261212-tuan.enc.json",
-   "sha256": "9758d7628bb62711e890226153dabfdbc2efb98ce01a3a509a4ca978f2828df4"
+   "sha256": "7ba93a83f11034b823d56d42a9e7773cf8194099d25e35463c300384f7041de9"
   },
   "luu_tru/20261211-phien": {
    "duong": "luu_tru/20261211-phien.enc.json",
-   "sha256": "27d6d58e8ce1cc66d8cb9043c880be7a39e207443b362c1fc07ae5189c2910a7"
+   "sha256": "d122eed19cd5eca6d867f09fb4e5c6d956361373a3b9d5c6205c361c29352c7d"
   },
   "luu_tru/20261210-phien": {
    "duong": "luu_tru/20261210-phien.enc.json",
-   "sha256": "732b10497ad5b90df31b5e6672cd5254d40c56b4452751aa3637de0046df10dd"
+   "sha256": "c6f6e4291f54391234273f4315c385b05e141be7d677832719f9cb946184ca62"
   },
   "luu_tru/20261209-phien": {
    "duong": "luu_tru/20261209-phien.enc.json",
-   "sha256": "f647613d14787e42e72a5ffaf54f107f3f4b2712b6b8485fe7962b0cd4dbf896"
+   "sha256": "13c18851ccb8f2e522be2f6650f846e9f6e9baf7ead8797945d5148afdce85cd"
   },
   "luu_tru/20261208-phien": {
    "duong": "luu_tru/20261208-phien.enc.json",
-   "sha256": "75c2319e4d28de7f9b5789d98dec44085e822b6b519c7b77a3bf1717ab470aae"
+   "sha256": "9c9b971a77fed9db23a6d463b85da3224eb2290392a3681fb4522c5ea5323227"
   },
   "luu_tru/20261207-phien": {
    "duong": "luu_tru/20261207-phien.enc.json",
-   "sha256": "13b6c7b44286096ed1d3c98357f1c530547d52ef8300701dce2a34d4d2e95fc6"
+   "sha256": "46faf2a2992454b6b3d13e9fe10926e514c42fe6581382fcbb59a2a1cc52dab1"
   },
   "luu_tru/20261206-phien": {
    "duong": "luu_tru/20261206-phien.enc.json",
-   "sha256": "574be69452c65b978cb57ab2bb577083233c53de14ce07210e8fe3f47674bb32"
+   "sha256": "83061220d6404361585209fc1209ded3b171836028fcf911d9f07096e31b5a91"
   },
   "luu_tru/20261205-tuan": {
    "duong": "luu_tru/20261205-tuan.enc.json",
-   "sha256": "7616eef87cd65f27c8eb4b2572de2d9747e527e092ba4724dcd55aeef6197c78"
+   "sha256": "94d258fe1f71797a1bacc1d238734d6e94fab7f5b47f3a4d2f9a5559f5334ae8"
   },
   "luu_tru/20261204-phien": {
    "duong": "luu_tru/20261204-phien.enc.json",
-   "sha256": "c57b99a9ad66472dfa661babf89e2a51fdfa33c100f90d68cd3476d4b6d247bd"
+   "sha256": "128bf7550b43fc62e11447d909ae7c86b2cf1cf300044f7287d3f6388c9679ec"
   },
   "luu_tru/20261203-phien": {
    "duong": "luu_tru/20261203-phien.enc.json",
-   "sha256": "fc23266a1c010e115e6c5bee17fae4dce474be548aff810d006d1687d5c2ee58"
+   "sha256": "bf478194b6997dbf1c3970532cfd29c107d60fb2372b79c8c838c000de62c7c3"
   },
   "luu_tru/20261202-phien": {
    "duong": "luu_tru/20261202-phien.enc.json",
-   "sha256": "70af1e24e879fe890f73af5def4b861c24dd34fde9a77d0aa9df090a8b010216"
+   "sha256": "c259a1cfbc256953cfd9a06a8b20deea840790de206aec8883d2026711d620c4"
   },
   "luu_tru/20261201-phien": {
    "duong": "luu_tru/20261201-phien.enc.json",
-   "sha256": "6ddfe445d4166bd4841aa15c6b9568e41c35e274ac11e58861b6f61870f07cea"
+   "sha256": "5cd73085a26533e2fdfbbb6be0cf14260b19124249b4cb97681b99b65f3710c9"
   },
   "luu_tru/20261130-phien": {
    "duong": "luu_tru/20261130-phien.enc.json",
-   "sha256": "78e470ff81daf9f588f00eadc3571f108bd076ff0631ef219902dd1109dbdd5b"
+   "sha256": "7eeff785d539230500805dc904a51327b5ef8273b23847995205ee74f483a177"
   },
   "luu_tru/20261129-phien": {
    "duong": "luu_tru/20261129-phien.enc.json",
-   "sha256": "383bf4173097c8a95cb8627b60b18a9a49efd5e0efdfbfda023c9007e2ad156f"
+   "sha256": "6361cb7e01a129b1f876c7b06a0597e49b17244594172bf07cca149d9c950701"
   },
   "luu_tru/20261128-tuan": {
    "duong": "luu_tru/20261128-tuan.enc.json",
-   "sha256": "d6371221af3c48612d8d2d4744a81a969efcaf942cf255eaa65270e0c7abdc5a"
+   "sha256": "f4384368f4cbc20abe4716125e8e5622637beb5b5f53b2c6530266665f10d7e1"
   },
   "luu_tru/20261127-phien": {
    "duong": "luu_tru/20261127-phien.enc.json",
-   "sha256": "f69a69b14db1604d3ceb6052d5cbff766940c3cd2c570be15cad6d028a2a7b15"
+   "sha256": "7912992674bee434adcc69a38fa61cfabea7113c00c7a54bfdf43dca79a384fb"
   },
   "luu_tru/20261126-phien": {
    "duong": "luu_tru/20261126-phien.enc.json",
-   "sha256": "4226f090a8321800659245aaf4e473f66b7a8e2e4b313f814678fea8e77c634f"
+   "sha256": "f6779a56db116496a40ac9775d5113f3aac51cc9ba42db9c90b327800783da6b"
   },
   "luu_tru/20261125-phien": {
    "duong": "luu_tru/20261125-phien.enc.json",
-   "sha256": "efec03517eae31e86002da7e57c5db0072d75134ffe281a4a7380c2d031e3194"
+   "sha256": "42443973967ed3b42b7cd0256374330caa8a85441270027d678c6298d7a71498"
   },
   "luu_tru/20261124-phien": {
    "duong": "luu_tru/20261124-phien.enc.json",
-   "sha256": "3e3a44628d44769e9a29739e989421eb55e1f37841fd2c79a7a4d995d5c78cf8"
+   "sha256": "bc045b076711a14666c886e785b62d0143666564fa83c4d41409c49f7b0d0ae4"
   },
   "luu_tru/20261123-phien": {
    "duong": "luu_tru/20261123-phien.enc.json",
-   "sha256": "732c0766bd959946bfa34cf7e3e3097e5ad70687a01d11e63d5cc0ddca70d898"
+   "sha256": "2afeeba397cd53b95f05ab10b9bc27322e9b485e5fbece55c42663855fe0c9f5"
   },
   "luu_tru/20261122-phien": {
    "duong": "luu_tru/20261122-phien.enc.json",
-   "sha256": "1f851cd02e28735cf4706f34136d6f30434bff27f98af82b518764b4649a2779"
+   "sha256": "7ba32084a8240ba3e8cb3eda33bb8dc55dd18e5ba9ecdc20579cd86f9f2d8e98"
   },
   "luu_tru/20261121-tuan": {
    "duong": "luu_tru/20261121-tuan.enc.json",
-   "sha256": "7d59462081475b102ae3130fa70e52f8c78b34cb26e37c7441c662250300bb63"
+   "sha256": "fa976aa1c0bd2fb4371721f103245b8789c5abc8de014421b76df5849eb961c1"
   },
   "luu_tru/20261120-phien": {
    "duong": "luu_tru/20261120-phien.enc.json",
-   "sha256": "d8333360b5b7929baca0b2d39d34e39fc5fe1c763ca8e356b7021d91ae9fa10c"
+   "sha256": "f80c383b1d357498feb1aacb118a2440f3ac7e63d53086455b46b11e508fee5c"
   },
   "luu_tru/20261119-phien": {
    "duong": "luu_tru/20261119-phien.enc.json",
-   "sha256": "93d42a9915ada13c4240a2703e2ccd7e7efdbf0938ab2192039f97d541103f33"
+   "sha256": "a824231b51608194d1a3cd1cc385b6934a40904eb5c41789ca3a7d577f63b7e4"
   },
   "luu_tru/20261118-phien": {
    "duong": "luu_tru/20261118-phien.enc.json",
-   "sha256": "e59b40c775ebc4080738d901c3674499463012d9a94d80555804c330794eb64c"
+   "sha256": "84e3c3ac5f6c8c1814c99e46e4ae61a50d78b62c1bc4d1c20adc966d7d9c7bb0"
   },
   "luu_tru/20261117-phien": {
    "duong": "luu_tru/20261117-phien.enc.json",
-   "sha256": "c1af7d18cb811f3c529d8ef4e3fb5078fdd7e0e631abc3f2f4fdfe03e897da74"
+   "sha256": "ffafda449ee2b506b592714dd944bfec85b799bd7901edef7821f2b86d9781b4"
   },
   "luu_tru/20261116-phien": {
    "duong": "luu_tru/20261116-phien.enc.json",
-   "sha256": "70858cfa1f35b253c103c22471b978e21ff61ac95a4e6f53996b7c5e1db6f118"
+   "sha256": "126b7c079d43af7080f269a030cd8ebcc0381302b05e98ab0a4bb6d74d223471"
   },
   "luu_tru/20261115-phien": {
    "duong": "luu_tru/20261115-phien.enc.json",
-   "sha256": "e226d77019325750d649e125d69158511943790fd2aeeec5fbd39aafca891b81"
+   "sha256": "b90777e5cc5ed78e9c634593ec340698c33b94f23a9aebf211078ca38bfdffcf"
   },
   "luu_tru/20261114-tuan": {
    "duong": "luu_tru/20261114-tuan.enc.json",
-   "sha256": "7b09c457f0cdf01f0bc410e6e3c12b2621a58ee6d1fbd8dfb5defb56060bf1aa"
+   "sha256": "f04c671eb7e40d9dc30f131db42d168a036b5fef53bb09dcd7602d1102e9c5cb"
   },
   "luu_tru/20261113-phien": {
    "duong": "luu_tru/20261113-phien.enc.json",
-   "sha256": "f3c672efa97cc1b8c7bc1e329d34890f6a815b6ae92e80b26a16110c223e2848"
+   "sha256": "9694d10c83075b0e7ca639efa7bbe73078309c6d1e6b5bec11a31d5623b9728a"
   },
   "luu_tru/20261112-phien": {
    "duong": "luu_tru/20261112-phien.enc.json",
-   "sha256": "e1eb286e8204725c282adc210c1984e1ec1595afd6d56fd7b28e3d3572909b75"
+   "sha256": "9ea7e56ba7528575e83c1392f78bd4cc91304f8b1408cf54ebe24b0b8ccd76d9"
   },
   "luu_tru/20261111-phien": {
    "duong": "luu_tru/20261111-phien.enc.json",
-   "sha256": "cbbf6223219eb7b3af879a0c6e1b00bcb2e8b0bdeea6d7d09160b5e76dae320c"
+   "sha256": "201978327ca4139fb4d87fb46feaea4c2ba8ecbdb5132ea3c69561b8f84f0bf0"
   },
   "luu_tru/20261110-phien": {
    "duong": "luu_tru/20261110-phien.enc.json",
-   "sha256": "0ca1d1801f34f4a3f0e6086dee2c1d8488495f6f98529c0128cff2a29ec2f325"
+   "sha256": "336159b38c00cf367ef0951f3fb73744d13f8ff3bc4478d31bff4aab401166ae"
   },
   "luu_tru/20261109-phien": {
    "duong": "luu_tru/20261109-phien.enc.json",
-   "sha256": "25385541e48b73a66bda9654b4315e5a8e334272667e530b0c396124fc77325b"
+   "sha256": "e0e7b15f7ec7f54fa9c9f29fe2d4742c5bfdd2e291aa5b57ed707732d6364aea"
   },
   "luu_tru/20261108-phien": {
    "duong": "luu_tru/20261108-phien.enc.json",
-   "sha256": "bcc93d59296a4670f3c003389bf70b23350d0dee0a6ab9c7340da9521d28e3fc"
+   "sha256": "d98ad88695924a0bc3ed09b7c1386b025777ab1610d74089df5c3cea97dee656"
   },
   "luu_tru/20261107-tuan": {
    "duong": "luu_tru/20261107-tuan.enc.json",
-   "sha256": "cdaaeec53c70d936ad5811896c1b3631940c652f37a84b7d0b297ef18b10ff8d"
+   "sha256": "c90adecbe5dd2e8a8f62bce89e19b51c0381b418c531e075a3861ecfa2a93c2b"
   },
   "luu_tru/20261106-phien": {
    "duong": "luu_tru/20261106-phien.enc.json",
-   "sha256": "f3f0baf6c136657dc42cc711657f33cab64fefccf1fa6acf15c45e071f1b4873"
+   "sha256": "b952067c5c30865c502df2c66a8d5cf8acfee6dc02e21a48a45304c2b4707104"
   },
   "luu_tru/20261105-phien": {
    "duong": "luu_tru/20261105-phien.enc.json",
-   "sha256": "63d39ae3ce8dc3268b424bd9fa9960d68407c7251d720f4257dd37aa435aa7c7"
+   "sha256": "751c5539bbeb3951f4910efe191b7abf7fa39db57be211319fd3488023a2a425"
   },
   "luu_tru/20261104-phien": {
    "duong": "luu_tru/20261104-phien.enc.json",
-   "sha256": "e89f67edf596f2efe6a35b3706ffc90c4cf4417fd4bfc7885e2cb7fab6078260"
+   "sha256": "d693bcbfc46feb42a4fa0b98461e3d467e5708a390a4dd71a0c3819575d0294a"
   },
   "luu_tru/20261103-phien": {
    "duong": "luu_tru/20261103-phien.enc.json",
-   "sha256": "182f4dc5b5cf7a00429d4447d53d4870d395d40934f0d5133c813fa1841d2c45"
+   "sha256": "d26b8ec31725ad14c899382bbf9357d6f9e1e3df5c70e0e5f9e604a8ee2dd92f"
   },
   "luu_tru/20261102-phien": {
    "duong": "luu_tru/20261102-phien.enc.json",
-   "sha256": "d6b8c09b87e1bf16fd280a6cd0a2a3d53a0846d8ffb4ceb8a2c743f0c89fb58a"
+   "sha256": "a597e3a066b628eac8500d6a0bf58b9fa56151dac5520a3cab3f71fafab9c7e1"
   },
   "luu_tru/20261031-tuan": {
    "duong": "luu_tru/20261031-tuan.enc.json",
-   "sha256": "e0a297e2decafabeec0e8b4262dfa9fae574447de3e53c44351a313df285b53f"
+   "sha256": "09e0d66119ffcfbe0404f1d54d87757f3f719269028c459adce23f7a29d7d8c2"
   },
   "luu_tru/20261029-phien": {
    "duong": "luu_tru/20261029-phien.enc.json",
-   "sha256": "9eb6078bc68108e2fc0cb9d0a07d5f491bc0d22b7491e3de1f8bd4eca5d692e7"
+   "sha256": "4f13f69ca1ce8154d1fd242d148e957b91561f8d1f60dc08022ac46f39f8f040"
   },
   "luu_tru/20261028-phien": {
    "duong": "luu_tru/20261028-phien.enc.json",
-   "sha256": "9aec9f04bc999e958dd36fba0a10c985630eab5adcc811d806c278ec9d570e86"
+   "sha256": "f80c238c0abd282b1ff93058fa63bdb3395489bbc60b7a5f2bc0c870a2d7338f"
   },
   "luu_tru/20261027-phien": {
    "duong": "luu_tru/20261027-phien.enc.json",
-   "sha256": "29618efaec5b03016a9e7460ba3583424dcb7bf8248fd978743322afd0c98abb"
+   "sha256": "ad98915795b7f1bc0c2c7ff9746973610177ef7ba2b1acf3630dd2f786d7ba60"
   },
   "luu_tru/20261026-phien": {
    "duong": "luu_tru/20261026-phien.enc.json",
-   "sha256": "6c5cb86f71395825be62bb249704f3fe259e3f2d2d9931c916d14fac0bc3c33c"
+   "sha256": "5a9393fc484730cd8758fa595154a3016e770e421a5006449a67710b96d0781f"
   },
   "luu_tru/20261024-tuan": {
    "duong": "luu_tru/20261024-tuan.enc.json",
-   "sha256": "78c8a8bd6c2e59325e2734e99378104bb989d3947e6260b7b2ce99dcf546d219"
+   "sha256": "0409d5baa2abbb130d4731f08c0cdb065eabb500e25369ed11b8a6b1134c8fc2"
   },
   "luu_tru/20261023-phien": {
    "duong": "luu_tru/20261023-phien.enc.json",
-   "sha256": "81c58bb71c4dd41fa3f261d12b2b26281e9e3775c705223b094d8bdf134fbb69"
+   "sha256": "bf4c10ecaa7c96d3874aef67f95052fe26c87087f63619d6c21fa5cb3b227d44"
   },
   "luu_tru/20261022-phien": {
    "duong": "luu_tru/20261022-phien.enc.json",
-   "sha256": "aeb46e518bea0af922195761f0080a7ab927fd9576f61fe995a4385cb479d135"
+   "sha256": "20c88cd8a2b9c2e6cfb15ddcfc522cfa1732370ceea2f57b28a5bd4900e2d38b"
   },
   "luu_tru/20261021-phien": {
    "duong": "luu_tru/20261021-phien.enc.json",
-   "sha256": "a166fc32439e2282aeb301b2f3ee4c468414b148cce85b4213a763588f68f811"
+   "sha256": "c81dad6a0908c57ee131551898629a587386a0630be899bb352c3a8cbe0a586a"
   },
   "luu_tru/20261020-phien": {
    "duong": "luu_tru/20261020-phien.enc.json",
-   "sha256": "e4df7ba9ac9423d4946a85d3c2a39ef44fce03da3122908f1781b4181a2c2577"
+   "sha256": "3167c9a38bd1588c65a02c2b64d6713ea3eb2acb1d350c85b83951d25a0614e2"
   },
   "luu_tru/20261019-phien": {
    "duong": "luu_tru/20261019-phien.enc.json",
-   "sha256": "90788b50c0eed90ccea2f1080aee7a97eb1efa0dc391b14ec9996b4a570c0b50"
+   "sha256": "8c1f7a1e9d9f3bea154b3b1d8bdd785ac6854812d4400bf95a3bdc8a4c0cc7ff"
   },
   "luu_tru/20261017-tuan": {
    "duong": "luu_tru/20261017-tuan.enc.json",
-   "sha256": "569da214a152ce29528bf7afd549753786d02a6b6fcc37d482d6882cedae75de"
+   "sha256": "943cec49f0686089a9ea0aa6d5c217a5d3b87e3171fb50d945324e1b6cc11d37"
   },
   "luu_tru/20261016-phien": {
    "duong": "luu_tru/20261016-phien.enc.json",
-   "sha256": "c0572e39269d10a03f41a621536265cdcc19be62f590c8a82f863f4dd0946c69"
+   "sha256": "f3d32d0c0b074dd16539e2b18c435a503ce16c6404b57bd50b5e73191e25b05c"
   },
   "luu_tru/20261015-phien": {
    "duong": "luu_tru/20261015-phien.enc.json",
-   "sha256": "6aaa339f2b35bae69a7c28b84543de5aaf2cac06767f6d5229841f569e6c2128"
+   "sha256": "308c644a0b46f2b4bc0b0395c1a265ea3cd1e66ff563fbf0def6929672f75515"
   },
   "luu_tru/20261014-phien": {
    "duong": "luu_tru/20261014-phien.enc.json",
-   "sha256": "2d4765a8ffb1dc6a92c0c1cc50350c6166714baff25f6a17de1a01e1217cf931"
+   "sha256": "38d3edef5da1c1ffa16013f38f54028b7fd456804efc95cefd5f6f6a4ae2a961"
   },
   "luu_tru/20261013-phien": {
    "duong": "luu_tru/20261013-phien.enc.json",
-   "sha256": "2b3407f8f14215fcffb562c57b8eb9d9179d15a66c5a67d15e8e23b74714bafd"
+   "sha256": "e0ff7ecb091ceba04e5f74eec3c8acb2e9248c63b3a8887eb1739f700b813f03"
   }
  },
- "cap_nhat": "2026-12-26T05:27:40+00:00",
+ "cap_nhat": "2026-12-26T05:43:38+00:00",
  "kid": "cad67e384663319c"
 }
