@@ -824,6 +824,60 @@ const TinMoi = (() => {
       return CP[ten];
     });
   }
+  /* 26/12/2026 (anh Vũ: "ko đưa khuyến nghị mã cổ phiếu cụ thể, công khai lên web TVN và youtube", "Ẩn đi"; thư h-20261226-103549-gg, h-20261226-103954-7j):
+     khách không có gói VIP không thấy mã kèm hành động hay giá; chỗ đó là khối "Cổ phiếu đáng chú ý" do thước đo chọn.
+     Tin nhóm Telegram giữ như cũ (anh Vũ "Giữ như cũ"). Không ghi dòng mời xem mã ở chỗ khác. */
+  function webSach() { return !goiVip(); }   /* mở thẳng thì trang tự chuyển về tvnpartners.com.vn; app cài vào máy cũng là bản công khai nên cùng luật */
+  var MA_X = "[A-Z][A-Z0-9]{2}(?![A-Za-z0-9])", KHONG_MA = /^(?:USD|EUR|JPY|CNY|VND|ETF|SJC|OMO|FED|CPI|PPI|PCE|GDP|PMI|HNX|IMF|ECB|BOJ|SBV|DXY|WTI|VIX|SOX|VNI|IPO|EPS|ROE|FDI|TTF|LNG|CAR|NIM)$/;
+  var RX_LENH = [new RegExp("(?:^|[\\s(“\"])(?:[Bb]án|[Mm]ua|[Gg]iữ|[Gg]om|[Cc]hốt lời|[Cc]ắt lỗ|[Đđ]ứng ngoài|[Tt]ỷ trọng|[Gg]iải ngân|[Xx]ả|[Tt]ránh|[Bb]ỏ)(?:\\s+(?:hết|thêm|bớt|mới|lại|nốt|phần|một nửa|1\\/[23]|thăm dò|vào|với|ở|các|hai|ba|mã|cổ phiếu))*\\s+(" + MA_X + ")", "g"),
+    new RegExp("(" + MA_X + ")(?:(?:,|\\s+và)\\s+" + MA_X + ")*[^,;.:]{0,40}?(?:[Nn]ắm giữ|[Đđ]ứng ngoài|[Cc]hờ mua|[Cc]ắt lỗ|[Mm]ục tiêu|[Vv]ùng mua|[Gg]iá vốn|[Mm]ua mới|[Mm]ua thêm|[Bb]án hết|[Bb]án bớt)", "g")];
+  function coLenh(t) { return RX_LENH.some(function (x) { var m; x.lastIndex = 0; while ((m = x.exec(t))) if (!KHONG_MA.test(m[1])) return true; return false; }); }
+  /* bỏ đúng vế có mã kèm hành động, giữ các vế khác của câu */
+  function boLenh(t) {
+    if (typeof t !== "string" || !coLenh(t)) return t;
+    return t.split(/([.;!?]\s+)/).reduce(function (o, c, i, a) {
+      if (i % 2) return o;
+      if (coLenh(c)) { var v = c.split(/(,\s+|:\s+)/), g = []; for (var k = 0; k < v.length; k += 2) if (!coLenh(v[k])) g.push([k ? v[k - 1] : "", v[k]]);
+        c = g.map(function (x, n) { return (n ? x[0] : "") + x[1]; }).join(""); if (coLenh(c) || c.replace(/^\s*Kết luận\s*$/i, "").trim().length < 8) c = ""; }
+      return c ? o + (o ? " " : "") + c.trim().replace(/[:,]\s*$/, "") + ((a[i + 1] || "").trim() || (/[.!?]\s*$/.test(c) || i < a.length - 1 ? "" : /[.!?]\s*$/.test(t) ? "." : "")) : o;
+    }, "").replace(/;\s*$/, ".");
+  }
+  function sachChu(o) {   /* bản chép của dữ liệu, mọi chuỗi qua boLenh; khóa kỹ thuật (đường dẫn, giờ) không có chữ hành động nên không đổi */
+    if (typeof o === "string") return /^\s*<|^https?:|\.(?:json|html|png|pdf|mp4|mp3)$/.test(o) ? o : boLenh(o);
+    if (Array.isArray(o)) return o.map(sachChu).filter(function (x, i) { return !(x === "" && o[i] !== ""); });
+    if (o && typeof o === "object") { var k = {}; Object.keys(o).forEach(function (x) { k[x] = sachChu(o[x]); }); return k; }
+    return o;
+  }
+  function sachED(j) { if (!j || !webSach()) return j; if (j.__sach) return j.__sach; var k = sachChu(j); if (k.snap) { k.snap.reco = []; delete k.snap.reco_dem; delete k.snap.khoa_ma; delete k.snap.reco_du; } delete k.reco_dem; delete k.khoa_ma;
+    var f = k.files || {}, g = {}; (Array.isArray(j.sach) ? j.sach : []).forEach(function (x) { if (f[x]) g[x] = f[x]; }); k.files = g; if (k.rel) { var R = {}; (j.sach || []).forEach(function (x) { if (k.rel[x]) R[x] = k.rel[x]; }); k.rel = R; }
+    try { Object.defineProperty(j, "__sach", { value: k, enumerable: false }); } catch (e) { } return k; }
+  /* danh sách mã khuyến nghị gốc của số mới nhất, chỉ để dangChuY kiểm trùng, không in ra */
+  function recoGoc() { return Promise.all(["sang", "phien", "tuan"].map(function (k) { return J0(k + ".json"); })).then(function (a) { var b = null; a.forEach(function (x) { if (x && (!b || String(x.updated) > String(b.updated))) b = x; }); return recoEd(b); }, function () { return []; }); }
+  function sachTep(v) {   /* 26/12/2026: mọi màn nhận bản đã bỏ khuyến nghị theo mã, bản gốc trong bộ nhớ đệm giữ nguyên */
+    if (!v || typeof v !== "object") return v;
+    if (Array.isArray(v.items)) { if (!v.__sach) { var a = {}; Object.keys(v).forEach(function (x) { a[x] = v[x]; }); a.items = v.items.map(function (x) { return x && typeof x === "object" ? sachED(x) : x; }); try { Object.defineProperty(v, "__sach", { value: a, enumerable: false }); } catch (e) { return a; } } return v.__sach; }
+    return v.edition || v.snap ? sachED(v) : v.__sach || (function () { var k = sachChu(v); try { Object.defineProperty(v, "__sach", { value: k, enumerable: false }); } catch (e) { } return k; })();
+  }
+  /* Cổ phiếu đáng chú ý: xếp hạng của Toàn cảnh (toan_canh_mobile.quet), lấy đúng thứ hạng, luôn có cả chiều mua ròng và bán ròng; trùng hết danh sách khuyến nghị của số mới nhất thì bỏ khối */
+  function dangChuY(TC, reco, n) {
+    var q = TC && TC.quet; if (!q || !q.nn_mua || !q.nn_ban) return ""; n = n || 3;
+    var lay = function (b, c) { var i = (b.cot || []).indexOf(c); return i < 0 ? null : function (d) { return d[i]; }; };
+    var bang = function (b, ten, cot, ct) { var A = b && Array.isArray(b.dong) ? b.dong.slice(0, n) : [], ma = b && lay(b, "ma"), p = b && lay(b, "pct"), v = b && lay(b, cot); if (!A.length || !ma || !p || !v) return null;
+      return { ma: A.map(ma), h: '<div class="lab" style="margin:12px 0 2px">' + ten + "</div>" + A.map(function (d) { return '<div class="li"><div class="row"><b>' + esc(ma(d)) + '</b><span>' + ct(v(d)) + '</span></div><div class="sm mute" style="margin-top:2px">Giá trong phiên <span class="' + cls(p(d), 2) + '">' + sg(p(d), 2) + "%</span></div></div>"; }).join("") }; };
+    var ty = function (v) { return sg(v, 1) + " tỷ đồng"; };
+    var B = [bang(q.nn_mua, "Khối ngoại mua ròng nhiều nhất", "rong_ty", ty), bang(q.nn_ban, "Khối ngoại bán ròng nhiều nhất", "rong_ty", ty)]; if (!B[0] || !B[1]) return "";
+    var x = bang(q.dot_pha, "Khối lượng tăng mạnh nhất so với bình quân 20 phiên", "kl_x", function (v) { return "gấp " + num(v, 1) + " lần"; }); if (x) B.push(x);
+    var ds = [].concat.apply([], B.map(function (b) { return b.ma; })), kn = (reco || []).map(function (r) { return r[0]; }); if (kn.length && ds.every(function (m) { return kn.indexOf(m) >= 0; })) return "";
+    var ng = +((TC.market || {}).ngoai_rong_ty), nt = isFinite(ng) && ng ? "cả sàn HOSE khối ngoại " + (ng > 0 ? "mua" : "bán") + " ròng " + num(Math.abs(ng), 0) + " tỷ đồng; " : "";
+    return '<section class="card" id="dcy"><h2 class="lab" style="margin-bottom:4px">Cổ phiếu đáng chú ý · phiên ' + esc(dmy(TC.ngay)) + '</h2><div class="sm mute" style="line-height:1.5">Tiêu chí: xếp hạng theo số liệu giao dịch trong phiên, mỗi thước đo lấy ' + n + " mã đứng đầu.</div>" + B.map(function (b) { return b.h; }).join("") +
+      '<div class="sm" style="margin-top:12px;line-height:1.5"><b>Điều chưa rõ:</b> ' + cap(nt + "số của một phiên chưa cho biết xu hướng, khối ngoại mua ròng không đồng nghĩa giá sẽ tăng.") + '</div><div class="sm mute" style="margin-top:6px">Số liệu giao dịch HOSE, để tham khảo, không phải khuyến nghị mua bán.</div></section>';
+  }
+  function klDCY(TC) {   /* câu kết luận màn Cổ phiếu: mã đứng đầu hai chiều, kèm tỷ trọng trong số cả sàn khi cùng chiều */
+    var q = (TC && TC.quet) || {}, d = function (b) { var x = b && b.dong && b.dong[0], i = b && b.cot ? b.cot.indexOf("rong_ty") : -1; return x && i >= 0 ? [x[0], Math.abs(x[i])] : null; }, m = d(q.nn_mua), b = d(q.nn_ban), n = +((TC && TC.market) || {}).ngoai_rong_ty;
+    if (!m || !b) return "Danh sách do số liệu giao dịch xếp hạng.";
+    var L = b[1] >= m[1], x = L ? b : m, y = L ? m : b, cs = isFinite(n) && n && (n < 0) === L ? ", khi cả sàn " + (L ? "bán" : "mua") + " ròng " + num(Math.abs(n), 0) + " tỷ đồng" : "";
+    return "Phiên " + dmy(TC.ngay) + ", khối ngoại " + (L ? "bán" : "mua") + " ròng nhiều nhất ở " + x[0] + " (" + num(x[1], 0) + " tỷ đồng)" + cs + "; " + (L ? "mua" : "bán") + " ròng nhiều nhất ở " + y[0] + " (" + num(y[1], 0) + " tỷ đồng).";
+  }
   function DMK() { return J("dm.json"); }   /* dữ liệu màn Khuyến nghị (bước 2: bản đủ cho VIP) */
   /* 22/12/2026 (E4): mã "Bỏ khỏi danh mục" không có vùng giá; in lý do ở ô thứ 7 của hàng (build_dash _snap_reco) khi có, số cũ không có thì ẩn dòng, không in "—" */
   function lyDo(r) { return typeof r[6] === "string" && coGia(r[6]) ? plain(r[6]) : ""; }
@@ -1010,7 +1064,7 @@ const TinMoi = (() => {
       });
   }
   /* p.tep: các tệp mà lời hứa này dùng, để màn chỉ báo lỗi tệp của chính nó (hongMan) */
-  function J(path) { var p = J0(path); p.tep = [path]; return p; }
+  function J(path) { var p = J0(path); if (/^(?:sang|phien|tuan|archive|live|live_gon)\.json$/.test(path) && webSach()) p = p.then(sachTep); p.tep = [path]; return p; }
   function hongMan() { return load.cur.ds.some(function (p) { return (p.tep || []).some(function (f) { return HONG[f]; }); }); }
   function J0(path) {
     var e = C[path];
@@ -1094,7 +1148,7 @@ const TinMoi = (() => {
   });
 
   /* ---------- khung ---------- */
-  function navHTML(k) { return NAV.map(function (n) { return '<button type="button" class="nv" data-go="' + n[0] + '"' + (k === n[0] ? ' aria-current="page"' : "") + '><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + n[2] + '"/></svg><span>' + n[1] + "</span></button>"; }).join(""); }
+  function navHTML(k) { var ws = webSach(); return NAV.map(function (n) { if (ws && n[0] === "khuyennghi") n = [n[0], "Cổ phiếu", n[2]]; return '<button type="button" class="nv" data-go="' + n[0] + '"' + (k === n[0] ? ' aria-current="page"' : "") + '><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + n[2] + '"/></svg><span>' + n[1] + "</span></button>"; }).join(""); }
   function setFrame(sec, title, sub, back) {
     $("bnav").innerHTML = navHTML(sec); $("railnav").innerHTML = navHTML(sec);
     $("ttl").textContent = title; $("sub").textContent = sub || "TVN Insight"; $("sub").classList.toggle("mac-dinh", $("sub").textContent === "TVN Insight");
@@ -1247,7 +1301,7 @@ const TinMoi = (() => {
   }
   function vHome() {
     setFrame("homnay", "Hôm nay", "TVN Insight", false);
-    load([eds(), LIVE(), RADAR(), J("la_ban.json"), J(HUB + "data/the_gioi_mobile.json"), TCJ(), DMV()], function (d) {
+    load([eds(), LIVE(), RADAR(), J("la_ban.json"), J(HUB + "data/the_gioi_mobile.json"), TCJ(), DMV(), webSach() ? recoGoc() : Promise.resolve(null)], function (d) {
       var E = d[0], ed = latestEd(E), L = d[1], R = d[2], TG = d[4], TC = d[5], LBx = laBan(TC, d[3]);
       tmBao(E);
       tick(L, ed, TC);
@@ -1297,7 +1351,7 @@ const TinMoi = (() => {
       /* V33: thẻ giới thiệu cho lần vào đầu tiên (cờ trong localStorage; kho bị chặn thì chỉ nhớ trong phiên). Không hứa "miễn phí" (anh Vũ chưa chốt câu chữ đó) */
       var gt = !GT_HIEN || gtNho ? "" : '<section class="card" id="gtc" aria-label="Giới thiệu TVN Insight"><h2 class="lab" style="margin-bottom:6px">Chào mừng</h2><div style="font-size:14px;line-height:1.55">TVN Insight: bản tin chứng khoán của TVN &amp; Partners. Bản tin sáng khoảng 06:30 · Chốt phiên sau 17:30 · Chốt tuần khoảng 09:00 thứ Bảy.' + (document.documentElement.classList.contains("trong-web") ? '<div class="sm mute" style="margin-top:6px">Đọc gọn hơn trên điện thoại: thêm TVN Insight vào màn hình chính để mở toàn màn hình, không kèm đầu trang website (clip hướng dẫn có cách cài).</div>' : '') + '</div><div class="acts" style="margin-top:10px"><button class="btn pr" type="button" data-gt="hd">Xem hướng dẫn 2 phút</button><button class="btn" type="button" data-gt="ok">Đã hiểu</button></div></section>';
       /* V33: thứ tự khối: từ 1024 px Kịch bản đứng đầu cột phải; dưới 1024 px CSS đưa Kịch bản lên ngay sau Đọc nhanh. Thẻ Thế giới đứng riêng (một thẻ thì không chia cột) */
-      return '<div class="split"><div class="l">' + L1 + gt + chH + nhip + tg + "</div><div class=\"rr\">" + kb + nk + wt + ak + "</div></div>" + thuatNgu(["tgbq", "ngoai", "khop", "laban", "tl", "dh", "apluc"]) + hd;
+      return '<div class="split"><div class="l">' + L1 + gt + chH + nhip + tg + "</div><div class=\"rr\">" + kb + (d[7] ? dangChuY(TC, d[7], 3) : "") + nk + wt + ak + "</div></div>" + thuatNgu(["tgbq", "ngoai", "khop", "laban", "tl", "dh", "apluc"]) + hd;
     }, { can: function (d) { return latestEd(d[0]); } });
   }
   var GT_KHOA = "tvn-gioi-thieu", gtNho = false;
@@ -1569,7 +1623,7 @@ const TinMoi = (() => {
       if (!j) { j = ((d[1] && d[1].items) || []).filter(function (x) { return x && x.id === id; })[0]; if (j) j._k = j.ed; }
       return j;
     };
-    load([eds(), J("archive.json"), LIVE()], function (d) {
+    load([eds(), J("archive.json"), LIVE(), webSach() ? TCJ() : Promise.resolve(null), webSach() ? recoGoc() : Promise.resolve(null)], function (d) {
       var E = d[0], coE = Object.prototype.hasOwnProperty.call(E, id), A = (d[1] && d[1].items) || [], j = tim(d);
       tick(d[2], latestEd(E));
       tmBao(E); if (TM && coE && E._du) { try { TM.daXem("ban_tin", [TM_MA[id]]); } catch (e) { } tmNav(); }
@@ -1612,6 +1666,7 @@ const TinMoi = (() => {
       if (sc.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:8px">Kịch bản</h2>' + sc.map(function (s, i) { return dongKB(s, i, kbK); }).join("") + "</section>";
       if (rc.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">Khuyến nghị trong số này</h2>' + dsRc.map(dongRc).join("") + "</section>";
       else if (edKhoa(j)) { var dm0 = recoDem(j); h += '<div class="sm mute" style="margin:2px 0 12px">Khuyến nghị theo mã' + (dm0 ? " (" + esc(dm0) + ")" : "") + ' dành cho thành viên VIP.</div>'; }   /* P1: bảng mã đã gỡ thì một dòng ngắn thay khối */
+      if (webSach() && coE && d[3] && d[4] && Math.abs(Date.parse(edIso(j)) - Date.parse(d[3].ngay)) <= 4 * 864e5) h += dangChuY(d[3], d[4], 3);   /* chỉ số đang hiện hành: phiên của bảng ghi ở tiêu đề khối */
       if (f.dashboard) h += '<button class="btn pr" type="button" id="full" data-src="../' + esc(f.dashboard) + '" style="width:100%">Đọc toàn bài</button><div id="fullw"></div>';
       h += '<button class="ask" type="button" data-ask="Tóm tắt và giải thích ' + esc(name.toLowerCase()) + " " + esc(j.date_short || dmy(edIso(j))) + ': điều quan trọng nhất là gì, nên làm gì?">Hỏi TVN về bản tin này ›</button>';
       h += soTS(j, E, A);   /* GoldenKey ý 4: số trước, số sau ở cuối màn đọc */
@@ -1710,6 +1765,15 @@ const TinMoi = (() => {
 
   /* ---------- KHUYẾN NGHỊ ---------- */
   function vReco() {
+    if (webSach()) {
+      setFrame("khuyennghi", "Cổ phiếu đáng chú ý", "TVN Insight", false);
+      load([TCJ(), eds(), LIVE(), recoGoc()], function (d) {
+        var ed = latestEd(d[1]), kn = d[3] || [], b = dangChuY(d[0], kn, 5); tick(d[2], ed);
+        if (!d[0]) return '<div class="err">Chưa tải được số liệu giao dịch. ' + NUT_TL + "</div>";
+        return '<div class="v">' + khoiKL({ kl: klDCY(d[0]), y: ["Danh sách dưới đây do số liệu xếp hạng, không phải ý kiến của TVN về mã nào."], lam: klTT(ed) }) + (b || '<section class="card">Phiên này chưa có danh sách.</section>') + '<a class="card" href="#thitruong/nganh"><div class="row"><span class="lab">Các bảng xếp hạng khác</span><span class="go">Toàn cảnh ›</span></div></a></div>';
+      }, { can: function (d) { return d[0] && d[1]; } });
+      return;
+    }
     setFrame("khuyennghi", "Khuyến nghị", "TVN Insight", false);
     load([DMK(), eds(), LIVE()], function (d) {
       var D = d[0]; tick(d[2], latestEd(d[1]));
