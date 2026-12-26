@@ -1,0 +1,125 @@
+{
+ "cap_nhat": "2026-12-26T12:27:41+07:00",
+ "tep": {
+  "nhom_tg/20261226-tuan-baidang-txt": {
+   "duong": "20261226-tuan-baidang-txt.enc.json",
+   "sha256": "c5b54f6ef93375434753bac19b267b873e0f4538dc9c04abcefd072a71b9d30f"
+  },
+  "nhom_tg/20261226-tuan-full-pdf": {
+   "duong": "20261226-tuan-full-pdf.enc.json",
+   "sha256": "72eb7faae7d7695cec8b27bd002f69402df4c0c5c5642d4f803f1691f8d86c47"
+  },
+  "nhom_tg/20261226-tuan-tomtat-pdf": {
+   "duong": "20261226-tuan-tomtat-pdf.enc.json",
+   "sha256": "cda3828699082fb09089778332bb5b45422777c571f3d05ee6632060002b9d46"
+  },
+  "nhom_tg/20261226-tuan-dashboard-html": {
+   "duong": "20261226-tuan-dashboard-html.enc.json",
+   "sha256": "bdf0632374e1ee825a42615403184cbba3e1c5644a064256ac104674ce5ace4c"
+  },
+  "nhom_tg/20261226-tuan-anh1-png": {
+   "duong": "20261226-tuan-anh1-png.enc.json",
+   "sha256": "8c63d06cdba7b18a3603cfe2e3ecd27b788952f1521e3c014bf3ccac7e46a779"
+  },
+  "nhom_tg/20261226-tuan-anh2-png": {
+   "duong": "20261226-tuan-anh2-png.enc.json",
+   "sha256": "60a3642185ff35ba88b1f1464a27209202042294f15699fafeacb278f737bf1f"
+  },
+  "nhom_tg/20261226-tuan-anh3-png": {
+   "duong": "20261226-tuan-anh3-png.enc.json",
+   "sha256": "3b33da94eb60f6308900de4b5d14fe70618dfa9b373812f76fe64d436d3b8e33"
+  },
+  "nhom_tg/20261226-tuan-tomgon-png": {
+   "duong": "20261226-tuan-tomgon-png.enc.json",
+   "sha256": "9990cee4fba5c2641688ce13a54f6d29dff027d34379be8fb4c406d656c50d22"
+  },
+  "nhom_tg/20261226-tuan-chiase-png": {
+   "duong": "20261226-tuan-chiase-png.enc.json",
+   "sha256": "1e5b654ba513f1cbbc70c89776a10afeb12c706151691e8457bd78837f23c23d"
+  },
+  "nhom_tg/20261226-tuan-ma": {
+   "duong": "20261226-tuan-ma.enc.json",
+   "sha256": "85944a4cba06a718fb868b710d35af9f79fa7d6813ebb5c66de27db2e969ada7"
+  },
+  "nhom_tg/20261225-phien-baidang-txt": {
+   "duong": "20261225-phien-baidang-txt.enc.json",
+   "sha256": "03f13de80015132cf4eaf6aea49209439ac7539aa069f38b3b323341ba0bda2d"
+  },
+  "nhom_tg/20261225-phien-full-pdf": {
+   "duong": "20261225-phien-full-pdf.enc.json",
+   "sha256": "4d6325f594be0f1b152bf1f303169c91d8068e3fdaf089926f0a168f6b1837bb"
+  },
+  "nhom_tg/20261225-phien-tomtat-pdf": {
+   "duong": "20261225-phien-tomtat-pdf.enc.json",
+   "sha256": "6fa6fb45935f2b054f2947580b5c5613aa4d2e775c5448972766fa99b4885da2"
+  },
+  "nhom_tg/20261225-phien-dashboard-html": {
+   "duong": "20261225-phien-dashboard-html.enc.json",
+   "sha256": "7a317b4af1881d3053ef847535faedb5b837d897282e790b8c9f0d3ba524390d"
+  },
+  "nhom_tg/20261225-phien-anh1-png": {
+   "duong": "20261225-phien-anh1-png.enc.json",
+   "sha256": "76d75d1d13d44aaa35ca93eaa72676ae30c4f96f81f415767397c590cd711be2"
+  },
+  "nhom_tg/20261225-phien-anh2-png": {
+   "duong": "20261225-phien-anh2-png.enc.json",
+   "sha256": "bcb8564cdd00e35a24d2cd964effaa807dbab0c1fdb132ac9c3c80e5ff11977d"
+  },
+  "nhom_tg/20261225-phien-anh3-png": {
+   "duong": "20261225-phien-anh3-png.enc.json",
+   "sha256": "7ed50a3325ebdb7ca39c28b1688b82cec2b258689ff8255e0483ec98a35637d1"
+  },
+  "nhom_tg/20261225-phien-tomgon-png": {
+   "duong": "20261225-phien-tomgon-png.enc.json",
+   "sha256": "56a0dc6a2de1df2fa8a447627a67ee02bdb0751451db3a5c6e7ccfc4cfa545c0"
+  },
+  "nhom_tg/20261225-phien-chiase-png": {
+   "duong": "20261225-phien-chiase-png.enc.json",
+   "sha256": "7067011cd43cadb6cf3e823d8fdb1a004afece06f6bcb45e67c7a9b018b0eb63"
+  },
+  "nhom_tg/20261225-phien-ma": {
+   "duong": "20261225-phien-ma.enc.json",
+   "sha256": "af5a871324e731ef868867164d0b8e4fd0469bbb6a1e3e147f841dfd2812a6fa"
+  },
+  "nhom_tg/20261225-sang-baidang-txt": {
+   "duong": "20261225-sang-baidang-txt.enc.json",
+   "sha256": "301e4c5e4314f38fe16a5f7637db987d76b2d186b7936a77dccae3c0041912b1"
+  },
+  "nhom_tg/20261225-sang-full-pdf": {
+   "duong": "20261225-sang-full-pdf.enc.json",
+   "sha256": "79cb349a00e71b4bcda558caa389ef4a3aa2deece3f834174bf3a5153b785b1d"
+  },
+  "nhom_tg/20261225-sang-tomtat-pdf": {
+   "duong": "20261225-sang-tomtat-pdf.enc.json",
+   "sha256": "18cf5b85e0060177d4abae948b364d9abdc9b9dfa73b6a6080b72ac8c5ec5207"
+  },
+  "nhom_tg/20261225-sang-dashboard-html": {
+   "duong": "20261225-sang-dashboard-html.enc.json",
+   "sha256": "b9f84c87dfa429f5d9c5d8aaa7d5ee8ab843abc38da99fa7f9075e4f7ecfa72c"
+  },
+  "nhom_tg/20261225-sang-anh1-png": {
+   "duong": "20261225-sang-anh1-png.enc.json",
+   "sha256": "8e4798831f14e152a006dff0e8b9d553612ca3d722139e7d6ecf86a3f1d63305"
+  },
+  "nhom_tg/20261225-sang-anh2-png": {
+   "duong": "20261225-sang-anh2-png.enc.json",
+   "sha256": "27e599e933f77b9d754d4f1a6e2cc8b684851c3d2ee36a07e90f30e8c432ab66"
+  },
+  "nhom_tg/20261225-sang-anh3-png": {
+   "duong": "20261225-sang-anh3-png.enc.json",
+   "sha256": "f601ce7fd844d8da97700b643a74e6a97f4a662ae3d9b728821109280ce4bede"
+  },
+  "nhom_tg/20261225-sang-tomgon-png": {
+   "duong": "20261225-sang-tomgon-png.enc.json",
+   "sha256": "9e7ff9976b73c737a3baa105327d4df5931275070fbabbf8fbbfb151d6faaf7f"
+  },
+  "nhom_tg/20261225-sang-chiase-png": {
+   "duong": "20261225-sang-chiase-png.enc.json",
+   "sha256": "f2d508c5b3619b22d521d077f4a66ad5de57b334ab9a36d7466aa2d48d4bec73"
+  },
+  "nhom_tg/20261225-sang-ma": {
+   "duong": "20261225-sang-ma.enc.json",
+   "sha256": "298016c8db05d5357dd4ab4ad55489d81fcfd3473343f90f701952892789d137"
+  }
+ }
+}
