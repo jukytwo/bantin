@@ -1,0 +1,343 @@
+{
+ "phien_ban": 1,
+ "cap_nhat": "2027-01-01T06:28:17+07:00",
+ "giu_so_phien": 5,
+ "moc_iso": "2026-12-27",
+ "tep": {
+  "a/20261226-tuan/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh1.png",
+  "a/20261226-tuan/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh2.png",
+  "a/20261226-tuan/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh3.png",
+  "a/20261226-tuan/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_chiase.png",
+  "a/20261226-tuan/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_clip.mp4",
+  "a/20261226-tuan/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_nghe.mp3",
+  "a/20261225-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_anh1.png",
+  "a/20261225-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_anh2.png",
+  "a/20261225-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_anh3.png",
+  "a/20261225-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_chiase.png",
+  "a/20261225-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_clip.mp4",
+  "a/20261225-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_nghe.mp3",
+  "a/20261224-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_anh1.png",
+  "a/20261224-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_anh2.png",
+  "a/20261224-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_anh3.png",
+  "a/20261224-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_chiase.png",
+  "a/20261224-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_clip.mp4",
+  "a/20261224-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_nghe.mp3",
+  "a/20261223-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_anh1.png",
+  "a/20261223-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_anh2.png",
+  "a/20261223-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_anh3.png",
+  "a/20261223-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_chiase.png",
+  "a/20261223-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_clip.mp4",
+  "a/20261223-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_nghe.mp3",
+  "a/20261222-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_anh1.png",
+  "a/20261222-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_anh2.png",
+  "a/20261222-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_anh3.png",
+  "a/20261222-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_chiase.png",
+  "a/20261222-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_clip.mp4",
+  "a/20261222-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_nghe.mp3",
+  "a/20261221-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_anh1.png",
+  "a/20261221-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_anh2.png",
+  "a/20261221-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_anh3.png",
+  "a/20261221-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_chiase.png",
+  "a/20261221-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_clip.mp4",
+  "a/20261221-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_nghe.mp3",
+  "a/20261220-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261220-phien/20261220-phien_anh1.png",
+  "a/20261219-tuan/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261219-tuan/20261219-tuan_anh1.png",
+  "a/20261219-tuan/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261219-tuan/20261219-tuan_anh2.png",
+  "a/20261219-tuan/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261219-tuan/20261219-tuan_anh3.png",
+  "a/20261219-tuan/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261219-tuan/20261219-tuan_chiase.png",
+  "a/20261218-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_anh1.png",
+  "a/20261218-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_anh2.png",
+  "a/20261218-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_anh3.png",
+  "a/20261218-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_chiase.png",
+  "a/20261218-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_clip.mp4",
+  "a/20261218-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_nghe.mp3",
+  "a/20261217-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_anh1.png",
+  "a/20261217-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_anh2.png",
+  "a/20261217-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_anh3.png",
+  "a/20261217-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_chiase.png",
+  "a/20261217-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_clip.mp4",
+  "a/20261217-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_nghe.mp3",
+  "a/20261216-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_anh1.png",
+  "a/20261216-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_anh2.png",
+  "a/20261216-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_anh3.png",
+  "a/20261216-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_chiase.png",
+  "a/20261216-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_clip.mp4",
+  "a/20261216-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_nghe.mp3",
+  "a/20261215-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_anh1.png",
+  "a/20261215-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_anh2.png",
+  "a/20261215-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_anh3.png",
+  "a/20261215-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_chiase.png",
+  "a/20261215-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_clip.mp4",
+  "a/20261215-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_nghe.mp3",
+  "a/20261214-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_anh1.png",
+  "a/20261214-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_anh2.png",
+  "a/20261214-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_anh3.png",
+  "a/20261214-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_chiase.png",
+  "a/20261214-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_clip.mp4",
+  "a/20261214-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_nghe.mp3",
+  "a/20261213-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261213-phien/20261213-phien_anh1.png",
+  "a/20261212-tuan/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261212-tuan/20261212-tuan_anh1.png",
+  "a/20261212-tuan/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261212-tuan/20261212-tuan_anh2.png",
+  "a/20261212-tuan/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261212-tuan/20261212-tuan_anh3.png",
+  "a/20261212-tuan/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261212-tuan/20261212-tuan_chiase.png",
+  "a/20261211-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_anh1.png",
+  "a/20261211-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_anh2.png",
+  "a/20261211-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_anh3.png",
+  "a/20261211-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_chiase.png",
+  "a/20261211-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_clip.mp4",
+  "a/20261211-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_nghe.mp3",
+  "a/20261210-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_anh1.png",
+  "a/20261210-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_anh2.png",
+  "a/20261210-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_anh3.png",
+  "a/20261210-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_chiase.png",
+  "a/20261210-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_clip.mp4",
+  "a/20261210-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_nghe.mp3",
+  "a/20261209-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_anh1.png",
+  "a/20261209-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_anh2.png",
+  "a/20261209-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_anh3.png",
+  "a/20261209-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_chiase.png",
+  "a/20261209-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_clip.mp4",
+  "a/20261209-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_nghe.mp3",
+  "a/20261208-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_anh1.png",
+  "a/20261208-phien/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_anh2.png",
+  "a/20261208-phien/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_anh3.png",
+  "a/20261208-phien/chiase.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_chiase.png",
+  "a/20261208-phien/clip.mp4": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_clip.mp4",
+  "a/20261208-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_nghe.mp3"
+ },
+ "so": {
+  "20261226-tuan": {
+   "tag": "luutru-20261226-tuan",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_nghe.mp3"
+   }
+  },
+  "20261225-phien": {
+   "tag": "luutru-20261225-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261225-phien/20261225-phien_nghe.mp3"
+   }
+  },
+  "20261224-phien": {
+   "tag": "luutru-20261224-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261224-phien/20261224-phien_nghe.mp3"
+   }
+  },
+  "20261223-phien": {
+   "tag": "luutru-20261223-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261223-phien/20261223-phien_nghe.mp3"
+   }
+  },
+  "20261222-phien": {
+   "tag": "luutru-20261222-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261222-phien/20261222-phien_nghe.mp3"
+   }
+  },
+  "20261221-phien": {
+   "tag": "luutru-20261221-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261221-phien/20261221-phien_nghe.mp3"
+   }
+  },
+  "20261220-phien": {
+   "tag": "luutru-20261220-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261220-phien/20261220-phien_anh1.png"
+    ]
+   }
+  },
+  "20261219-tuan": {
+   "tag": "luutru-20261219-tuan",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261219-tuan/20261219-tuan_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261219-tuan/20261219-tuan_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261219-tuan/20261219-tuan_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261219-tuan/20261219-tuan_chiase.png"
+   }
+  },
+  "20261218-phien": {
+   "tag": "luutru-20261218-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261218-phien/20261218-phien_nghe.mp3"
+   }
+  },
+  "20261217-phien": {
+   "tag": "luutru-20261217-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261217-phien/20261217-phien_nghe.mp3"
+   }
+  },
+  "20261216-phien": {
+   "tag": "luutru-20261216-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261216-phien/20261216-phien_nghe.mp3"
+   }
+  },
+  "20261215-phien": {
+   "tag": "luutru-20261215-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261215-phien/20261215-phien_nghe.mp3"
+   }
+  },
+  "20261214-phien": {
+   "tag": "luutru-20261214-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261214-phien/20261214-phien_nghe.mp3"
+   }
+  },
+  "20261213-phien": {
+   "tag": "luutru-20261213-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261213-phien/20261213-phien_anh1.png"
+    ]
+   }
+  },
+  "20261212-tuan": {
+   "tag": "luutru-20261212-tuan",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261212-tuan/20261212-tuan_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261212-tuan/20261212-tuan_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261212-tuan/20261212-tuan_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261212-tuan/20261212-tuan_chiase.png"
+   }
+  },
+  "20261211-phien": {
+   "tag": "luutru-20261211-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261211-phien/20261211-phien_nghe.mp3"
+   }
+  },
+  "20261210-phien": {
+   "tag": "luutru-20261210-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261210-phien/20261210-phien_nghe.mp3"
+   }
+  },
+  "20261209-phien": {
+   "tag": "luutru-20261209-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261209-phien/20261209-phien_nghe.mp3"
+   }
+  },
+  "20261208-phien": {
+   "tag": "luutru-20261208-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_anh1.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_anh2.png",
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_anh3.png"
+    ],
+    "chiase": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_chiase.png",
+    "clip": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_clip.mp4",
+    "nghe": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_nghe.mp3"
+   }
+  }
+ }
+}
