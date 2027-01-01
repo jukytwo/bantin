@@ -1,9 +1,9 @@
 {
- "cap_nhat": "2027-01-01T17:39:36+07:00",
+ "cap_nhat": "2027-01-01T18:08:52+07:00",
  "tep": {
   "nhom_tg/20270101-phien-baidang-txt": {
    "duong": "20270101-phien-baidang-txt.enc.json",
-   "sha256": "212b03cb1b15c6c2edd6844ffad29d04e4640583f0efb4274cf92312c0b9768d"
+   "sha256": "e1658c6faab22d4d95b056de7ab0c5541b668845786fa3de148c648c3ec398d2"
   },
   "nhom_tg/20270101-phien-full-pdf": {
    "duong": "20270101-phien-full-pdf.enc.json",
@@ -15,7 +15,7 @@
   },
   "nhom_tg/20270101-phien-dashboard-html": {
    "duong": "20270101-phien-dashboard-html.enc.json",
-   "sha256": "fef064173607b3af810ed4da043a34ee4ba86d570fdd588a3614c0e3f79aa889"
+   "sha256": "ae7958e92f0443fb0c778307ebc6b198a0671d8b5e8dbb817e708c238e17b006"
   },
   "nhom_tg/20270101-phien-anh1-png": {
    "duong": "20270101-phien-anh1-png.enc.json",
