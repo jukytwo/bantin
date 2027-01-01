@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Hai 21/12/2026
-Kết luận: VN-Index thủng mốc 1.640, chỉ 37,5% mã trên giá bình quân, nên hạ tỷ trọng bằng hai mã đã chạm cắt lỗ, chưa bắt đáy trước PCE Mỹ 23/12. Giữ 25% cổ phiếu; lên 30% khi VN-Index đóng cửa trên 1.640 điểm kèm khớp lệnh trên bình quân 20 phiên, về 20% nếu dưới 1.600 điểm.
+Kết luận: VN-Index thủng mốc 1.640, chỉ 37,5% mã trên giá bình quân, nên hạ tỷ trọng bằng hai mã đã chạm cắt lỗ, chưa bắt đáy trước PCE Mỹ 23/12. Hai mốc VN-Index cần theo dõi: 1.640 điểm và 1.600 điểm.
 VN-Index 21/12
 1.618,66
 −1,50%, thủng 1.640
@@ -19,14 +19,14 @@ Tỷ giá trung tâm
 Xuất nhập khẩu 2026
 1.255 tỷ USD
 nhập siêu ước 7 tỷ
-Thủng 1.640, hạ về 25%
+Thủng 1.640, hạ tỷ trọng
 VN-Index −1,50% về 1.618,66 điểm, 270 mã giảm.
 Bán ròng dồn vào một mã
 Khối ngoại bán 765,5 tỷ, riêng VJC 555,7 tỷ.
 Đáy độ rộng có, xúc tác chưa
 Liên ngân hàng một tháng 8,4%, PCE Mỹ 23/12.
 Tóm tắt
-Kết luận: VN-Index thủng mốc 1.640 điểm và đóng cửa 1.618,66 điểm, giảm 24,67 điểm (−1,50%), thấp nhất trong 60 phiên, nên chúng tôi hạ tỷ trọng về 25% đúng kế hoạch đã công bố, bằng cách bán TCB và MBB vì cả hai đã đóng cửa dưới mốc cắt lỗ. Đây là phiên bán lan rộng (270 mã giảm, 66 mã tăng) nhưng chưa phải bán tháo hoảng loạn: khớp lệnh HOSE 9.568 tỷ đồng, chỉ bằng 1,06 lần bình quân 20 phiên.
+Kết luận: VN-Index thủng mốc 1.640 điểm và đóng cửa 1.618,66 điểm, giảm 24,67 điểm (−1,50%), thấp nhất trong 60 phiên, nên chúng tôi hạ tỷ trọng đúng kế hoạch đã công bố, bằng cách bán TCB và MBB vì cả hai đã đóng cửa dưới mốc cắt lỗ. Đây là phiên bán lan rộng (270 mã giảm, 66 mã tăng) nhưng chưa phải bán tháo hoảng loạn: khớp lệnh HOSE 9.568 tỷ đồng, chỉ bằng 1,06 lần bình quân 20 phiên.
 Điểm chính của phiên
 Khối ngoại
 −765,5 tỷ
@@ -45,10 +45,10 @@ nhập siêu ước 7 tỷ USD
 Chu kỳ
 85%
 số lần VN-Index cao hơn sau 20 phiên, 9 đợt từ 10/2022
-Thẻ chu kỳ chuyển sang đáy ngắn hạn được xác nhận theo độ rộng: 9 đợt tương tự từ 10/2022, sau 20 phiên VN-Index cao hơn ở 85% số lần, bình quân +5,8%, lần xấu nhất −8,1%. Vì vậy chúng tôi không hạ sâu hơn 25%; mốc mới là 1.600 điểm (về 20%) và 1.640 điểm (lên 30%).
+Thẻ chu kỳ chuyển sang đáy ngắn hạn được xác nhận theo độ rộng: 9 đợt tương tự từ 10/2022, sau 20 phiên VN-Index cao hơn ở 85% số lần, bình quân +5,8%, lần xấu nhất −8,1%. Vì vậy chúng tôi không hạ sâu hơn 25%; mốc mới là 1.600 điểm và 1.640 điểm.
 bình quân +5,8%
 lần xấu nhất −8,1%
-giữ 25%
+giữ nguyên tỷ trọng
 Chốt phiên ngày 21/12
 HOSE, HNX, UPCoM
 Thị trường trong nước phiên 21/12
@@ -159,10 +159,10 @@ Tự doanh ròng HOSE phiên 21/12
 chưa có số
 Ghi chú
 chưa có số công bố tại giờ phát hành
-Kết luận: VN-Index thủng mốc 1.640 điểm đã đặt nên hạ tỷ trọng về 25%, nhưng đây chưa phải bán tháo hoảng loạn vì khớp lệnh chỉ 1,06 lần bình quân 20 phiên và 73% lượng bán ròng của khối ngoại nằm ở một mã. Tiền đang rút khỏi ngân hàng, bất động sản, dầu khí và công nghệ, chỉ trú ở vài mã riêng lẻ: FPT đứng giá với khối ngoại mua ròng 113,6 tỷ, VNM tăng 3,27%, VJC tăng 3,62%. Phiên này xác nhận xu hướng giảm của các phiên trước chứ không bác bỏ: VN-Index mất 2,61% trong 5 phiên, chỉ 37,5% số mã và 23,1% giá trị khớp đóng cửa trên giá bình quân, VN30 chỉ 4/30 mã. Điều thị trường chưa thấy là cú bán ròng 765,5 tỷ phần lớn là một giao dịch thỏa thuận VJC, nên phần bán thật của khối ngoại chỉ khoảng 210 tỷ, dồn vào ngân hàng. Phiên 22/12 cần xem VN-Index có giữ được 1.600 điểm và VN30 có lấy lại 1.723 điểm, vùng bị thủng lúc 13:30, hay không; mất 1.600 điểm là hạ tiếp về 20%.
+Kết luận: mốc VN-Index cần theo dõi là 1.640 điểm. Tiền đang rút khỏi ngân hàng, bất động sản, dầu khí và công nghệ, chỉ trú ở vài mã riêng lẻ: FPT đứng giá với khối ngoại mua ròng 113,6 tỷ, VNM tăng 3,27%, VJC tăng 3,62%. Phiên này xác nhận xu hướng giảm của các phiên trước chứ không bác bỏ: VN-Index mất 2,61% trong 5 phiên, chỉ 37,5% số mã và 23,1% giá trị khớp đóng cửa trên giá bình quân, VN30 chỉ 4/30 mã. Điều thị trường chưa thấy là cú bán ròng 765,5 tỷ phần lớn là một giao dịch thỏa thuận VJC, nên phần bán thật của khối ngoại chỉ khoảng 210 tỷ, dồn vào ngân hàng. Phiên 22/12 cần xem VN-Index có giữ được 1.600 điểm và VN30 có lấy lại 1.723 điểm, vùng bị thủng lúc 13:30, hay không; mốc VN-Index cần theo dõi là 1.600 điểm.
 Giá khớp so với giá bình quân
 phiên 21/12
-Kết luận: chỉ 37,5% mã đóng cửa trên giá bình quân, tiền lớn bán đè ở cổ phiếu trụ, xấu cho nhà đầu tư ngắn hạn; giữ 25%, chỉ mua lại khi tỷ lệ này vượt 50%. So với phiên sáng 21/12, tỷ lệ mã đóng cửa trên giá bình quân 37,5% so với 35,8%, gần như tương đương (chênh +1,7 điểm %); tính theo giá trị 23,1% so với 34,4%. So với phiên 18/12, tỷ lệ mã đóng cửa trên giá bình quân 37,5% so với 44,8%, xấu hơn (−7,3 điểm %); tính theo giá trị 23,1% so với 27,8%. So với phiên sáng gần như tương đương nghĩa là lực bán không mạnh thêm về cuối phiên; so với phiên 18/12 xấu hơn 7,3 điểm % cho thấy độ rộng thực của dòng tiền đang suy yếu. Theo nhóm vốn hóa: VN30 4/30 (13%), VNMidcap 23/70 (33%), VNSmallcap 78/192 (41%), Ngoài chỉ số 36/84 (43%). Trụ VN30 và nhóm vừa bị bán đè, nhóm nhỏ và ngoài chỉ số giữ tỷ lệ cao hơn, nên tỷ lệ chung bị kéo xuống bởi cổ phiếu lớn. Thẻ chu kỳ báo đáy ngắn hạn được xác nhận theo độ rộng, ba dấu hiệu tạo đáy đang bật, 9 đợt tương tự từ 10/2022 cho thấy 20 phiên sau VN-Index cao hơn ở 85% số lần. Độ rộng đã chạm vùng đáy ngắn hạn nhưng ba hàm ý chính sách đều chưa cho xúc tác về lãi suất hay tỷ giá, nên giữ 25%, chưa bắt đáy trước PCE Mỹ 23/12.
+Kết luận: chỉ 37,5% mã đóng cửa trên giá bình quân, tiền lớn bán đè ở cổ phiếu trụ, xấu cho nhà đầu tư ngắn hạn; giữ nguyên tỷ trọng, chỉ mua lại khi tỷ lệ này vượt 50%. So với phiên sáng 21/12, tỷ lệ mã đóng cửa trên giá bình quân 37,5% so với 35,8%, gần như tương đương (chênh +1,7 điểm %); tính theo giá trị 23,1% so với 34,4%. So với phiên 18/12, tỷ lệ mã đóng cửa trên giá bình quân 37,5% so với 44,8%, xấu hơn (−7,3 điểm %); tính theo giá trị 23,1% so với 27,8%. So với phiên sáng gần như tương đương nghĩa là lực bán không mạnh thêm về cuối phiên; so với phiên 18/12 xấu hơn 7,3 điểm % cho thấy độ rộng thực của dòng tiền đang suy yếu. Theo nhóm vốn hóa: VN30 4/30 (13%), VNMidcap 23/70 (33%), VNSmallcap 78/192 (41%), Ngoài chỉ số 36/84 (43%). Trụ VN30 và nhóm vừa bị bán đè, nhóm nhỏ và ngoài chỉ số giữ tỷ lệ cao hơn, nên tỷ lệ chung bị kéo xuống bởi cổ phiếu lớn. Thẻ chu kỳ báo đáy ngắn hạn được xác nhận theo độ rộng, ba dấu hiệu tạo đáy đang bật, 9 đợt tương tự từ 10/2022 cho thấy 20 phiên sau VN-Index cao hơn ở 85% số lần. Độ rộng đã chạm vùng đáy ngắn hạn nhưng ba hàm ý chính sách đều chưa cho xúc tác về lãi suất hay tỷ giá, nên giữ nguyên tỷ trọng, chưa bắt đáy trước PCE Mỹ 23/12.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 22/12
 Cơ sở
@@ -174,8 +174,8 @@ Lực bắt đáy theo tín hiệu độ rộng; VN-Index đóng cửa trên 1.6
 Tiêu cực
 1.580 - 1.600 điểm
 Trụ ngân hàng, Vingroup bị bán tiếp, khối ngoại bán ròng trên 500 tỷ mà không do thỏa thuận; VN-Index đóng cửa dưới 1.600 điểm, dưới 35% mã trên giá bình quân.
-Mốc xác nhận: đóng cửa trên 1.640 điểm kèm khớp lệnh trên 9.018 tỷ là kịch bản Tích cực, khi đó nâng lên 30%; đóng cửa dưới 1.600 điểm là kịch bản Tiêu cực, khi đó hạ về 20%; còn lại là Cơ sở, giữ 25%.
-Kết luận: hạ tỷ trọng cổ phiếu về 25% bằng cách bán TCB và MBB trong phiên 22/12, hai mã đã đóng cửa dưới mốc cắt lỗ, không bán thêm mã đang có lãi. Giữ FPT và POW; chưa mua HPG dù giá đã vào vùng chờ, vì mốc 1.640 điểm vừa bị thủng và PCE Mỹ công bố tối 23/12. Mức cũ là giữ 30%, lên 35% trên 1.700 điểm, về 25% dưới 1.640 điểm; mốc 1.640 đã kích hoạt nên bộ mốc mới là lên 30% khi VN-Index đóng cửa trên 1.640 điểm, về 20% nếu dưới 1.600 điểm. Thẻ chu kỳ báo đáy ngắn hạn theo độ rộng, nên đây là lúc lập danh sách mua lại, không phải lúc bán đuổi.
+Mốc xác nhận: đóng cửa trên 1.640 điểm kèm khớp lệnh trên 9.018 tỷ là kịch bản Tích cực, khi đó nâng tỷ trọng; đóng cửa dưới 1.600 điểm là kịch bản Tiêu cực, khi đó hạ tỷ trọng; còn lại là Cơ sở, giữ nguyên tỷ trọng.
+Kết luận: hạ tỷ trọng bằng cách bán TCB và MBB trong phiên 22/12, hai mã đã đóng cửa dưới mốc cắt lỗ, không bán thêm mã đang có lãi. Giữ FPT và POW; chưa mua HPG dù giá đã vào vùng chờ, vì mốc 1.640 điểm vừa bị thủng và PCE Mỹ công bố tối 23/12. Mức cũ là; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.600 điểm. Thẻ chu kỳ báo đáy ngắn hạn theo độ rộng, nên đây là lúc lập danh sách mua lại, không phải lúc bán đuổi.
 Chiến lược
 Mã
 Hành động
@@ -289,12 +289,12 @@ Thôi quan điểm khi MSN đóng cửa trên 68.800 đồng.
 8%
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
-Khuyến nghị có hiệu lực cho phiên kế tiếp 22/12/2026; giá đóng cửa phiên 21/12 làm mốc. Danh mục hạ từ 30% về 25% cổ phiếu, chưa dùng lệnh Mua mới nào trong tuần.
-Nhà đầu tư cá nhân. Hạ tỷ trọng về 25% bằng các mã đã chạm cắt lỗ, không bán đồng loạt; lập danh sách mua lại cho lúc VN-Index đóng cửa trên 1.640 điểm.
+Khuyến nghị có hiệu lực cho phiên kế tiếp 22/12/2026; giá đóng cửa phiên 21/12 làm mốc. Danh mục hạ tỷ trọng, chưa dùng lệnh Mua mới nào trong tuần.
+Nhà đầu tư cá nhân. Hạ tỷ trọng bằng các mã đã chạm cắt lỗ, không bán đồng loạt; lập danh sách mua lại cho lúc VN-Index đóng cửa trên 1.640 điểm.
 Doanh nghiệp nhập khẩu và doanh nghiệp có nợ đô la. Giữ kế hoạch phòng hộ quý I/2027: nhập siêu ước khoảng 7 tỷ USD năm 2026 khiến tỷ giá khó hạ nhanh dù tỷ giá trung tâm vừa giảm 5 đồng.
 Doanh nghiệp niêm yết có kế hoạch phát hành. Lùi các đợt chào bán cổ phiếu chưa chốt giá sang sau 28/12, khi 299 mã đã lên HOSE và thanh khoản ổn định trở lại.
 TVN & Partners. Gửi khách hàng ghi chú về mốc 1.600 và 1.640 điểm, lịch PCE Mỹ 23/12 và hạn liên kết VNeID 31/12.
-Kết luận: phiên 21/12 kích hoạt kỷ luật tỷ trọng chứ chưa phải tín hiệu hoảng loạn; hạ về 25% bằng hai mã chạm cắt lỗ, giữ phần còn lại và chờ mốc 1.640 điểm để mua lại. Điều thay đổi kết luận theo hướng xấu là VN-Index đóng cửa dưới 1.600 điểm mà khối ngoại tiếp tục bán ngân hàng; theo hướng tốt là lấy lại 1.640 điểm kèm khớp lệnh trên 9.018 tỷ.
+Kết luận: phiên 21/12 kích hoạt kỷ luật tỷ trọng chứ chưa phải tín hiệu hoảng loạn; hạ tỷ trọng bằng hai mã chạm cắt lỗ, giữ phần còn lại và chờ mốc 1.640 điểm để mua lại. Điều thay đổi kết luận theo hướng xấu là VN-Index đóng cửa dưới 1.600 điểm mà khối ngoại tiếp tục bán ngân hàng; theo hướng tốt là lấy lại 1.640 điểm kèm khớp lệnh trên 9.018 tỷ.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 22/12/2026 – 04/01/2027
@@ -550,7 +550,7 @@ Cao
 16%
 40%
 11%
-VN-Index phiên 22/12 so với 1.600 điểm (về 20%) và 1.640 điểm (lên 30%); VN30 so với 1.723 điểm.
+VN-Index phiên 22/12 so với 1.600 điểm và 1.640 điểm; VN30 so với 1.723 điểm.
 Khối ngoại có tiếp tục bán ngân hàng (HDB, TCB, VCB, BID) không, khi không còn giao dịch thỏa thuận VJC.
 Tỷ lệ mã trên giá bình quân: trên 50% là lực bắt đáy thật, dưới 35% là bán đè tiếp.
 Kết quả thị trường mở và lãi suất liên ngân hàng một tháng tuần 21-25/12.

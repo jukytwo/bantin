@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Sáu 11/12/2026
-Kết luận: VN-Index mất 11,93 điểm về 1.660,10 do dầu khí và ngân hàng, nhẹ hơn nhiều so với châu Á; khớp lệnh vẫn dưới bình quân, nên đây là phiên giảm vì tin quốc tế chứ chưa phải bán tháo. Giữ 30% cổ phiếu; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm.
+Kết luận: VN-Index mất 11,93 điểm về 1.660,10 do dầu khí và ngân hàng, nhẹ hơn nhiều so với châu Á; khớp lệnh vẫn dưới bình quân, nên đây là phiên giảm vì tin quốc tế chứ chưa phải bán tháo. Hai mốc VN-Index cần theo dõi: 1.700 điểm và 1.640 điểm.
 VN-Index 11/12
 1.660,10
 −11,93 điểm, −0,71%
@@ -23,10 +23,10 @@ Giảm vì tin ngoài, không bán tháo
 Khớp lệnh 7.953 tỷ, dưới bình quân.
 Dầu khí gánh phần giảm
 Brent −3,6%, ngành dầu khí −3,85%.
-Giữ 30%, mốc 1.640
+Giữ nguyên tỷ trọng, mốc 1.640
 Ngưỡng nâng 1.700, ngưỡng hạ 1.640.
 Tóm tắt
-Kết luận quan trọng nhất: VN-Index đóng cửa 1.660,10 điểm, mất 11,93 điểm (−0,71%) trong ngày châu Á bán tháo vì lo ngại nguồn vốn cho AI: Kospi mất 5,36%, Nikkei mất 3,8%. Mức giảm của Việt Nam chỉ bằng khoảng một phần bảy Kospi, dồn vào dầu khí và ngân hàng; khớp lệnh HOSE 7.953 tỷ, vẫn dưới bình quân 20 phiên. Đây là phiên giảm vì tin quốc tế chứ chưa phải bán tháo, nên giữ 30% cổ phiếu.
+Kết luận quan trọng nhất: VN-Index đóng cửa 1.660,10 điểm, mất 11,93 điểm (−0,71%) trong ngày châu Á bán tháo vì lo ngại nguồn vốn cho AI: Kospi mất 5,36%, Nikkei mất 3,8%. Mức giảm của Việt Nam chỉ bằng khoảng một phần bảy Kospi, dồn vào dầu khí và ngân hàng; khớp lệnh HOSE 7.953 tỷ, vẫn dưới bình quân 20 phiên. Đây là phiên giảm vì tin quốc tế chứ chưa phải bán tháo, nên giữ nguyên tỷ trọng.
 Điểm chính của phiên
 Thỏa thuận HOSE
 5.968 tỷ
@@ -152,7 +152,7 @@ HDB khoảng 510 tỷ, STB khoảng 352 tỷ
 Kết luận: tiêu cực nhẹ nhưng chưa xấu; phiên 11/12 là phiên giảm vì tin quốc tế, không phải phiên bán tháo. Vì sao: giá trị giao dịch tăng 42,6% chủ yếu do thỏa thuận (42,9% giá trị HOSE), còn khớp lệnh 7.953 tỷ vẫn chỉ bằng khoảng 83% mốc bình quân 20 phiên 9.551 tỷ; khi người bán thật sự hoảng, khớp lệnh thường vượt bình quân. Kênh truyền: dầu rơi 3,6% kéo ngành dầu khí −3,85%, chỉ số USD tăng hơn 1% đè lên ngân hàng; VN30 có 23/30 mã giảm. Điều thị trường đang hiểu sai: con số bán ròng 735 tỷ trông lớn, nhưng 521 tỷ là một lô HDB qua thỏa thuận, phần bán qua khớp lệnh chỉ khoảng 214 tỷ, trong khi FPT vẫn được mua ròng phiên thứ bảy. Theo dõi: phiên 14/12 VN-Index có giữ 1.640 điểm và khớp lệnh có vượt 9.551 tỷ hay không.
 Giá khớp so với giá bình quân
 phiên 11/12
-Kết luận: trung tính nghiêng yếu ở nhóm vốn hóa lớn, nhóm nhỏ vẫn giữ được; 185/383 mã HOSE (48,3%) đóng cửa trên giá bình quân, xấu hơn phiên 10/12 (54,7%) 6,4 điểm % nhưng tốt hơn phiên sáng (41,5%) 6,8 điểm %. Tính theo giá trị chỉ 34,2% nằm ở mã trên giá bình quân, từ 59,7%: tiền lớn bán ở mã lớn; VN30 chỉ 8/30 mã (27%), VNMidcap 19/70 (27%), trong khi VNSmallcap 111/202 (55%) và nhóm ngoài chỉ số 47/81 (58%). Thẻ chu kỳ lên bậc Dấu hiệu tạo đáy ban đầu, chưa xác nhận, với hai dấu hiệu bật là tiền lớn bán đè và trụ bị bán đè; 13 đợt tương tự từ 10/2022 cho VN-Index 20 phiên sau bình quân +3,2%, 83% số lần cao hơn, nhưng 67% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo với hàm ý chính sách: có xúc tác thể chế nhưng chưa có tiền, nên giữ 30% và chỉ mua thăm dò khi khớp lệnh trở lại trên bình quân 20 phiên.
+Kết luận: trung tính nghiêng yếu ở nhóm vốn hóa lớn, nhóm nhỏ vẫn giữ được; 185/383 mã HOSE (48,3%) đóng cửa trên giá bình quân, xấu hơn phiên 10/12 (54,7%) 6,4 điểm % nhưng tốt hơn phiên sáng (41,5%) 6,8 điểm %. Tính theo giá trị chỉ 34,2% nằm ở mã trên giá bình quân, từ 59,7%: tiền lớn bán ở mã lớn; VN30 chỉ 8/30 mã (27%), VNMidcap 19/70 (27%), trong khi VNSmallcap 111/202 (55%) và nhóm ngoài chỉ số 47/81 (58%). Thẻ chu kỳ lên bậc Dấu hiệu tạo đáy ban đầu, chưa xác nhận, với hai dấu hiệu bật là tiền lớn bán đè và trụ bị bán đè; 13 đợt tương tự từ 10/2022 cho VN-Index 20 phiên sau bình quân +3,2%, 83% số lần cao hơn, nhưng 67% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo với hàm ý chính sách: có xúc tác thể chế nhưng chưa có tiền, nên giữ nguyên tỷ trọng và chỉ mua thăm dò khi khớp lệnh trở lại trên bình quân 20 phiên.
 La bàn chu kỳ TVN
 chính thức tuần 11/12
 Kết luận: la bàn chưa đổi tư thế, vẫn là vùng phòng thủ: bản chính thức tuần 11/12 cho đà thị trường −92 (đà xuống) và Tâm lý La bàn −50 (sợ hãi mạnh). Đám đông đã sợ hãi kiểu vùng đáy nhưng giá chưa xác nhận; mốc xác nhận là VN-Index đóng cửa tuần trên 1.708 điểm (trung bình 10 tuần) và điểm đà cao hơn 4 tuần trước. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -168,15 +168,15 @@ Tiêu cực
 1.620 - 1.645 điểm
 Phố Wall giảm tiếp vì lo ngại nguồn vốn cho AI và Fed, USD tăng thêm; ngân hàng, chứng khoán, dầu khí bị bán, VN-Index mất 1.645 điểm với khớp lệnh trên 9.551 tỷ.
 Mốc xác nhận: giữ trong 1.645-1.672 điểm với khớp lệnh 7.000-9.500 tỷ là kịch bản cơ sở; đóng cửa trên 1.672 điểm kèm khớp lệnh trên 9.551 tỷ xác nhận tích cực; đóng cửa dưới 1.645 điểm kèm khớp lệnh trên 9.551 tỷ xác nhận tiêu cực.
-Giữ 30% cổ phiếu trong phiên 14/12, không bắt đáy dầu khí khi giá dầu chưa ngừng rơi và không mua đuổi nếu có tin thuế đối ứng mà khớp lệnh chưa xác nhận. Ưu tiên giữ các vị thế đang có, nhóm khối ngoại vẫn gom; chỉ nâng lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, hạ về 25% nếu đóng cửa dưới 1.640 điểm.
+Giữ nguyên tỷ trọng trong phiên 14/12, không bắt đáy dầu khí khi giá dầu chưa ngừng rơi và không mua đuổi nếu có tin thuế đối ứng mà khớp lệnh chưa xác nhận. Ưu tiên giữ các vị thế đang có, nhóm khối ngoại vẫn gom; hai mốc VN-Index cần theo dõi là 1.700 điểm và 1.640 điểm.
 Chiến lược
-Tỷ trọng chung Giữ 30% cổ phiếu; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm. Danh mục đang theo dõi: 4 mã Nắm giữ · 9 mã Đứng ngoài Khuyến nghị theo mã (vùng mua, mục tiêu, cắt lỗ): dành cho thành viên VIP · Gói VIP từ 1 triệu/tháng · Zalo nhóm https://zalo.me/g/rkkgxm238
+Tỷ trọng chung; hai mốc VN-Index cần theo dõi là 1.700 điểm và 1.640 điểm. Danh mục đang theo dõi: 4 mã Nắm giữ · 9 mã Đứng ngoài Khuyến nghị theo mã (vùng mua, mục tiêu, cắt lỗ): dành cho thành viên VIP · Gói VIP từ 1 triệu/tháng · Zalo nhóm https://zalo.me/g/rkkgxm238
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 14/12/2026, giá đóng cửa phiên 11/12 làm mốc; mã Đứng ngoài để trống mục tiêu, cắt lỗ.
-Nhà đầu tư cá nhân. Giữ 30% cổ phiếu qua cuối tuần có nhiều sự kiện (Thượng viện Mỹ bỏ phiếu ngân sách, G20, chuyến công tác của Tổng Bí thư, Chủ tịch nước); không bắt đáy dầu khí khi Brent còn dưới 90 USD.
+Nhà đầu tư cá nhân. Giữ nguyên tỷ trọng qua cuối tuần có nhiều sự kiện (Thượng viện Mỹ bỏ phiếu ngân sách, G20, chuyến công tác của Tổng Bí thư, Chủ tịch nước); không bắt đáy dầu khí khi Brent còn dưới 90 USD.
 Doanh nghiệp niêm yết trên HNX. Đọc kỹ quy định HOSE vừa công bố: phiên đầu 28/12 chỉ khớp lệnh, tối đa 500.000 cổ phiếu mỗi lệnh, giá tham chiếu là giá đóng cửa HNX ngày 23/12; chuẩn bị thông tin cho nhà đầu tư trước tuần ngừng giao dịch 24-25/12.
 Công ty chứng khoán. Gửi góp ý dự thảo sửa Thông tư 121/2020/TT-BTC trước hạn 12/12 (trần margin 200% vốn chủ sở hữu, 3% mỗi khách, 10% mỗi mã); rà danh mục cho vay ký quỹ nhóm dầu khí sau phiên giảm 3,85%.
-Kết luận: phiên 11/12 tiêu cực nhẹ, là phiên giảm vì tin quốc tế chứ chưa phải bán tháo. Châu Á mất 3,8-5,4% vì lo ngại nguồn vốn cho AI, Việt Nam chỉ mất 0,71%; phần giảm dồn vào dầu khí theo giá dầu. Khớp lệnh 7.953 tỷ vẫn dưới bình quân, khối ngoại bán ròng 735 tỷ nhưng 521 tỷ là một lô HDB. Giữ 30% cổ phiếu, ngưỡng nâng 1.700, ngưỡng hạ 1.640; mốc quyết định nằm ở chuyến công tác Mỹ 12-15/12 và cuộc họp của Ngân hàng Trung ương Nhật 17-18/12.
+Kết luận: phiên 11/12 tiêu cực nhẹ, là phiên giảm vì tin quốc tế chứ chưa phải bán tháo. Châu Á mất 3,8-5,4% vì lo ngại nguồn vốn cho AI, Việt Nam chỉ mất 0,71%; phần giảm dồn vào dầu khí theo giá dầu. Khớp lệnh 7.953 tỷ vẫn dưới bình quân, khối ngoại bán ròng 735 tỷ nhưng 521 tỷ là một lô HDB. Giữ nguyên tỷ trọng, ngưỡng nâng 1.700, ngưỡng hạ 1.640; mốc quyết định nằm ở chuyến công tác Mỹ 12-15/12 và cuộc họp của Ngân hàng Trung ương Nhật 17-18/12.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 11/12 – 24/12/2026

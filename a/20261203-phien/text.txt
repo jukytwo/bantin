@@ -1,7 +1,7 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Năm 03/12/2026
 81% lượng bán ròng của khối ngoại phiên 03/12 dồn vào đúng hai mã VHM và VIC, 789,5 tỷ đồng. Vì sao phần còn lại của sàn lại khỏe lên?
-Kết luận: VN-Index mất 20 điểm chủ yếu vì VHM, VIC bị bán, còn độ rộng tốt lên với 51,9% số mã trên giá bình quân, nên phiên 04/12 giữ 30% cổ phiếu, không bắt đáy theo chỉ số. Giữ TCB thăm dò, FPT, POW; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm.
+Kết luận: VN-Index mất 20 điểm chủ yếu vì VHM, VIC bị bán, còn độ rộng tốt lên với 51,9% số mã trên giá bình quân, nên phiên 04/12 giữ nguyên tỷ trọng, không bắt đáy theo chỉ số. Giữ TCB thăm dò, FPT, POW; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm.
 VN-Index 03/12
 1.649,74
 -20,00 điểm, -1,20%
@@ -24,10 +24,10 @@ Hai trụ kéo chỉ số
 VHM, VIC lấy 9,48 điểm, gần nửa mức giảm.
 Độ rộng tốt lên
 51,9% mã trên giá bình quân, phiên 02/12 48,2%.
-Giữ 30% cổ phiếu
-Không bắt đáy; về 25% dưới 1.640.
+Giữ nguyên tỷ trọng
+Không bắt đáy; mốc VN-Index cần theo dõi là 1.640 điểm.
 Tóm tắt
-Kết luận quan trọng nhất: chỉ số giảm mạnh nhưng thị trường bên dưới không xấu đi, nên giữ 30% cổ phiếu và không bắt đáy theo chỉ số trong phiên 04/12. VN-Index mất 20,00 điểm (-1,20%) về 1.649,74, có lúc xuống 1.634,41; riêng VHM giảm sàn 6,78% và VIC giảm 0,72% đã lấy đi 9,48 điểm, gần một nửa mức giảm. Trong khi đó 51,9% số mã HOSE đóng cửa trên giá bình quân, tốt hơn phiên 02/12 (48,2%) và phiên sáng nay (42,1%); trong rổ VN30 số mã trên giá bình quân tăng từ 6 lên 11.
+Kết luận quan trọng nhất: chỉ số giảm mạnh nhưng thị trường bên dưới không xấu đi, nên giữ nguyên tỷ trọng và không bắt đáy theo chỉ số trong phiên 04/12. VN-Index mất 20,00 điểm (-1,20%) về 1.649,74, có lúc xuống 1.634,41; riêng VHM giảm sàn 6,78% và VIC giảm 0,72% đã lấy đi 9,48 điểm, gần một nửa mức giảm. Trong khi đó 51,9% số mã HOSE đóng cửa trên giá bình quân, tốt hơn phiên 02/12 (48,2%) và phiên sáng nay (42,1%); trong rổ VN30 số mã trên giá bình quân tăng từ 6 lên 11.
 Điểm chính của phiên
 Khối ngoại
 -974,8 tỷ
@@ -151,10 +151,10 @@ Tự doanh ròng HOSE phiên 03/12
 chưa có số
 Tự doanh phiên 02/12 (tham chiếu)
 +681,3 tỷ
-Kết luận: phiên 03/12 xấu ở chỉ số nhưng không xấu ở độ rộng, nên giữ 30% cổ phiếu, không bắt đáy theo chỉ số, và chỉ đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm (về 25%) hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên (lên 35%). Tiền phiên này rút khỏi bất động sản họ Vingroup, hàng không, ngân hàng tư nhân như STB, ACB, SSB; tiền vẫn vào công nghệ (8/8 mã công nghệ đóng cửa trên giá bình quân), VNM, VPB, HPG và nhóm vừa và nhỏ (VNSmallcap 110/190 mã trên giá bình quân). Vì sao chỉ số mất nhiều mà độ rộng lại tốt lên: VN-Index tính theo vốn hóa, nên hai mã VHM, VIC chiếm phần lớn sức nặng; giống một lớp học có hai bạn điểm thấp kéo tụt điểm trung bình dù đa số cả lớp làm bài tốt hơn hôm qua. Diễn biến này xác nhận kịch bản tiêu cực 1.630-1.655 điểm của bản 02/12 về điểm số, vì VN30 thủng 1.756 và khối ngoại bán ròng trên 500 tỷ; nhưng bác bỏ cách đọc thị trường đang bán tháo, vì 51,9% số mã trên giá bình quân, xa mức dưới 25% của một phiên bán tháo. Điều thị trường chưa thấy: bỏ VIC, VHM thì khối ngoại chỉ bán ròng khoảng 185,3 tỷ đồng và còn mua FPT, VNM, TCB. Phiên 04/12 cần theo dõi: VHM có giữ 55.000 đồng không, VN-Index giữ 1.640 điểm và khối ngoại bán ròng dưới 500 tỷ đồng (ngưỡng TVN).
+Kết luận: phiên 03/12 xấu ở chỉ số nhưng không xấu ở độ rộng, nên giữ nguyên tỷ trọng, không bắt đáy theo chỉ số, và chỉ đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên. Tiền phiên này rút khỏi bất động sản họ Vingroup, hàng không, ngân hàng tư nhân như STB, ACB, SSB; tiền vẫn vào công nghệ (8/8 mã công nghệ đóng cửa trên giá bình quân), VNM, VPB, HPG và nhóm vừa và nhỏ (VNSmallcap 110/190 mã trên giá bình quân). Vì sao chỉ số mất nhiều mà độ rộng lại tốt lên: VN-Index tính theo vốn hóa, nên hai mã VHM, VIC chiếm phần lớn sức nặng; giống một lớp học có hai bạn điểm thấp kéo tụt điểm trung bình dù đa số cả lớp làm bài tốt hơn hôm qua. Diễn biến này xác nhận kịch bản tiêu cực 1.630-1.655 điểm của bản 02/12 về điểm số, vì VN30 thủng 1.756 và khối ngoại bán ròng trên 500 tỷ; nhưng bác bỏ cách đọc thị trường đang bán tháo, vì 51,9% số mã trên giá bình quân, xa mức dưới 25% của một phiên bán tháo. Điều thị trường chưa thấy: bỏ VIC, VHM thì khối ngoại chỉ bán ròng khoảng 185,3 tỷ đồng và còn mua FPT, VNM, TCB. Phiên 04/12 cần theo dõi: VHM có giữ 55.000 đồng không, VN-Index giữ 1.640 điểm và khối ngoại bán ròng dưới 500 tỷ đồng (ngưỡng TVN).
 Giá khớp so với giá bình quân
 phiên 03/12
-Kết luận: độ rộng tốt hơn cả phiên sáng lẫn phiên trước dù VN-Index mất 20 điểm, nên đây là phiên hai trụ bị bán chứ chưa phải bán tháo; giữ 30%, không bắt đáy. Toàn sàn 188/362 mã (51,9%) đóng cửa trên giá bình quân, 148 mã dưới, 26 mã bằng; tính theo giá trị là 44,9%. So với phiên sáng 03/12 tỷ lệ là 51,9% so với 42,1%, tốt hơn 9,8 điểm %, tức lực mua mạnh dần trong phiên chiều; so với phiên 02/12 là 51,9% so với 48,2%, tốt hơn 3,7 điểm %, độ rộng thực của dòng tiền đang cải thiện. Theo nhóm vốn hóa: VN30 11/30 (37%), VNMidcap 31/70 (44%), VNSmallcap 110/190 (58%), Ngoài chỉ số 36/72 (50%); nhóm nhỏ kéo tỷ lệ chung lên, trụ VN30 vẫn dưới mức chung dù đã khá hơn 6/30 phiên trước. Công nghệ thông tin 8/8 mã trên giá bình quân, dầu khí 0/4. Thẻ chu kỳ hạ về mức theo dõi khả năng tạo đáy: VN-Index ở 10% biên độ 60 phiên nhưng chưa có pha bán tháo; 8 đợt tương tự từ 10/2022 cho 95% số lần cao hơn sau 20 phiên, 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: thẻ chu kỳ lùi về mức theo dõi vì độ rộng tốt lên, còn chính sách chưa hạ giá vốn, nên chưa phải lúc dồn tiền.
+Kết luận: độ rộng tốt hơn cả phiên sáng lẫn phiên trước dù VN-Index mất 20 điểm, nên đây là phiên hai trụ bị bán chứ chưa phải bán tháo; giữ nguyên tỷ trọng, không bắt đáy. Toàn sàn 188/362 mã (51,9%) đóng cửa trên giá bình quân, 148 mã dưới, 26 mã bằng; tính theo giá trị là 44,9%. So với phiên sáng 03/12 tỷ lệ là 51,9% so với 42,1%, tốt hơn 9,8 điểm %, tức lực mua mạnh dần trong phiên chiều; so với phiên 02/12 là 51,9% so với 48,2%, tốt hơn 3,7 điểm %, độ rộng thực của dòng tiền đang cải thiện. Theo nhóm vốn hóa: VN30 11/30 (37%), VNMidcap 31/70 (44%), VNSmallcap 110/190 (58%), Ngoài chỉ số 36/72 (50%); nhóm nhỏ kéo tỷ lệ chung lên, trụ VN30 vẫn dưới mức chung dù đã khá hơn 6/30 phiên trước. Công nghệ thông tin 8/8 mã trên giá bình quân, dầu khí 0/4. Thẻ chu kỳ hạ về mức theo dõi khả năng tạo đáy: VN-Index ở 10% biên độ 60 phiên nhưng chưa có pha bán tháo; 8 đợt tương tự từ 10/2022 cho 95% số lần cao hơn sau 20 phiên, 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: thẻ chu kỳ lùi về mức theo dõi vì độ rộng tốt lên, còn chính sách chưa hạ giá vốn, nên chưa phải lúc dồn tiền.
 La bàn chu kỳ TVN
 tạm tính 03/12
 La bàn chu kỳ TVN: đà −87, trạng thái Đà xuống; tâm lý −54, mức Sợ hãi mạnh, vượt ngưỡng −50 từ −43 tuần trước (tạm tính). Chưa có tín hiệu hiện hành; VN-Index cần lấy lại 1.714,72 điểm, cao hơn mức đóng cửa 1.649,74 khoảng 3,9%. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -184,7 +184,7 @@ Tiêu cực
 1.610 - 1.635 điểm
 VHM giảm sàn phiên thứ hai, khối ngoại bán ròng trên 1.000 tỷ; VN-Index đóng cửa dưới 1.640 điểm và thủng đáy 1.629,68 ngày 26/11.
 Mốc phân định: VN30 trên 1.773 điểm kèm khối ngoại bán ròng dưới 500 tỷ đồng xác nhận kịch bản tích cực; VN-Index đóng cửa dưới 1.635 điểm hoặc VHM giảm sàn phiên thứ hai xác nhận kịch bản tiêu cực; giữa hai mốc là kịch bản cơ sở.
-Giữ tỷ trọng cổ phiếu 30% trong phiên 04/12, không bắt đáy theo chỉ số, không mua VHM, VIC khi giá đang phạt rủi ro tin tức. Lý do: thẻ chu kỳ hạ từ dấu hiệu tạo đáy ban đầu xuống mức theo dõi vì chưa có pha bán tháo, 51,9% số mã trên giá bình quân; lịch sử 8 đợt tương tự từ 10/2022 cho 95% số lần cao hơn sau 20 phiên nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Giữ TCB thăm dò, FPT, POW; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên; về 25% nếu đóng cửa dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm, các ngưỡng giữ nguyên như bản 02/12. Chỉ giải ngân thêm khi có một phiên dưới 25% số mã trên giá bình quân trong lúc VN-Index dưới 1.680 điểm.
+Giữ nguyên tỷ trọng trong phiên 04/12, không bắt đáy theo chỉ số, không mua VHM, VIC khi giá đang phạt rủi ro tin tức. Lý do: thẻ chu kỳ hạ từ dấu hiệu tạo đáy ban đầu xuống mức theo dõi vì chưa có pha bán tháo, 51,9% số mã trên giá bình quân; lịch sử 8 đợt tương tự từ 10/2022 cho 95% số lần cao hơn sau 20 phiên nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Giữ TCB thăm dò, FPT, POW; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm. Chỉ giải ngân thêm khi có một phiên dưới 25% số mã trên giá bình quân trong lúc VN-Index dưới 1.680 điểm.
 Chiến lược
 Mã
 Hành động
@@ -307,11 +307,11 @@ Thôi quan điểm khi giá đóng cửa trên 20.500 đồng kèm khối ngoạ
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán; nhà đầu tư tự chịu trách nhiệm quyết định. Tiếp tục giữ quan điểm: MSN, PNJ, NLG, CTG, VPB, HPG.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 04/12/2026, giá đóng cửa phiên 03/12 làm mốc; các mã Đứng ngoài để trống mục tiêu, cắt lỗ, cột cuối là điều kiện thôi quan điểm.
-Nhà đầu tư cá nhân: giữ 30% cổ phiếu, không bắt đáy theo một phiên chỉ số giảm vì hai trụ; liên kết tài khoản chứng khoán với VNeID trước hạn 31/12.
+Nhà đầu tư cá nhân: giữ nguyên tỷ trọng, không bắt đáy theo một phiên chỉ số giảm vì hai trụ; liên kết tài khoản chứng khoán với VNeID trước hạn 31/12.
 Nhà đầu tư đang nắm VHM: không bán đuổi ở giá sàn chỉ vì tin đồn, nhưng đặt mốc 55.000 đồng; thủng mốc này phiên thứ hai là tín hiệu giá còn phạt rủi ro.
 Doanh nghiệp xuất khẩu dệt may, da giày, thủy sản: lập kịch bản thuế Mục 301 ở hai mức 20% và 35% cho kế hoạch 2027; hạn góp ý với USTR là 05/01/2027.
 Doanh nghiệp có nhu cầu USD: giá bán USD ở ngân hàng đã lên 26.555 đồng; chia nhỏ lịch mua, không dồn vào tuần họp Fed 08-09/12.
-Kết luận: chỉ số giảm vì hai trụ, thị trường bên dưới chưa xấu đi; giữ 30% cổ phiếu, giữ TCB, FPT, POW, không bắt đáy. Ba bằng chứng: VHM, VIC lấy 9,48 điểm và 789,5 tỷ đồng bán ròng của khối ngoại; 51,9% số mã HOSE vẫn trên giá bình quân; khối ngoại vẫn mua FPT, VNM, TCB. Lạm phát hạ nhờ giá xăng cho Ngân hàng Nhà nước thêm dư địa giữ tiền rẻ, nhưng giá USD kỷ lục và kỳ họp Fed 08-09/12 vẫn là lực cản với ngân hàng. Đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm (về 25%) hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên (lên 35%).
+Kết luận: chỉ số giảm vì hai trụ, thị trường bên dưới chưa xấu đi; giữ nguyên tỷ trọng, giữ TCB, FPT, POW, không bắt đáy. Ba bằng chứng: VHM, VIC lấy 9,48 điểm và 789,5 tỷ đồng bán ròng của khối ngoại; 51,9% số mã HOSE vẫn trên giá bình quân; khối ngoại vẫn mua FPT, VNM, TCB. Lạm phát hạ nhờ giá xăng cho Ngân hàng Nhà nước thêm dư địa giữ tiền rẻ, nhưng giá USD kỷ lục và kỳ họp Fed 08-09/12 vẫn là lực cản với ngân hàng. Đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 03/12 – 16/12/2026
@@ -610,7 +610,7 @@ Cao
 16%
 40%
 11%
-Phiên 04/12: VHM giữ 55.000 đồng, VN-Index giữ 1.640 điểm; đóng cửa dưới 1.640 điểm thì về 25% cổ phiếu.
+Phiên 04/12: VHM giữ 55.000 đồng, VN-Index giữ 1.640 điểm; mốc VN-Index cần theo dõi là 1.640 điểm.
 Khối ngoại: bán ròng dưới 500 tỷ đồng là áp lực chỉ dồn ở VIC, VHM (ngưỡng TVN); trên 1.000 tỷ phiên thứ ba là rút vốn thật.
 Tỷ giá: VietinBank bán USD trên 26.600 đồng hoặc tỷ giá trung tâm vượt 25.750 là sức ép tỷ giá tăng thêm, bất lợi cho ngân hàng.
 La bàn chu kỳ TVN: đà −87 (Đà xuống), tâm lý −54 Sợ hãi mạnh (tạm tính); ngưỡng VN-Index cần lấy lại 1.714,72 điểm. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.

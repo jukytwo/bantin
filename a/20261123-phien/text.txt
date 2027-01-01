@@ -1,7 +1,7 @@
 CHỐT PHIÊN
 Thứ Hai 23/11/2026
 VN-Index tăng 8,35 điểm nhưng khớp lệnh giảm 18,9% và riêng VIC gánh 6,06 điểm. Nhịp hồi này có tiền đứng sau không?
-Kết luận: VN-Index hồi 8,35 điểm lên 1.697,14 nhưng 73% mức tăng đến từ VIC và khớp lệnh HOSE giảm 18,9%, nên đây là nhịp hồi chưa có tiền xác nhận. Giữ 35% cổ phiếu, không mua mới phiên 25/11; lên 40% khi VN-Index đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân, về 30% nếu dưới 1.660 điểm.
+Kết luận: VN-Index hồi 8,35 điểm lên 1.697,14 nhưng 73% mức tăng đến từ VIC và khớp lệnh HOSE giảm 18,9%, nên đây là nhịp hồi chưa có tiền xác nhận. Hai mốc VN-Index cần theo dõi: 1.705 điểm và 1.660 điểm.
 VN-Index 23/11
 1.697,14
 +8,35 điểm, +0,49%
@@ -24,10 +24,10 @@ Hồi nhờ một trụ, tiền mỏng
 VIC góp 6,06 trong 8,35 điểm; khớp lệnh HOSE -18,9%.
 Khối ngoại chưa quay lại
 Bán ròng 407,08 tỷ đồng, phiên thứ năm liên tiếp.
-Giữ 35%, chờ 1.705 điểm
+Giữ nguyên tỷ trọng, chờ 1.705 điểm
 Chỉ nâng khi chỉ số và độ rộng cùng xác nhận.
 Tóm tắt
-Kết luận quan trọng nhất: nhịp hồi 8,35 điểm của VN-Index phiên 23/11 rộng về số mã (68,0% số mã HOSE đóng cửa trên giá bình quân, cao hơn 58,9% phiên 20/11) nhưng chưa có tiền đứng sau: khớp lệnh HOSE chỉ 8.698,6 tỷ đồng (-18,9%), riêng VIC gánh 6,06 điểm và khối ngoại bán ròng 407,08 tỷ đồng, phiên thứ năm liên tiếp. Vì vậy chúng tôi giữ 35% cổ phiếu, không mua mới trước phiên 25/11.
+Kết luận quan trọng nhất: nhịp hồi 8,35 điểm của VN-Index phiên 23/11 rộng về số mã (68,0% số mã HOSE đóng cửa trên giá bình quân, cao hơn 58,9% phiên 20/11) nhưng chưa có tiền đứng sau: khớp lệnh HOSE chỉ 8.698,6 tỷ đồng (-18,9%), riêng VIC gánh 6,06 điểm và khối ngoại bán ròng 407,08 tỷ đồng, phiên thứ năm liên tiếp. Vì vậy chúng tôi giữ nguyên tỷ trọng, không mua mới trước phiên 25/11.
 Điểm chính của phiên
 Chỉ số
 1.697,14
@@ -145,10 +145,10 @@ Thỏa thuận HOSE
 4.039,7 tỷ
 Mã giảm sàn nổi bật
 PNJ, SMC, VVS
-Kết luận: nhịp hồi rộng nhưng thiếu tiền, trung tính nghiêng tiêu cực cho người muốn mua mới; giữ 35%, chỉ nâng khi VN-Index đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân. Điều kiện độ rộng đã đạt (68,0% số mã trên giá bình quân), điều kiện điểm số chưa đạt (1.697,14 điểm), và cả hai đều thiếu một thứ ngoài điều kiện: tiền. Khớp lệnh HOSE 8.698,6 tỷ đồng, giảm 18,9%; giá trị giao dịch thấp hơn bình quân 20 phiên 16,8%, nghĩa là nhiều mã tăng vì ít người bán chứ không phải vì nhiều người mua. Bỏ VIC ra, VN-Index chỉ tăng khoảng 2,3 điểm; thước đo này cho thấy chỉ số đang được giữ bởi một trụ, giống cách phiên 20/11 được VIC, TCB, STB, GAS đỡ. Khối ngoại bán ròng năm phiên khoảng 3.719 tỷ đồng, tương đương 43% một phiên khớp lệnh hôm nay; chỗ đáng chú ý là họ mua chọn lọc POW 176,5 tỷ, GMD 61 tỷ, HVN 35,3 tỷ, tức nhóm hưởng lợi giá dầu thấp và vận tải. Theo dõi phiên 25/11: khớp lệnh vượt 10.000 tỷ đồng và VN-Index đóng cửa trên 1.705 điểm thì nhịp hồi có tiền xác nhận; thủng 1.673 điểm (đáy trong phiên hôm nay) thì quay lại kịch bản kiểm định 1.660 điểm.
+Kết luận: nhịp hồi rộng nhưng thiếu tiền, trung tính nghiêng tiêu cực cho người muốn mua mới; giữ nguyên tỷ trọng, chỉ nâng khi VN-Index đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân. Điều kiện độ rộng đã đạt (68,0% số mã trên giá bình quân), điều kiện điểm số chưa đạt (1.697,14 điểm), và cả hai đều thiếu một thứ ngoài điều kiện: tiền. Khớp lệnh HOSE 8.698,6 tỷ đồng, giảm 18,9%; giá trị giao dịch thấp hơn bình quân 20 phiên 16,8%, nghĩa là nhiều mã tăng vì ít người bán chứ không phải vì nhiều người mua. Bỏ VIC ra, VN-Index chỉ tăng khoảng 2,3 điểm; thước đo này cho thấy chỉ số đang được giữ bởi một trụ, giống cách phiên 20/11 được VIC, TCB, STB, GAS đỡ. Khối ngoại bán ròng năm phiên khoảng 3.719 tỷ đồng, tương đương 43% một phiên khớp lệnh hôm nay; chỗ đáng chú ý là họ mua chọn lọc POW 176,5 tỷ, GMD 61 tỷ, HVN 35,3 tỷ, tức nhóm hưởng lợi giá dầu thấp và vận tải. Theo dõi phiên 25/11: khớp lệnh vượt 10.000 tỷ đồng và VN-Index đóng cửa trên 1.705 điểm thì nhịp hồi có tiền xác nhận; thủng 1.673 điểm (đáy trong phiên hôm nay) thì quay lại kịch bản kiểm định 1.660 điểm.
 Giá khớp so với giá bình quân
 phiên 23/11
-Kết luận: tốt cho độ rộng, chưa đủ cho dòng tiền; giữ 35%, chưa mua đuổi. So với phiên sáng 23/11, tỷ lệ mã đóng cửa trên giá bình quân 68,0% so với 56,5%, tốt hơn (+11,5 điểm %); tính theo giá trị 75,7% so với 86,1%. So với phiên 20/11, tỷ lệ mã đóng cửa trên giá bình quân 68,0% so với 58,9%, tốt hơn (+9,1 điểm %); tính theo giá trị 75,7% so với 69,0%. Theo nhóm vốn hóa: VN30 23/30 (77%), VNMidcap 55/70 (79%), VNSmallcap 134/193 (69%), Ngoài chỉ số 39/76 (51%). So với phiên sáng tốt hơn nghĩa là lực mua mạnh dần trong phiên chiều; so với phiên 20/11 tốt hơn nghĩa là độ rộng thực của dòng tiền đang cải thiện, nhưng tính theo giá trị buổi chiều kém buổi sáng (75,7% so với 86,1%), tức tiền lớn chưa mua đuổi. Thẻ chu kỳ: chưa phải đáy, mới là vùng cần theo dõi; VN-Index ở 5% biên độ 60 phiên và có một dấu hiệu sớm (tâm lý trượt về sợ hãi), chưa có pha bán tháo; 8 đợt tương tự từ 10/2022, 20 phiên sau bình quân +4,6%. Chưa phải đáy và chính sách chưa có xúc tác tiền tệ, nên giữ 35% và chỉ giải ngân chọn lọc vào nhóm hạ tầng khi VN-Index vượt 1.705 điểm.
+Kết luận: tốt cho độ rộng, chưa đủ cho dòng tiền; giữ nguyên tỷ trọng, chưa mua đuổi. So với phiên sáng 23/11, tỷ lệ mã đóng cửa trên giá bình quân 68,0% so với 56,5%, tốt hơn (+11,5 điểm %); tính theo giá trị 75,7% so với 86,1%. So với phiên 20/11, tỷ lệ mã đóng cửa trên giá bình quân 68,0% so với 58,9%, tốt hơn (+9,1 điểm %); tính theo giá trị 75,7% so với 69,0%. Theo nhóm vốn hóa: VN30 23/30 (77%), VNMidcap 55/70 (79%), VNSmallcap 134/193 (69%), Ngoài chỉ số 39/76 (51%). So với phiên sáng tốt hơn nghĩa là lực mua mạnh dần trong phiên chiều; so với phiên 20/11 tốt hơn nghĩa là độ rộng thực của dòng tiền đang cải thiện, nhưng tính theo giá trị buổi chiều kém buổi sáng (75,7% so với 86,1%), tức tiền lớn chưa mua đuổi. Thẻ chu kỳ: chưa phải đáy, mới là vùng cần theo dõi; VN-Index ở 5% biên độ 60 phiên và có một dấu hiệu sớm (tâm lý trượt về sợ hãi), chưa có pha bán tháo; 8 đợt tương tự từ 10/2022, 20 phiên sau bình quân +4,6%. Chưa phải đáy và chính sách chưa có xúc tác tiền tệ, nên giữ nguyên tỷ trọng và chỉ giải ngân chọn lọc vào nhóm hạ tầng khi VN-Index vượt 1.705 điểm.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 25/11
 Cơ sở
@@ -161,7 +161,7 @@ Tiêu cực
 1.660 - 1.685 điểm
 Bên cầm cổ phiếu tranh thủ nhịp hồi để cắt lỗ, VIC chững lại, rủi ro riêng lẻ kiểu PNJ lan sang nhóm vừa và nhỏ; chỉ số về kiểm định đáy trong phiên 1.673 điểm.
 Mốc xác nhận: VN-Index đóng cửa trên 1.705 điểm với khớp lệnh HOSE trên 10.000 tỷ đồng xác nhận kịch bản Tích cực; thủng 1.673 điểm (đáy trong phiên 23/11) xác nhận kịch bản Tiêu cực; còn lại là Cơ sở.
-Kết luận: giữ 35% cổ phiếu, không mua mới trong phiên 25/11; chỉ nâng lên 40% khi VN-Index đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân, hạ về 30% nếu dưới 1.660 điểm. Phiên 25/11 diễn ra trước khi Mỹ công bố PCE lúc 20:30 cùng ngày, nên rủi ro qua đêm còn lớn. Với vị thế đang giữ: POW còn 2,2% tới mục tiêu 14.000 đồng, chốt một phần khi chạm; HPG và MSN chỉ cách giá cắt lỗ 0,5% và 0,4%, kỷ luật cắt lỗ được ưu tiên hơn kỳ vọng hồi. Không bắt đáy mã có rủi ro riêng như PNJ khi doanh nghiệp chưa công bố phương án vốn chi tiết.
+Kết luận: hai mốc VN-Index cần theo dõi là 1.705 điểm và 1.660 điểm. Phiên 25/11 diễn ra trước khi Mỹ công bố PCE lúc 20:30 cùng ngày, nên rủi ro qua đêm còn lớn. Với vị thế đang giữ: POW còn 2,2% tới mục tiêu 14.000 đồng, chốt một phần khi chạm; HPG và MSN chỉ cách giá cắt lỗ 0,5% và 0,4%, kỷ luật cắt lỗ được ưu tiên hơn kỳ vọng hồi. Không bắt đáy mã có rủi ro riêng như PNJ khi doanh nghiệp chưa công bố phương án vốn chi tiết.
 Chiến lược
 Mã
 Hành động
@@ -264,7 +264,7 @@ Doanh nghiệp bán lẻ, trang sức có chương trình mua lại hoặc cam k
 Doanh nghiệp nhập khẩu và doanh nghiệp có nợ USD. Tỷ giá trung tâm đã lên 25.668 đồng, cao kỷ lục; phòng hộ phần nhu cầu USD tới hết quý I/2027 thay vì chờ giá hạ trước họp Fed 09/12.
 Doanh nghiệp vật liệu xây dựng và nhà thầu hạ tầng. Chuẩn bị số liệu năng lực khai thác, cung ứng để làm việc với Bộ Công Thương trước hạn báo cáo 30/11 theo Công văn 12064/VPCP-CN; đây là cửa sổ để được ưu tiên nguồn vật liệu cho dự án trọng điểm.
 Công ty chứng khoán. Đẩy nhanh liên kết tài khoản khách hàng với VNeID trước hạn 31/12/2026, còn 38 ngày; tránh dồn việc vào tuần cuối năm.
-Kết luận: phiên 23/11 là nhịp hồi rộng nhưng thiếu tiền, chưa đổi tư thế; giữ 35% cổ phiếu, không mua mới, ưu tiên kỷ luật cắt lỗ ở HPG và MSN. Ba điều đổi kết luận: VN-Index đóng cửa trên 1.705 điểm với khớp lệnh trên 10.000 tỷ đồng (nâng lên 40%), VN-Index dưới 1.660 điểm (hạ về 30%), và PCE Mỹ tối 25/11 lệch mạnh khỏi dự báo.
+Kết luận: phiên 23/11 là nhịp hồi rộng nhưng thiếu tiền, chưa đổi tư thế; giữ nguyên tỷ trọng, không mua mới, ưu tiên kỷ luật cắt lỗ ở HPG và MSN. Ba điều đổi kết luận: VN-Index đóng cửa trên 1.705 điểm với khớp lệnh trên 10.000 tỷ đồng, VN-Index dưới 1.660 điểm, và PCE Mỹ tối 25/11 lệch mạnh khỏi dự báo.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 25/11 – 07/12/2026
@@ -380,7 +380,7 @@ Trái phiếu Chính phủ 10 năm
 đấu thầu 18/11 trúng 4,41%
 30%
 38%
-Kết luận: tiền tệ vẫn là lực ghì, chưa phải lực đẩy; giữ 35% cổ phiếu tới khi liên ngân hàng ba tháng lùi dưới 7% hoặc tỷ giá trung tâm thôi lập đỉnh. Tỷ giá trung tâm lên 25.668 đồng, đỉnh mới ngay sau hai ngày Chỉ thị 40/CT-TTg giao ngân hàng xem xét giảm mặt bằng lãi suất cho vay, tức hai mục tiêu đang kéo về hai phía: muốn giữ tỷ giá thì tiền đồng phải đắt, muốn hạ lãi vay thì phải nới. Qua đêm giảm còn 4,50% cho thấy tiền ngắn hạn không thiếu, nhưng kỳ hạn ba tháng 7,95% và một năm 8,05% mới là giá vốn ngân hàng dùng để định lãi cho vay; chênh lệch hai đầu tới 3,45 điểm % là dấu hiệu thị trường chưa tin lãi suất sẽ giảm. Điều thị trường dễ hiểu sai: qua đêm giảm không đồng nghĩa nới tiền tệ. Theo dõi: kết quả thị trường mở và phiên mua USD 23/11, 25/11; tỷ giá trung tâm vượt 25.700 đồng sẽ là tín hiệu xấu cho nhóm ngân hàng và chứng khoán.
+Kết luận: tiền tệ vẫn là lực ghì, chưa phải lực đẩy; giữ nguyên tỷ trọng tới khi liên ngân hàng ba tháng lùi dưới 7% hoặc tỷ giá trung tâm thôi lập đỉnh. Tỷ giá trung tâm lên 25.668 đồng, đỉnh mới ngay sau hai ngày Chỉ thị 40/CT-TTg giao ngân hàng xem xét giảm mặt bằng lãi suất cho vay, tức hai mục tiêu đang kéo về hai phía: muốn giữ tỷ giá thì tiền đồng phải đắt, muốn hạ lãi vay thì phải nới. Qua đêm giảm còn 4,50% cho thấy tiền ngắn hạn không thiếu, nhưng kỳ hạn ba tháng 7,95% và một năm 8,05% mới là giá vốn ngân hàng dùng để định lãi cho vay; chênh lệch hai đầu tới 3,45 điểm % là dấu hiệu thị trường chưa tin lãi suất sẽ giảm. Điều thị trường dễ hiểu sai: qua đêm giảm không đồng nghĩa nới tiền tệ. Theo dõi: kết quả thị trường mở và phiên mua USD 23/11, 25/11; tỷ giá trung tâm vượt 25.700 đồng sẽ là tín hiệu xấu cho nhóm ngân hàng và chứng khoán.
 Chính sách trong 72 giờ
 văn bản, dự thảo và phát ngôn
 Thủ tướng Lê Minh Hưng tại Hải Phòng: tạo đột phá tăng trưởng, hạ tầng; khởi công hai dự án 25.425 tỷ đồng
@@ -402,7 +402,7 @@ Cao điểm liên kết dồn vào tháng 12 tạo áp lực vận hành cho cô
 Nhà đầu tư lớn tuổi, ở nước ngoài gặp khó với VNeID mức 2 và SIM chính chủ.
 Nguồn: Nghị định 320/2026/NĐ-CP; Kenh14 22/11/2026.
 Kết luận: trung tính với giá, rủi ro vận hành; nhà đầu tư nên liên kết trong tháng 12, không chờ sát hạn 31/12. Không có văn bản mới trong 72 giờ, nên tác động vẫn là chi phí vận hành của công ty chứng khoán chứ không phải dòng tiền.
-Kết luận: chính sách năm phiên qua là chính sách tài khóa và hành chính, không phải tiền tệ, nên hưởng lợi trước là nhóm đầu tư công chứ chưa phải ngân hàng hay chứng khoán; giữ 35%, không mua đuổi. Hàm ý số trước (chưa có dư địa nới tiền tệ trước họp Fed 09/12) hôm nay được củng cố thêm một bằng chứng: tỷ giá trung tâm lập đỉnh 25.668 đồng chỉ hai ngày sau Chỉ thị 40. Phát hiện đáng chú ý: ba văn bản và phát ngôn liền nhau (Chỉ thị 40 ngày 21/11, Công văn 12064 ngày 22/11, phát biểu tại Hải Phòng ngày 23/11) cùng nói về giải ngân và hạ tầng, trong khi giải ngân mới 75,3% kế hoạch, tức còn khoảng một phần tư vốn phải giải ngân trong năm tuần. Theo dõi: số giải ngân tới 30/11 và báo cáo vật liệu xây dựng của Bộ Công Thương hạn 30/11.
+Kết luận: chính sách năm phiên qua là chính sách tài khóa và hành chính, không phải tiền tệ, nên hưởng lợi trước là nhóm đầu tư công chứ chưa phải ngân hàng hay chứng khoán; giữ nguyên tỷ trọng, không mua đuổi. Hàm ý số trước (chưa có dư địa nới tiền tệ trước họp Fed 09/12) hôm nay được củng cố thêm một bằng chứng: tỷ giá trung tâm lập đỉnh 25.668 đồng chỉ hai ngày sau Chỉ thị 40. Phát hiện đáng chú ý: ba văn bản và phát ngôn liền nhau (Chỉ thị 40 ngày 21/11, Công văn 12064 ngày 22/11, phát biểu tại Hải Phòng ngày 23/11) cùng nói về giải ngân và hạ tầng, trong khi giải ngân mới 75,3% kế hoạch, tức còn khoảng một phần tư vốn phải giải ngân trong năm tuần. Theo dõi: số giải ngân tới 30/11 và báo cáo vật liệu xây dựng của Bộ Công Thương hạn 30/11.
 Tài sản số và kim loại quý
 Tiền số hồi cùng hợp đồng tương lai chỉ số Mỹ trong ngày: lúc khoảng 17:20 giờ Việt Nam 23/11, Bitcoin ở 61.053 USD (+3,04% trong 24 giờ, CoinMarketCap), cao hơn đáy 55.106 USD sáng thứ Bảy khoảng 10,8%; vốn hóa toàn thị trường 2,09 nghìn tỷ USD (+2,57%). Ethereum 1.725 USD (+3,87%), Solana 71,28 USD (+2,83%), XRP 0,9332 USD (+1,65%), BNB 557,44 USD (+3,14%). Chỉ số Sợ hãi và Tham lam ở 11, vùng sợ hãi cực độ, tức nhịp hồi chưa kéo được tâm lý ra khỏi đáy. Vàng hồi từ đáy 14 tháng: hợp đồng tương lai tháng 12 trên COMEX lên 3.603,20 USD/oz (+2,5%) lúc 10:32 giờ Việt Nam, so với giá chốt 3.515,40 USD ngày 20/11 là mốc thống nhất của bản tin; bạc 42,15 USD (+2,4%), bạch kim 1.309,86 USD (+0,8%), palladium 894,58 USD (+0,2%). Tuần trước vàng mất khoảng 9%, mạnh nhất từ tháng 3; giá hồi vì cược Fed tăng lãi suất 09/12 hạ nhẹ từ 97,5-99% xuống khoảng 92-93% (CME FedWatch qua Reuters).
 Pháp lý thế giới
@@ -495,7 +495,7 @@ Ngay lập tức
 tâm lý nhà đầu tư cá nhân
 không đáng kể
 Nguồn gốc: AP, Reuters (qua MarketScreener, Investing.com, Express Tribune), Bloomberg (qua FinancialJuice), CME FedWatch, CBS, Newsquawk, CoinMarketCap, The Block; số liệu trong nước đối chiếu Thời báo Tài chính, CafeF, Thị trường Tài chính Tiền tệ. Mức điểm Taiex chưa xác minh từ nguồn gốc nên chỉ dùng phần trăm.
-Kết luận: kênh đang gánh phần lớn tác động là dòng vốn danh mục và chênh lệch lãi suất, chưa phải thương mại; giữ 35%, chưa mua theo nhịp hồi của hợp đồng tương lai Mỹ. Chỗ thị trường Việt Nam đang định giá chưa đúng: FPT tăng 4,11% ngay ngày Kospi mất 3,3% vì bán tháo AI, tức thị trường coi FPT là cổ phiếu dịch vụ phần mềm chứ không phải cổ phiếu chip; điều này hợp lý về mô hình kinh doanh, nhưng chưa tính rủi ro Mỹ siết chip AI sang Đông Nam Á chạm mảng trung tâm dữ liệu. Chiều ngược lại, nhóm hưởng lợi giá dầu thấp (điện khí, hàng không) đang được khối ngoại mua chọn lọc, khớp với kênh giá hàng hóa đầu vào. Theo dõi: PCE Mỹ 25/11 lúc 20:30 và quyết định của Hàn Quốc 26/11; khối ngoại mua ròng trở lại trên 300 tỷ đồng một phiên mới là dấu hiệu dòng vốn khu vực quay về.
+Kết luận: kênh đang gánh phần lớn tác động là dòng vốn danh mục và chênh lệch lãi suất, chưa phải thương mại; giữ nguyên tỷ trọng, chưa mua theo nhịp hồi của hợp đồng tương lai Mỹ. Chỗ thị trường Việt Nam đang định giá chưa đúng: FPT tăng 4,11% ngay ngày Kospi mất 3,3% vì bán tháo AI, tức thị trường coi FPT là cổ phiếu dịch vụ phần mềm chứ không phải cổ phiếu chip; điều này hợp lý về mô hình kinh doanh, nhưng chưa tính rủi ro Mỹ siết chip AI sang Đông Nam Á chạm mảng trung tâm dữ liệu. Chiều ngược lại, nhóm hưởng lợi giá dầu thấp (điện khí, hàng không) đang được khối ngoại mua chọn lọc, khớp với kênh giá hàng hóa đầu vào. Theo dõi: PCE Mỹ 25/11 lúc 20:30 và quyết định của Hàn Quốc 26/11; khối ngoại mua ròng trở lại trên 300 tỷ đồng một phiên mới là dấu hiệu dòng vốn khu vực quay về.
 Lịch theo dõi
 giờ Việt Nam
 Thời điểm
@@ -565,7 +565,7 @@ Cao
 16%
 40%
 11%
-Phiên 25/11: VN-Index đóng cửa trên 1.705 điểm với khớp lệnh HOSE trên 10.000 tỷ đồng thì trở lại 40%; dưới 1.660 điểm thì hạ về 30%.
+Phiên 25/11: VN-Index đóng cửa trên 1.705 điểm với khớp lệnh HOSE trên 10.000 tỷ đồng thì nâng tỷ trọng; mốc VN-Index cần theo dõi là 1.660 điểm.
 HPG (cắt lỗ 20.300 đồng) và MSN (cắt lỗ 68.800 đồng) đang sát ngưỡng; giữ kỷ luật.
 PNJ: phương án huy động 8.000 tỷ đồng và lịch trả tiền mua lại kim cương; theo dõi lan tỏa sang nhóm bán lẻ, vừa và nhỏ.
 Kết quả thị trường mở và phiên mua USD 23/11, 25/11; tỷ giá trung tâm vượt 25.700 đồng là tín hiệu xấu cho ngân hàng, chứng khoán.

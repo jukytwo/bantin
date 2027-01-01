@@ -1,7 +1,7 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Ba 03/11/2026
 VIC lấy đi 12,80 điểm, nhiều hơn cả mức giảm 11,10 điểm của VN-Index, trong khi 154 mã tăng. Thị trường yếu hay chỉ một cổ phiếu yếu?
-Kết luận: VN-Index mất mốc 1.700 điểm chủ yếu vì riêng VIC chứ chưa phải bán tháo lan rộng; giữ tỷ trọng cổ phiếu 40-50%, chưa bắt đáy, chỉ giữ nhóm có lãi quý III tăng và được khối ngoại mua như thép, hạ về 30-40% nếu VN-Index đóng cửa dưới 1.689,84 điểm. Không có VIC, chỉ số đã tăng khoảng 1,70 điểm và 154 mã tăng so với 141 mã giảm trên HOSE; khớp lệnh HOSE giảm 34% còn 10.474 tỷ đồng sau phiên cắt lỗ 02/11, nghĩa là lực bán đã dịu nhưng tiền mới chưa vào, khi khối ngoại bán ròng phiên thứ tám liên tiếp, 500,4 tỷ đồng trên HOSE. Ý lớn thứ hai nằm ở mục Chính sách: CPI tháng 10 tăng 5,09% so với cùng kỳ, bình quân 10 tháng 4,57%, vượt mục tiêu khoảng 4,5%, nên dư địa hạ lãi suất trước cuối năm gần như không còn.
+Kết luận: VN-Index mất mốc 1.700 điểm chủ yếu vì riêng VIC chứ chưa phải bán tháo lan rộng; mốc VN-Index cần theo dõi là 1.689,84 điểm. Không có VIC, chỉ số đã tăng khoảng 1,70 điểm và 154 mã tăng so với 141 mã giảm trên HOSE; khớp lệnh HOSE giảm 34% còn 10.474 tỷ đồng sau phiên cắt lỗ 02/11, nghĩa là lực bán đã dịu nhưng tiền mới chưa vào, khi khối ngoại bán ròng phiên thứ tám liên tiếp, 500,4 tỷ đồng trên HOSE. Ý lớn thứ hai nằm ở mục Chính sách: CPI tháng 10 tăng 5,09% so với cùng kỳ, bình quân 10 tháng 4,57%, vượt mục tiêu khoảng 4,5%, nên dư địa hạ lãi suất trước cuối năm gần như không còn.
 VN-Index giảm vì VIC, không vì cả thị trường
 Bỏ VIC ra, VN-Index đã tăng khoảng 1,70 điểm: phiên 03/11 là phiên yếu của một cổ phiếu, không phải của cả thị trường.
 Thép hút tiền nhờ lãi quý III tăng gấp đôi
@@ -9,7 +9,7 @@ Tiền đang chọn mã có lãi thật: HPG tăng 4,17% sau quý III lãi gấp
 Lạm phát 5,09% khóa cửa hạ lãi suất
 CPI 5,09% so với cùng kỳ nghĩa là đừng chờ lãi suất giảm trước cuối năm; ranh giới hành động là 1.689,84 điểm.
 Tóm tắt
-Kết luận: VN-Index mất mốc 1.700 điểm chủ yếu vì riêng VIC chứ chưa phải bán tháo lan rộng; giữ tỷ trọng cổ phiếu 40-50%, chưa bắt đáy, chỉ giữ nhóm có lãi quý III tăng và được khối ngoại mua như thép, hạ về 30-40% nếu VN-Index đóng cửa dưới 1.689,84 điểm. Không có VIC, chỉ số đã tăng khoảng 1,70 điểm và 154 mã tăng so với 141 mã giảm trên HOSE; khớp lệnh HOSE giảm 34% còn 10.474 tỷ đồng sau phiên cắt lỗ 02/11, nghĩa là lực bán đã dịu nhưng tiền mới chưa vào, khi khối ngoại bán ròng phiên thứ tám liên tiếp, 500,4 tỷ đồng trên HOSE. Ý lớn thứ hai nằm ở mục Chính sách: CPI tháng 10 tăng 5,09% so với cùng kỳ, bình quân 10 tháng 4,57%, vượt mục tiêu khoảng 4,5%, nên dư địa hạ lãi suất trước cuối năm gần như không còn.
+Kết luận: VN-Index mất mốc 1.700 điểm chủ yếu vì riêng VIC chứ chưa phải bán tháo lan rộng; mốc VN-Index cần theo dõi là 1.689,84 điểm. Không có VIC, chỉ số đã tăng khoảng 1,70 điểm và 154 mã tăng so với 141 mã giảm trên HOSE; khớp lệnh HOSE giảm 34% còn 10.474 tỷ đồng sau phiên cắt lỗ 02/11, nghĩa là lực bán đã dịu nhưng tiền mới chưa vào, khi khối ngoại bán ròng phiên thứ tám liên tiếp, 500,4 tỷ đồng trên HOSE. Ý lớn thứ hai nằm ở mục Chính sách: CPI tháng 10 tăng 5,09% so với cùng kỳ, bình quân 10 tháng 4,57%, vượt mục tiêu khoảng 4,5%, nên dư địa hạ lãi suất trước cuối năm gần như không còn.
 Điểm chính của phiên
 Thanh khoản
 -34%
@@ -133,7 +133,7 @@ bán ròng 91,2 tỷ
 Mã cụ thể
 chưa có số
 margin-top:12px
-Kết luận: phiên 03/11 xấu về điểm số nhưng không xấu về cấu trúc; giữ tỷ trọng 40-50%, không bắt đáy VIC và bất động sản, giữ nhóm thép và ngân hàng được khối ngoại mua; hạ tỷ trọng nếu VN-Index đóng cửa dưới 1.689,84 điểm. Dòng tiền phiên nay rút khỏi VIC, bảo hiểm, dầu khí và bán lẻ trang sức, và đi vào thép, ngân hàng tầm trung, chứng khoán: tiền đang chọn mã có lợi nhuận quý III thật, như HPG lãi tăng 106%, chứ không chọn theo chỉ số. Diễn biến này xác nhận xu hướng giảm của chỉ số bốn phiên qua nhưng bác bỏ dần kịch bản bán tháo lan rộng: phiên 02/11 cứ 6 mã giảm mới có 1 mã tăng, hôm nay số mã tăng đã nhiều hơn số mã giảm, và khớp lệnh giảm 34% cho thấy người muốn cắt lỗ phần lớn đã bán xong. Điểm người đọc dễ bỏ qua: VN30 tăng trong khi VN-Index giảm, vì VIC chiếm tỷ trọng lớn trong VN-Index hơn nhiều so với trong VN30 bị giới hạn tỷ trọng; nhìn VN-Index lúc này là nhìn VIC. Phiên 04/11 cần theo dõi ba thứ: VIC có giữ được vùng 230.000 đồng không, khối ngoại có ngừng bán ròng ở MBB, VCB không, và kết quả bầu cử giữa kỳ Mỹ công bố từ sáng 04/11 giờ Việt Nam.
+Kết luận: phiên 03/11 xấu về điểm số nhưng không xấu về cấu trúc; giữ nguyên tỷ trọng, không bắt đáy VIC và bất động sản, giữ nhóm thép và ngân hàng được khối ngoại mua; hạ tỷ trọng nếu VN-Index đóng cửa dưới 1.689,84 điểm. Dòng tiền phiên nay rút khỏi VIC, bảo hiểm, dầu khí và bán lẻ trang sức, và đi vào thép, ngân hàng tầm trung, chứng khoán: tiền đang chọn mã có lợi nhuận quý III thật, như HPG lãi tăng 106%, chứ không chọn theo chỉ số. Diễn biến này xác nhận xu hướng giảm của chỉ số bốn phiên qua nhưng bác bỏ dần kịch bản bán tháo lan rộng: phiên 02/11 cứ 6 mã giảm mới có 1 mã tăng, hôm nay số mã tăng đã nhiều hơn số mã giảm, và khớp lệnh giảm 34% cho thấy người muốn cắt lỗ phần lớn đã bán xong. Điểm người đọc dễ bỏ qua: VN30 tăng trong khi VN-Index giảm, vì VIC chiếm tỷ trọng lớn trong VN-Index hơn nhiều so với trong VN30 bị giới hạn tỷ trọng; nhìn VN-Index lúc này là nhìn VIC. Phiên 04/11 cần theo dõi ba thứ: VIC có giữ được vùng 230.000 đồng không, khối ngoại có ngừng bán ròng ở MBB, VCB không, và kết quả bầu cử giữa kỳ Mỹ công bố từ sáng 04/11 giờ Việt Nam.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 04/11/2026
 Cơ sở
@@ -146,7 +146,7 @@ Tiêu cực
 1.670 - 1.690 điểm
 Dẫn dắt: Phòng thủ: điện, tiêu dùng thiết yếu. Chỉ số đóng cửa dưới 1.689,84 điểm (đáy đóng cửa 19/10), VIC tiếp tục bị bán và khối ngoại bán ròng trên 800 tỷ đồng.
 Mốc xác nhận: đóng cửa trên 1.715 điểm kèm khớp lệnh trên 13.000 tỷ đồng nghiêng về Tích cực; đóng cửa dưới 1.689,84 điểm là kịch bản Tiêu cực đã xảy ra.
-Kết luận: phiên 04/11 giữ tỷ trọng cổ phiếu 40-50%, không mua đuổi và không bắt đáy VIC; tư thế Phòng thủ. Chỉ giải ngân thăm dò VJC trong vùng 130.000-133.000 đồng và giữ HPG, CTG, VHM, MWG theo mức cắt lỗ đã nêu; bán phần còn lại của GAS khi hồi vì đã thủng mức cắt lỗ. Nâng tỷ trọng lên 60% chỉ khi VN-Index đóng cửa trên 1.745 điểm và khối ngoại ngừng bán ròng; hạ về 30-40% nếu đóng cửa dưới 1.689,84 điểm.
+Kết luận: phiên 04/11 giữ nguyên tỷ trọng, không mua đuổi và không bắt đáy VIC; tư thế Phòng thủ. Chỉ giải ngân thăm dò VJC trong vùng 130.000-133.000 đồng và giữ HPG, CTG, VHM, MWG theo mức cắt lỗ đã nêu; bán phần còn lại của GAS khi hồi vì đã thủng mức cắt lỗ. Hai mốc VN-Index cần theo dõi: 1.745 điểm và 1.689,84 điểm.
 Chiến lược
 Mã
 Hành động
@@ -219,8 +219,8 @@ không áp dụng
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên 04/11/2026, giá đóng cửa phiên 03/11 làm mốc. TCB, VIC, GAS để trống mục tiêu vì khuyến nghị là giảm tỷ trọng hoặc bán; HPG có công ty con chốt cổ tức 12/11, không điều chỉnh giá HPG.
-Nhà đầu tư: giữ tỷ trọng 40-50%, chỉ mua thăm dò VJC 130.000-133.000 đồng, bán phần còn lại GAS khi hồi.
-Ngưỡng hạ tỷ trọng: VN-Index đóng cửa dưới 1.689,84 điểm thì hạ về 30-40%.
+Nhà đầu tư: giữ nguyên tỷ trọng, chỉ mua thăm dò VJC 130.000-133.000 đồng, bán phần còn lại GAS khi hồi.
+Ngưỡng hạ tỷ trọng: VN-Index đóng cửa dưới 1.689,84 điểm thì hạ tỷ trọng.
 Doanh nghiệp xuất khẩu: lập kịch bản thuế Mục 301 từ 12,5% lên 20% trước hạn 29/11 và rà hợp đồng giao hàng quý I/2027.
 Doanh nghiệp niêm yết: nhắc cổ đông liên kết tài khoản với VNeID mức 2 trước 31/12/2026, còn 58 ngày.
 Kết luận: phiên 04/11 nghiêng về đi ngang tích lũy trong vùng 1.690-1.715 điểm, xác suất 50%; giữ tỷ trọng, chỉ mua thăm dò mã có lợi nhuận thật. Lý do chính là lực bán đã dịu (khớp lệnh -34%) nhưng chưa có dòng tiền mới (khối ngoại bán phiên thứ tám, tự doanh bán sơ bộ 31,4 tỷ đồng). Biến số lớn nhất nằm ngoài sàn: kết quả bầu cử giữa kỳ Mỹ có từ sáng 04/11, và nếu nó đẩy lợi suất Mỹ lên trên 5% thì kịch bản Tiêu cực sẽ tăng xác suất.

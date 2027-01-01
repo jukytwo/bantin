@@ -1,7 +1,7 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Hai 16/11/2026
 VN-Index chạm 1.753 điểm rồi trả lại 16 điểm: chỉ 5 trong 30 mã VN30 đóng cửa trên giá bình quân
-Kết luận: VN-Index chạm 1.753 điểm rồi bị bán về 1.736,89, khớp lệnh thấp nhất 22 phiên, nên chưa mua đuổi. Giữ tỷ trọng 50%, mức thấp của khoảng 50-55%; hạ về 40-45% nếu đóng cửa dưới 1.730 điểm, nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng.
+Kết luận: VN-Index chạm 1.753 điểm rồi bị bán về 1.736,89, khớp lệnh thấp nhất 22 phiên, nên chưa mua đuổi. Hai mốc VN-Index cần theo dõi: 1.756 điểm và 1.730 điểm.
 VN-Index 16/11
 1.736,89
 +1,96 điểm, +0,11%
@@ -24,10 +24,10 @@ Chỉ số tăng, tiền bán ra
 Chạm 1.753 rồi về 1.736,89; 14,7% giá trị khớp trên giá bình quân.
 Thanh khoản đáy 22 phiên
 Khớp lệnh HOSE 8.541 tỷ, bằng 68,5% bình quân 20 phiên.
-Giữ 50%, không mua đuổi
-Dưới 1.730 hạ về 40-45%; trên 1.756 với 13.000 tỷ mới nâng.
+Giữ nguyên tỷ trọng, không mua đuổi
+Dưới 1.730; mốc VN-Index cần theo dõi là 1.756 điểm.
 Tóm tắt
-Kết luận: VN-Index tăng 1,96 điểm lên 1.736,89 nhưng đây là phiên bị bán vào nhịp tăng: chỉ số chạm 1.753,01 điểm rồi trả lại 16,12 điểm, khớp lệnh HOSE chỉ 8.541 tỷ đồng, thấp nhất 22 phiên, và chỉ 14,7% giá trị khớp đóng cửa trên giá bình quân; giữ tỷ trọng 50%, không mua đuổi.
+Kết luận: VN-Index tăng 1,96 điểm lên 1.736,89 nhưng đây là phiên bị bán vào nhịp tăng: chỉ số chạm 1.753,01 điểm rồi trả lại 16,12 điểm, khớp lệnh HOSE chỉ 8.541 tỷ đồng, thấp nhất 22 phiên, và chỉ 14,7% giá trị khớp đóng cửa trên giá bình quân; giữ nguyên tỷ trọng, không mua đuổi.
 Điểm chính của phiên
 VIC đóng góp
 khoảng 8
@@ -142,7 +142,7 @@ Giao dịch thỏa thuận lớn nhất
 LPB 1.759,2 tỷ, 52 triệu cp
 Tổng thỏa thuận HOSE
 3.336,5 tỷ
-Kết luận: phiên 16/11 tăng điểm nhưng xấu về chất, nên giữ 50%, không mua đuổi; chỉ đổi kết luận khi VN-Index đóng cửa trên 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng, hoặc hạ tỷ trọng khi đóng cửa dưới 1.730 điểm. Vì sao xấu về chất: chỉ số chạm 1.753,01 điểm, sát ngưỡng 1.749,24 của La bàn và ngưỡng 1.756 của TVN, rồi bị bán trả lại 16,12 điểm; cả phiên chỉ 14,7% giá trị khớp đóng cửa trên giá bình quân, giảm từ 24,7% lúc hết phiên sáng và 56,4% phiên 13/11, nghĩa là người cầm nhiều tiền đã bán vào lúc giá lên. Dòng tiền đang vào đâu: thực phẩm đồ uống, bất động sản và bán lẻ, gắn với vài mã lớn VIC, MCH, DMX, MSN. Rút khỏi đâu: dịch vụ tài chính, xây dựng, công nghệ và ngân hàng; VN30 chỉ 5 trên 30 mã đóng cửa trên giá bình quân. Diễn biến này xác nhận xu hướng vài phiên gần đây là giằng co trong vùng 1.730-1.750 với thanh khoản co dần: khớp lệnh bình quân ba phiên 11-13/11 là 10.022 tỷ, hôm nay còn 8.541 tỷ. Theo dõi phiên 17/11: VN-Index có giữ 1.730 điểm không, và khớp lệnh có trở lại trên 10.000 tỷ đồng; thêm một phiên dưới 25% mã trên giá bình quân sẽ đẩy thẻ đáy sang trạng thái xác nhận.
+Kết luận: phiên 16/11 tăng điểm nhưng xấu về chất, nên giữ nguyên tỷ trọng, không mua đuổi; chỉ đổi kết luận khi VN-Index đóng cửa trên 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng, hoặc hạ tỷ trọng khi đóng cửa dưới 1.730 điểm. Vì sao xấu về chất: chỉ số chạm 1.753,01 điểm, sát ngưỡng 1.749,24 của La bàn và ngưỡng 1.756 của TVN, rồi bị bán trả lại 16,12 điểm; cả phiên chỉ 14,7% giá trị khớp đóng cửa trên giá bình quân, giảm từ 24,7% lúc hết phiên sáng và 56,4% phiên 13/11, nghĩa là người cầm nhiều tiền đã bán vào lúc giá lên. Dòng tiền đang vào đâu: thực phẩm đồ uống, bất động sản và bán lẻ, gắn với vài mã lớn VIC, MCH, DMX, MSN. Rút khỏi đâu: dịch vụ tài chính, xây dựng, công nghệ và ngân hàng; VN30 chỉ 5 trên 30 mã đóng cửa trên giá bình quân. Diễn biến này xác nhận xu hướng vài phiên gần đây là giằng co trong vùng 1.730-1.750 với thanh khoản co dần: khớp lệnh bình quân ba phiên 11-13/11 là 10.022 tỷ, hôm nay còn 8.541 tỷ. Theo dõi phiên 17/11: VN-Index có giữ 1.730 điểm không, và khớp lệnh có trở lại trên 10.000 tỷ đồng; thêm một phiên dưới 25% mã trên giá bình quân sẽ đẩy thẻ đáy sang trạng thái xác nhận.
 Giá khớp so với giá bình quân
 phiên 16/11
 Kết luận: độ rộng dòng tiền xấu đi dù chỉ số tăng, nên chưa mua đuổi; chỉ cải thiện khi tỷ lệ mã trên giá bình quân trở lại trên 50%. Phiên 16/11 có 142/370 mã HOSE (38,4%) đóng cửa trên giá bình quân, nhưng tính theo giá trị chỉ 14,7%: phần lớn tiền khớp ở các mã đóng cửa thấp hơn giá mua bình quân trong ngày, tức bị bán đè về cuối phiên. So với phiên sáng 16/11, tỷ lệ mã đóng cửa trên giá bình quân 38,4% so với 37,4%, gần như tương đương (chênh +1,0 điểm %); tính theo giá trị 14,7% so với 24,7%. So với phiên 13/11, tỷ lệ mã đóng cửa trên giá bình quân 38,4% so với 47,1%, xấu hơn (−8,8 điểm %); tính theo giá trị 14,7% so với 56,4%. Theo nhóm vốn hóa: VN30 5/30 (17%), VNMidcap 14/70 (20%), VNSmallcap 91/193 (47%), Ngoài chỉ số 32/77 (42%). Trụ VN30 bị bán đè (17%) trong khi nhóm vốn hóa nhỏ giữ được 47%, nên tỷ lệ chung bị kéo xuống bởi các mã lớn. Thẻ đáy, hồi phục hay đỉnh ở mức có dấu hiệu tạo đáy ban đầu, chưa xác nhận: bật bốn trên sáu dấu hiệu, trong đó phiên bán đè ở vùng thấp và tiền lớn bán đè; 13 đợt tương tự từ 10/2022 cho VN-Index bình quân +3,2% sau 20 phiên, nhưng 67% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo với hàm ý chính sách: đáy chưa có xúc tác tiền tệ vì van mua USD chưa mở, nên chỉ lập danh sách mua, chưa giải ngân thêm.
@@ -161,7 +161,7 @@ Tiêu cực
 1.705 - 1.725 điểm
 VIC chững lại sau hai phiên kéo chỉ số, áp lực bán ở VN30 lan rộng; qua đêm tiền đồng trên 4,5% và phiên mua USD 18/11 tiếp tục không khớp; VN-Index thủng 1.730 điểm.
 Mốc xác nhận: đóng cửa dưới 1.730 điểm là kịch bản Tiêu cực và hạ tỷ trọng; đóng cửa trên 1.756 điểm với khớp lệnh trên 13.000 tỷ là kịch bản Tích cực; giữa hai mốc là kịch bản Cơ sở. Tín hiệu sớm trong phiên: tỷ lệ mã trên giá bình quân hết phiên sáng dưới 30% nghiêng về Tiêu cực, trên 50% nghiêng về Tích cực (ngưỡng TVN).
-Kết luận: giữ tỷ trọng cổ phiếu 50%, không mua đuổi trong phiên 17/11 vì nhịp tăng hôm nay do một mã kéo và bị tiền lớn bán ra. Hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm; nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng. Thẻ đáy đang ở mức dấu hiệu ban đầu, nên dùng phiên này để lập danh sách mua theo nhóm có tiền ở lại (tiêu dùng, bất động sản có pháp lý rõ), chưa giải ngân thêm ngoài phần thăm dò POW, NLG đã mở; không dùng ký quỹ khi qua đêm tiền đồng còn trên 4,5%.
+Kết luận: giữ nguyên tỷ trọng, không mua đuổi trong phiên 17/11 vì nhịp tăng hôm nay do một mã kéo và bị tiền lớn bán ra. Hai mốc VN-Index cần theo dõi: 1.756 điểm và 1.730 điểm. Thẻ đáy đang ở mức dấu hiệu ban đầu, nên dùng phiên này để lập danh sách mua theo nhóm có tiền ở lại (tiêu dùng, bất động sản có pháp lý rõ), chưa giải ngân thêm ngoài phần thăm dò POW, NLG đã mở; không dùng ký quỹ khi qua đêm tiền đồng còn trên 4,5%.
 Chiến lược
 Mã
 Hành động
@@ -252,11 +252,11 @@ Lãi vay mua nhà còn cao khi tiền đồng đắt; đóng cửa dưới 58.80
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 17/11/2026, giá đóng cửa phiên 16/11 làm mốc. FPT để trống mục tiêu, cắt lỗ vì quan điểm là đứng ngoài. Tiếp tục giữ: VPB, SSI, VHM.
-Nhà đầu tư cá nhân: giữ 50% cổ phiếu, không mua đuổi VIC sau hai phiên tăng; hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm, chỉ nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng.
+Nhà đầu tư cá nhân: hai mốc VN-Index cần theo dõi là 1.756 điểm và 1.730 điểm.
 Người đang giữ VPB, SSI: đặt sẵn lệnh cắt ở 21.200 và 19.200 đồng; hai mã chỉ cách cắt lỗ 2,3% và 3,3%.
 Doanh nghiệp bất động sản, xây dựng: rà lại hồ sơ dự án theo các điểm Thông báo 586 nêu (chuyển nhượng dự án, quỹ đất BT, nhà ở xã hội) để kịp góp ý trước khi Quốc hội họp đợt 2 từ 20/11.
 Doanh nghiệp nhập khẩu có nợ USD: chốt nhu cầu USD tháng 12 khi Vietcombank bán 25.950 đồng, vì phiên mua USD của Ngân hàng Nhà nước chưa khớp và Fed họp 09/12.
-Tổng hợp: chỉ số tăng nhờ VIC nhưng tiền lớn bán ra và thanh khoản thấp nhất 22 phiên; giữ 50%, không mua đuổi; dưới 1.730 điểm hạ về 40-45%.
+Tổng hợp: chỉ số tăng nhờ VIC nhưng tiền lớn bán ra và thanh khoản thấp nhất 22 phiên; mốc VN-Index cần theo dõi là 1.730 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 17/11 – 30/11/2026
@@ -379,7 +379,7 @@ Yêu cầu chống trục lợi chính sách có thể siết điều kiện chu
 Tiền chỉ vào VIC; nhóm vừa như NLG, KDH vẫn giảm.
 Nguồn: Báo Chính phủ 16/11/2026; Thông báo 586/TB-VPCP ngày 15/11/2026; các Công văn 11722, 11723/VPCP-CN ngày 14/11/2026.
 Kết luận: tích cực cho nhóm bất động sản có quỹ đất và pháp lý dự án, nhưng chưa đủ để mua đuổi vì tiền mới vào một mã; mua thăm dò nhóm vừa chỉ khi bất động sản giữ trên 50% mã trên giá bình quân ba phiên liền (ngưỡng TVN). Vì sao: Chính phủ đang chọn gỡ pháp lý làm đòn bẩy tăng trưởng thay cho nới tiền tệ; khi tiền đồng còn đắt, đòn bẩy này tác động theo quý chứ không theo phiên.
-Kết luận: chính sách tuần này nghiêng về gỡ pháp lý và giữ ổn định tiền tệ, nên hỗ trợ có chọn lọc cho bất động sản, chưa hỗ trợ dòng tiền chung; giữ 50% và chỉ thăm dò nhóm có pháp lý rõ khi giá xác nhận. Hàm ý số 15/11 về việc Ngân hàng Nhà nước ép giảm lãi suất bằng mệnh lệnh thay cho bơm tiền chưa có dữ kiện mới để xác nhận hay bác bỏ, vì số thị trường mở 16/11 chưa công bố. Điều thị trường có thể đang hiểu sai: bất động sản tăng 1,35% nhưng gần như toàn bộ đến từ VIC; theo đo của TVN, ngành chỉ 31,3% mã trên giá bình quân, nghĩa là tin chính sách chưa biến thành tiền vào cả nhóm.
+Kết luận: chính sách tuần này nghiêng về gỡ pháp lý và giữ ổn định tiền tệ, nên hỗ trợ có chọn lọc cho bất động sản, chưa hỗ trợ dòng tiền chung; giữ nguyên tỷ trọng và chỉ thăm dò nhóm có pháp lý rõ khi giá xác nhận. Hàm ý số 15/11 về việc Ngân hàng Nhà nước ép giảm lãi suất bằng mệnh lệnh thay cho bơm tiền chưa có dữ kiện mới để xác nhận hay bác bỏ, vì số thị trường mở 16/11 chưa công bố. Điều thị trường có thể đang hiểu sai: bất động sản tăng 1,35% nhưng gần như toàn bộ đến từ VIC; theo đo của TVN, ngành chỉ 31,3% mã trên giá bình quân, nghĩa là tin chính sách chưa biến thành tiền vào cả nhóm.
 Tài sản số và kim loại quý
 Bitcoin hồi về 65.360,5 USD lúc 00:00 UTC ngày 16/11 (7:00 giờ Việt Nam), tăng 1,88% trong 24 giờ sau khi chạm 61.946 USD đêm 14-15/11; Ether 1.835,37 USD (+3,74%) (KuCoin). Quỹ ETF Bitcoin giao ngay tại Mỹ bị rút ròng 7 phiên liền tới 13/11, tổng khoảng 1,91 tỷ USD. Mốc 16:00 New York chưa tra được; số Solana, XRP, BNB và vốn hóa toàn thị trường hôm nay chưa có số. Vàng giữ mốc hợp đồng tương lai tháng 12 chốt 3.886,30 USD/oz phiên Mỹ 13/11, tuần -4,6%; phiên Mỹ 16/11 chưa mở cửa lúc phát hành.
 Pháp lý thế giới

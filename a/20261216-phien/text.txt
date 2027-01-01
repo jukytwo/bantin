@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Tư 16/12/2026
-Kết luận: tiền đang rời nhóm vốn hóa lớn chứ chưa rời thị trường; VN30 chỉ 7/30 mã trên giá bình quân và khối ngoại bán ròng 588,7 tỷ, còn 51,1% số mã toàn sàn vẫn trên giá bình quân, nên chưa mua đuổi cổ phiếu nhỏ. Giữ 30% cổ phiếu; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm.
+Kết luận: tiền đang rời nhóm vốn hóa lớn chứ chưa rời thị trường; VN30 chỉ 7/30 mã trên giá bình quân và khối ngoại bán ròng 588,7 tỷ, còn 51,1% số mã toàn sàn vẫn trên giá bình quân, nên chưa mua đuổi cổ phiếu nhỏ. Hai mốc VN-Index cần theo dõi: 1.700 điểm và 1.640 điểm.
 VN-Index 16/12
 1.657,60
 −1,58 điểm, −0,10%
@@ -23,10 +23,10 @@ Tiền rời trụ, ở lại thị trường
 VN30 7/30 mã trên giá bình quân; toàn sàn 51,1%.
 Khối ngoại quay lại bán
 Bán ròng 588,67 tỷ, VCB, FPT, ACB đứng đầu.
-Giữ 30%, chưa mua đuổi
+Giữ nguyên tỷ trọng, chưa mua đuổi
 Ngưỡng nâng 1.700, ngưỡng hạ 1.640.
 Tóm tắt
-Kết luận: tiền đang rời nhóm vốn hóa lớn chứ chưa rời thị trường. VN-Index đóng cửa 1.657,60 điểm, chỉ giảm 1,58 điểm (−0,10%), nhưng VN30 mất 0,63% và đóng cửa thấp nhất phiên; chỉ 7/30 mã VN30 đóng cửa trên giá bình quân, từ 18/30 phiên 15/12, trong khi nhóm vốn hóa nhỏ có 115/198 mã. Khối ngoại bán ròng 588,67 tỷ trên HOSE, xóa hết phiên mua 121,46 tỷ hôm trước. Toàn sàn vẫn 51,1% số mã trên giá bình quân, nhưng tính theo giá trị khớp chỉ 38,0%: phần tiền lớn đang bán. Chúng tôi giữ 30% cổ phiếu, chưa mua đuổi cổ phiếu nhỏ.
+Kết luận: tiền đang rời nhóm vốn hóa lớn chứ chưa rời thị trường. VN-Index đóng cửa 1.657,60 điểm, chỉ giảm 1,58 điểm (−0,10%), nhưng VN30 mất 0,63% và đóng cửa thấp nhất phiên; chỉ 7/30 mã VN30 đóng cửa trên giá bình quân, từ 18/30 phiên 15/12, trong khi nhóm vốn hóa nhỏ có 115/198 mã. Khối ngoại bán ròng 588,67 tỷ trên HOSE, xóa hết phiên mua 121,46 tỷ hôm trước. Toàn sàn vẫn 51,1% số mã trên giá bình quân, nhưng tính theo giá trị khớp chỉ 38,0%: phần tiền lớn đang bán. Chúng tôi giữ nguyên tỷ trọng, chưa mua đuổi cổ phiếu nhỏ.
 Điểm chính của phiên
 Nghị định 441/2026/NĐ-CP
 10% trong 25 năm
@@ -158,7 +158,7 @@ MWG +11,95 tỷ
 Kết luận: phiên xấu đi ở nhóm vốn hóa lớn nhưng chưa xấu ở toàn thị trường; nhà đầu tư giữ tỷ trọng, không mua đuổi cổ phiếu nhỏ, và kết luận chuyển xấu nếu tỷ lệ mã trên giá bình quân xuống dưới 40% cùng lúc VN-Index đóng cửa dưới 1.645 điểm. Chuyện gì xảy ra: toàn sàn 51,1% số mã đóng cửa trên giá bình quân, giảm từ 65,2% phiên 15/12, nhưng VN30 chỉ 7/30 mã, từ 18/30; tính theo giá trị khớp chỉ 38,0% đóng cửa trên giá bình quân. Vì sao quan trọng: khi phần lớn số mã còn được mua lên mà phần lớn số tiền lại bán, nghĩa là tiền lớn đang rời nhóm trụ, còn tiền nhỏ quay vòng ở cổ phiếu vừa và nhỏ, giống chợ đông người nhưng ít người mua hàng đắt. Tiền đi đâu: vào hàng cá nhân (PNJ trần phiên thứ tư), hóa chất, sản phẩm công nghiệp, dịch vụ hạ tầng và nhóm GELEX; rút khỏi VN30, công nghệ (−2,01%), du lịch và giải trí (−3,5%). Diễn biến này xác nhận xu hướng tiền nhỏ của hai phiên gần đây nhưng chưa phá vùng tích lũy 1.640-1.680 điểm, vì chỉ số được VIC giữ lại 4,00 điểm. Điều dễ hiểu sai: VN-Index gần như đứng giá không có nghĩa thị trường ổn; trụ đang bị bán và chỉ một mã giữ chỉ số. Theo dõi phiên 17/12: VN30 trong ngày đáo hạn phái sinh và khối ngoại có bán ròng phiên thứ hai trên 500 tỷ.
 Giá khớp so với giá bình quân
 phiên 16/12
-Kết luận: độ rộng xấu đi so với phiên 15/12 nhưng tốt lên trong phiên chiều; tiền nhỏ còn mua, tiền lớn đang bán, nên chưa mua đuổi, kết luận đổi khi VN30 lấy lại trên 35% mã trên giá bình quân. 193/378 mã HOSE (51,1%) đóng cửa trên giá bình quân, 143 mã dưới, 42 mã bằng; tính theo giá trị khớp chỉ 38,0%. Ngành yếu nhất là du lịch và giải trí 0/8 mã, ngân hàng 8/23, dịch vụ tài chính 8/22; khá nhất là ôtô 5/8, bán lẻ 6/10, bất động sản 37/62. So với phiên sáng 16/12 (47,4%), tỷ lệ tốt hơn 3,6 điểm %: lực mua mạnh dần trong phiên chiều; so với phiên 15/12 (65,2%), xấu hơn 14,1 điểm %: độ rộng thực của dòng tiền đã suy yếu, theo giá trị giảm từ 65,2% xuống 38,0%. Theo nhóm vốn hóa: VN30 7/30 (23%), VNMidcap 37/70 (53%), VNSmallcap 115/198 (58%), Ngoài chỉ số 34/80 (42%); trụ VN30 bị bán đè kéo tỷ lệ chung xuống trong khi nhóm vừa và nhỏ được mua lên. Thẻ đáy, đỉnh ở bậc Theo dõi khả năng tạo đáy, dấu hiệu trụ bị bán đè vừa bật; 8 đợt tương tự từ 10/2022 cho thấy 20 phiên sau VN-Index bình quân +4,6%, nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: chưa phải đáy, nhóm trụ bị bán đè trong lúc hàm ý chính sách hỗ trợ dài hạn nhưng chưa kéo được tiền ngắn hạn; giữ 30% cổ phiếu, không bắt đáy nhóm vốn hóa lớn.
+Kết luận: độ rộng xấu đi so với phiên 15/12 nhưng tốt lên trong phiên chiều; tiền nhỏ còn mua, tiền lớn đang bán, nên chưa mua đuổi, kết luận đổi khi VN30 lấy lại trên 35% mã trên giá bình quân. 193/378 mã HOSE (51,1%) đóng cửa trên giá bình quân, 143 mã dưới, 42 mã bằng; tính theo giá trị khớp chỉ 38,0%. Ngành yếu nhất là du lịch và giải trí 0/8 mã, ngân hàng 8/23, dịch vụ tài chính 8/22; khá nhất là ôtô 5/8, bán lẻ 6/10, bất động sản 37/62. So với phiên sáng 16/12 (47,4%), tỷ lệ tốt hơn 3,6 điểm %: lực mua mạnh dần trong phiên chiều; so với phiên 15/12 (65,2%), xấu hơn 14,1 điểm %: độ rộng thực của dòng tiền đã suy yếu, theo giá trị giảm từ 65,2% xuống 38,0%. Theo nhóm vốn hóa: VN30 7/30 (23%), VNMidcap 37/70 (53%), VNSmallcap 115/198 (58%), Ngoài chỉ số 34/80 (42%); trụ VN30 bị bán đè kéo tỷ lệ chung xuống trong khi nhóm vừa và nhỏ được mua lên. Thẻ đáy, đỉnh ở bậc Theo dõi khả năng tạo đáy, dấu hiệu trụ bị bán đè vừa bật; 8 đợt tương tự từ 10/2022 cho thấy 20 phiên sau VN-Index bình quân +4,6%, nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: chưa phải đáy, nhóm trụ bị bán đè trong lúc hàm ý chính sách hỗ trợ dài hạn nhưng chưa kéo được tiền ngắn hạn; giữ nguyên tỷ trọng, không bắt đáy nhóm vốn hóa lớn.
 La bàn chu kỳ TVN
 tạm tính 16/12
 Kết luận: La bàn tạm tính chưa có tín hiệu, đà thị trường −91 (Đà xuống) nên chưa có lý do nâng tỷ trọng; Tâm lý La bàn −43 (Sợ hãi, tạm tính), chuyển từ Sợ hãi mạnh (−50) của bản chính thức 11/12. Tâm lý La bàn đọc ngược chiều: sợ hãi thường gặp gần vùng đáy hơn gần đỉnh, nhưng VN-Index cần lấy lại 1.700,19 điểm mới đổi trạng thái đà. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -174,7 +174,7 @@ Tiêu cực
 1.628 - 1.645 điểm
 Khối ngoại bán ròng phiên thứ hai trên 500 tỷ, VN30 tiếp tục bị bán, tiền nhỏ chốt lời nhóm vừa tăng trần; độ rộng rơi dưới 40% mã trên giá bình quân. Kéo lùi: bất động sản nhóm Vingroup, ngân hàng, công nghệ, hàng không.
 Mốc xác nhận: đóng cửa trên 1.668 điểm kèm trên 60% mã trên giá bình quân là kịch bản Tích cực; dưới 1.645 điểm kèm dưới 40% mã trên giá bình quân là kịch bản Tiêu cực; còn lại là Cơ sở.
-Giữ 30% cổ phiếu, không mua đuổi cổ phiếu nhỏ vừa tăng trần trong lúc nhóm trụ bị bán. Độ rộng toàn sàn còn trên 50% nhưng VN30 chỉ 7/30 mã trên giá bình quân và khối ngoại bán ròng 588,67 tỷ, nên đây là phiên luân chuyển tiền, chưa phải tín hiệu giải ngân. Giữ các vị thế đang có, đặt cắt lỗ theo bảng; chỉ nâng tỷ trọng khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên 9.283 tỷ, hạ về 25% nếu đóng cửa dưới 1.640 điểm. Ngày 17/12 có đáo hạn hợp đồng tương lai VN30 và VNM, NLG không hưởng quyền; tối 17/12 Ngân hàng Trung ương châu Âu, Ngân hàng Anh quyết định lãi suất.
+Giữ nguyên tỷ trọng, không mua đuổi cổ phiếu nhỏ vừa tăng trần trong lúc nhóm trụ bị bán. Độ rộng toàn sàn còn trên 50% nhưng VN30 chỉ 7/30 mã trên giá bình quân và khối ngoại bán ròng 588,67 tỷ, nên đây là phiên luân chuyển tiền, chưa phải tín hiệu giải ngân. Giữ các vị thế đang có, đặt cắt lỗ theo bảng; chỉ nâng tỷ trọng khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên 9.283 tỷ; mốc VN-Index cần theo dõi là 1.640 điểm. Ngày 17/12 có đáo hạn hợp đồng tương lai VN30 và VNM, NLG không hưởng quyền; tối 17/12 Ngân hàng Trung ương châu Âu, Ngân hàng Anh quyết định lãi suất.
 Chiến lược
 Mã
 Hành động
@@ -289,11 +289,11 @@ Thôi quan điểm khi MSN đóng cửa trên 68.800 đồng.
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 17/12/2026, giá đóng cửa phiên 16/12 làm mốc. Tuần này chưa mở lệnh Mua mới nào. Tiếp tục giữ: MCH, CTG, NLG, VPB, MSN theo quan điểm cũ.
-Nhà đầu tư cá nhân: Giữ 30% cổ phiếu, không mua đuổi cổ phiếu nhỏ vừa tăng trần; chỉ nâng tỷ trọng khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên 9.283 tỷ.
+Nhà đầu tư cá nhân: Giữ nguyên tỷ trọng, không mua đuổi cổ phiếu nhỏ vừa tăng trần; chỉ nâng tỷ trọng khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên 9.283 tỷ.
 Doanh nghiệp công nghệ: Rà điều kiện chứng nhận doanh nghiệp công nghệ chiến lược, công nghệ cao nhóm 1 để hưởng thuế suất 10% trong 25 năm theo Nghị định 441/2026/NĐ-CP, áp dụng từ kỳ tính thuế năm 2026.
 Doanh nghiệp niêm yết trên HNX: Chuẩn bị thông tin cho nhà đầu tư trước phiên cuối trên HNX ngày 23/12 và phiên đầu trên HOSE ngày 28/12, biên độ ±7%; kiểm tra mã được xếp vào bảng nào.
 Công ty chứng khoán: Nhắc khách hàng liên kết tài khoản với VNeID trước 31/12/2026, còn 15 ngày; rà giới hạn ký quỹ theo dự thảo sửa Thông tư 121/2020/TT-BTC.
-Kết luận: phiên 16/12 là phiên tiền rời nhóm trụ nhưng chưa rời thị trường; giữ 30% cổ phiếu, chưa mua đuổi, nâng tỷ trọng khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, hạ về 25% nếu dưới 1.640 điểm. Ba điều cần nhớ: VN30 chỉ 7/30 mã trên giá bình quân và khối ngoại bán ròng 588,67 tỷ; Nghị định 441 cho doanh nghiệp công nghệ chiến lược thuế suất 10% trong 25 năm; tỷ giá trung tâm lên 25.707, cao nhất mới, khi Ngân hàng Nhà nước chào hoán đổi thêm 1 tỷ USD.
+Kết luận: phiên 16/12 là phiên tiền rời nhóm trụ nhưng chưa rời thị trường; hai mốc VN-Index cần theo dõi là 1.700 điểm và 1.640 điểm. Ba điều cần nhớ: VN30 chỉ 7/30 mã trên giá bình quân và khối ngoại bán ròng 588,67 tỷ; Nghị định 441 cho doanh nghiệp công nghệ chiến lược thuế suất 10% trong 25 năm; tỷ giá trung tâm lên 25.707, cao nhất mới, khi Ngân hàng Nhà nước chào hoán đổi thêm 1 tỷ USD.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 16/12 – 29/12/2026

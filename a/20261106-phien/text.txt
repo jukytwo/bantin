@@ -1,7 +1,7 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Sáu 06/11/2026
 Nasdaq mất 5,52%, Kospi có lúc mất 8,8%, vậy mà khối ngoại mua ròng 394 tỷ đồng trên HOSE. Họ đang mua gì?
-Kết luận: phiên giảm nhưng tốt hơn bề ngoài, nên giữ tỷ trọng cổ phiếu 50-55%, chưa mua đuổi; chỉ nâng khi VN-Index đóng cửa lại trên 1.740 điểm với khớp lệnh HOSE từ 15.000 tỷ đồng, hạ về 40-50% nếu đóng cửa dưới 1.715 điểm. VN-Index mất 15,37 điểm (-0,88%) về 1.725,36 điểm, trong đó riêng VIC và VHM lấy đi 7,64 điểm, tức gần một nửa mức giảm, trong khi cùng ngày Kospi có lúc mất 8,8% và Nasdaq đêm trước mất 5,52%. Khối ngoại chấm dứt chuỗi 10 phiên bán ròng (cộng lại khoảng 4.424 tỷ đồng) bằng phiên mua ròng 394 tỷ đồng trên HOSE, nhưng họ bán công nghệ (FPT 151 tỷ) và mua chứng khoán, bất động sản (KDH 171 tỷ, VND 99 tỷ, VIX 93 tỷ): tiền rút khỏi câu chuyện AI chứ không rút khỏi Việt Nam. Ý chính sách lớn nhất nằm ở mục Tiền tệ: phiên hoán đổi USD/VND 6 tháng tối đa 2 tỷ USD hôm nay có thể đưa khoảng 48.800 tỷ đồng vào hệ thống từ 09/11.
+Kết luận: phiên giảm nhưng tốt hơn bề ngoài; hai mốc VN-Index cần theo dõi là 1.740 điểm và 1.715 điểm. VN-Index mất 15,37 điểm (-0,88%) về 1.725,36 điểm, trong đó riêng VIC và VHM lấy đi 7,64 điểm, tức gần một nửa mức giảm, trong khi cùng ngày Kospi có lúc mất 8,8% và Nasdaq đêm trước mất 5,52%. Khối ngoại chấm dứt chuỗi 10 phiên bán ròng (cộng lại khoảng 4.424 tỷ đồng) bằng phiên mua ròng 394 tỷ đồng trên HOSE, nhưng họ bán công nghệ (FPT 151 tỷ) và mua chứng khoán, bất động sản (KDH 171 tỷ, VND 99 tỷ, VIX 93 tỷ): tiền rút khỏi câu chuyện AI chứ không rút khỏi Việt Nam. Ý chính sách lớn nhất nằm ở mục Tiền tệ: phiên hoán đổi USD/VND 6 tháng tối đa 2 tỷ USD hôm nay có thể đưa khoảng 48.800 tỷ đồng vào hệ thống từ 09/11.
 Giảm ít giữa cơn bán tháo
 VN-Index -0,88% trong khi Kospi có lúc -8,8%, Nikkei khoảng -6%, Taiex -4,5%; VIC, VHM lấy 7,64 điểm.
 Khối ngoại quay lại, nhưng chọn mã
@@ -9,7 +9,7 @@ Mua ròng 394 tỷ đồng HOSE sau 10 phiên bán; bán FPT 151 tỷ, VCB 111 t
 Thanh khoản dài hạn từ USD dự trữ
 Hoán đổi USD/VND 6 tháng tối đa 2 tỷ USD, thanh toán 09/11; OMO vẫn 4,5%, tỷ giá trung tâm -8 đồng.
 Tóm tắt
-Kết luận: phiên giảm nhưng tốt hơn bề ngoài, nên giữ tỷ trọng cổ phiếu 50-55%, chưa mua đuổi; chỉ nâng khi VN-Index đóng cửa lại trên 1.740 điểm với khớp lệnh HOSE từ 15.000 tỷ đồng, hạ về 40-50% nếu đóng cửa dưới 1.715 điểm. VN-Index mất 15,37 điểm về 1.725,36 điểm trong ngày Kospi có lúc mất 8,8%, và khối ngoại mua ròng 394 tỷ đồng trên HOSE sau 10 phiên bán ròng.
+Kết luận: phiên giảm nhưng tốt hơn bề ngoài; hai mốc VN-Index cần theo dõi là 1.740 điểm và 1.715 điểm. VN-Index mất 15,37 điểm về 1.725,36 điểm trong ngày Kospi có lúc mất 8,8%, và khối ngoại mua ròng 394 tỷ đồng trên HOSE sau 10 phiên bán ròng.
 Điểm chính của phiên
 Phiên 06/11
 -15,37
@@ -139,7 +139,7 @@ Tiêu cực
 1.690 - 1.710 điểm
 Bán tháo công nghệ toàn cầu lan tiếp, chỉ số thủng 1.710 và kiểm định đáy 1.699,62 của phiên 03/11; công nghệ, thép, nhóm Vingroup kéo giảm.
 Mốc xác nhận: đóng cửa trên 1.740 điểm với khớp lệnh HOSE từ 15.000 tỷ đồng là Tích cực; giữ 1.715-1.740 là Cơ sở; đóng cửa dưới 1.710 điểm hoặc khối ngoại quay lại bán ròng trên 500 tỷ là Tiêu cực.
-Giữ tỷ trọng cổ phiếu 50-55% trong phiên 09/11, chưa mua đuổi chứng khoán và bất động sản sau phiên tăng 2-5%, không bắt đáy FPT. Chỉ nâng tỷ trọng khi VN-Index đóng cửa trên 1.740 điểm với khớp lệnh HOSE từ 15.000 tỷ đồng; hạ về 40-50% nếu đóng cửa dưới 1.715 điểm. Ưu tiên giữ CTG, HPG, MWG; dùng nhịp hồi của VIC, TCB để giảm tỷ trọng.
+Giữ nguyên tỷ trọng trong phiên 09/11, chưa mua đuổi chứng khoán và bất động sản sau phiên tăng 2-5%, không bắt đáy FPT. Chỉ nâng tỷ trọng khi VN-Index đóng cửa trên 1.740 điểm với khớp lệnh HOSE từ 15.000 tỷ đồng; mốc VN-Index cần theo dõi là 1.715 điểm. Ưu tiên giữ CTG, HPG, MWG; dùng nhịp hồi của VIC, TCB để giảm tỷ trọng.
 Chiến lược
 Mã
 Hành động
@@ -212,10 +212,10 @@ Lãi suất huy động giảm nhanh hơn lãi cho vay sẽ đỡ biên lãi; lu
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên 09/11/2026, giá đóng cửa phiên 06/11 làm mốc. Giá tham chiếu của HPA, VNM, GVR điều chỉnh vào ngày giao dịch không hưởng quyền.
-Nhà đầu tư cá nhân đang giữ 50-55% cổ phiếu. Giữ nguyên, không mua đuổi chứng khoán, bất động sản sau phiên tăng 2-5%; hạ về 40-50% nếu VN-Index đóng cửa dưới 1.715 điểm.
+Nhà đầu tư cá nhân đang giữ cổ phiếu. Giữ nguyên, không mua đuổi chứng khoán, bất động sản sau phiên tăng 2-5%; mốc VN-Index cần theo dõi là 1.715 điểm.
 Nhà đầu tư đang giữ FPT. Không bình quân giá xuống khi khối ngoại còn bán ròng; đặt lại kế hoạch khi giá đóng cửa trên 53.000 đồng.
 Doanh nghiệp có nhu cầu vay VND kỳ hạn 3-6 tháng. Theo dõi lãi suất liên ngân hàng sau ngày 09/11 để đàm phán lại lãi vay khi tiền hoán đổi vào hệ thống.
-Kết luận: thị trường giảm theo thế giới nhưng giữ được vùng 1.720-1.730 và khối ngoại đã quay lại mua, nên giữ tỷ trọng 50-55%, chưa nâng; nâng khi chỉ số đóng cửa trên 1.740 điểm với khớp lệnh từ 15.000 tỷ đồng, hạ khi đóng cửa dưới 1.715 điểm. Bảng khuyến nghị chuyển FPT sang Đứng ngoài, thêm VND ở dạng thăm dò khi giá lùi.
+Kết luận: thị trường giảm theo thế giới nhưng giữ được vùng 1.720-1.730 và khối ngoại đã quay lại mua, nên giữ nguyên tỷ trọng, chưa nâng; nâng khi chỉ số đóng cửa trên 1.740 điểm với khớp lệnh từ 15.000 tỷ đồng, hạ khi đóng cửa dưới 1.715 điểm. Bảng khuyến nghị chuyển FPT sang Đứng ngoài, thêm VND ở dạng thăm dò khi giá lùi.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 06/11 – 19/11/2026
@@ -497,7 +497,7 @@ Thấp
 16%
 40%
 11%
-Phiên 09/11: VN-Index đóng cửa trên 1.740 điểm với khớp lệnh HOSE từ 15.000 tỷ đồng là tín hiệu nâng tỷ trọng; dưới 1.715 điểm là hạ về 40-50%.
+Phiên 09/11: VN-Index đóng cửa trên 1.740 điểm với khớp lệnh HOSE từ 15.000 tỷ đồng là tín hiệu nâng tỷ trọng; mốc VN-Index cần theo dõi là 1.715 điểm.
 Khối ngoại có mua ròng phiên thứ hai không; quay lại bán ròng trên 500 tỷ đồng là kịch bản Tiêu cực.
 Kết quả phiên hoán đổi USD/VND 06/11 và lãi suất qua đêm sau 09/11: dưới 4% là tiền đã vào hệ thống.
 Chỉ số chip SOX và cổ phiếu FPT: FPT đóng cửa trên 53.000 đồng mới xét lại.

@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Năm 19/11/2026
-Kết luận: VN-Index thủng 1.690 chủ yếu vì VIC, còn 54,3% số mã đóng cửa trên giá bình quân, nên hạ về 35% theo kỷ luật bằng cách bán NLG, giảm một nửa VHM, không bán tháo. Giữ 35%; trở lại 40% khi đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân, hạ về 30% nếu đóng cửa dưới 1.660 điểm.
+Kết luận: VN-Index thủng 1.690 chủ yếu vì VIC, còn 54,3% số mã đóng cửa trên giá bình quân, nên hạ tỷ trọng theo kỷ luật bằng cách bán NLG, giảm một nửa VHM, không bán tháo. Hai mốc VN-Index cần theo dõi: 1.705 điểm và 1.660 điểm.
 VN-Index 19/11
 1.689,62
 -13,39 điểm, -0,79%
@@ -23,10 +23,10 @@ Thủng 1.690 vì một mã
 VIC lấy đi 8,11 trong 13,39 điểm; 54,3% số mã vẫn đóng cửa trên giá bình quân.
 Khối ngoại bán phiên thứ ba
 -996,5 tỷ, FPT 271,3 tỷ; ba phiên cộng dồn -2.470,5 tỷ.
-Hạ về 35%, không bán tháo
-Bán NLG, giảm một nửa VHM; trên 1.705 trở lại 40%, dưới 1.660 hạ về 30%.
+Hạ tỷ trọng, không bán tháo
+Bán NLG, giảm một nửa VHM; trên 1.705 nâng tỷ trọng; mốc VN-Index cần theo dõi là 1.660 điểm.
 Tóm tắt
-Kết luận: thị trường xấu ở nhóm trụ chứ chưa xấu ở số đông; VN-Index đóng cửa 1.689,62 điểm, thủng ngưỡng 1.690 nên hạ tỷ trọng về 35% theo kỷ luật bằng cách bán NLG và giảm một nửa VHM, nhưng không bán tháo vì 54,3% số mã đóng cửa trên giá bình quân và thẻ đáy vẫn ở mức Xác nhận đáy.
+Kết luận: thị trường xấu ở nhóm trụ chứ chưa xấu ở số đông; VN-Index đóng cửa 1.689,62 điểm; mốc VN-Index cần theo dõi là 1.690 điểm.
 Điểm chính của phiên
 VN-Index
 -0,79%
@@ -143,10 +143,10 @@ Khối ngoại ba phiên
 -2.470,5 tỷ
 Ngân hàng bị bán ròng
 411,2 tỷ
-Kết luận: phiên 19/11 xấu ở chỉ số nhưng tốt hơn ở độ rộng, nên hạ về 35% đúng ngưỡng đã đặt mà không bán tháo thêm; chỉ hạ tiếp về 30% nếu đóng cửa dưới 1.660 điểm. Vì sao chỉ số và số đông đi ngược nhau: VN-Index tính theo vốn hóa, nên một mã lớn như VIC giảm 2,04% đã lấy đi 8,11 điểm, hơn 60% mức giảm; bỏ VIC ra, chỉ số chỉ mất khoảng 5,3 điểm. Giống một lớp học có điểm trung bình tụt vì một bạn rất nặng điểm bị điểm kém, trong khi phần lớn lớp làm bài khá hơn hôm qua. Dòng tiền đang vào đâu: nhóm vừa và nhỏ được mua lại cuối phiên (VNMidcap 59%, VNSmallcap 58% số mã trên giá bình quân), hóa chất, bán lẻ, hàng không (HVN +4,05%), điện (POW +1,12%). Rút khỏi đâu: công nghệ (-2,67% bình quân mỗi mã, FPT bị bán 271,3 tỷ), bất động sản nhóm Vin, ngân hàng bị khối ngoại bán 411,2 tỷ. Diễn biến này xác nhận xu hướng giảm của các phiên gần đây về điểm số (tuần này -2,61%) nhưng bác bỏ kịch bản bán tháo diện rộng: tỷ lệ mã trên giá bình quân tăng từ 43,0% lên 54,3%, khớp lệnh giảm 16,4% cho thấy người bán đã thưa. Theo dõi phiên 20/11: VN-Index có lấy lại 1.690 điểm không, và tỷ lệ mã trên giá bình quân có giữ trên 50% thêm một phiên không; giữ được thì đó là điều kiện mua thăm dò.
+Kết luận: phiên 19/11 xấu ở chỉ số nhưng tốt hơn ở độ rộng, nên hạ tỷ trọng đúng ngưỡng đã đặt mà không bán tháo thêm; mốc VN-Index cần theo dõi là 1.660 điểm. Vì sao chỉ số và số đông đi ngược nhau: VN-Index tính theo vốn hóa, nên một mã lớn như VIC giảm 2,04% đã lấy đi 8,11 điểm, hơn 60% mức giảm; bỏ VIC ra, chỉ số chỉ mất khoảng 5,3 điểm. Giống một lớp học có điểm trung bình tụt vì một bạn rất nặng điểm bị điểm kém, trong khi phần lớn lớp làm bài khá hơn hôm qua. Dòng tiền đang vào đâu: nhóm vừa và nhỏ được mua lại cuối phiên (VNMidcap 59%, VNSmallcap 58% số mã trên giá bình quân), hóa chất, bán lẻ, hàng không (HVN +4,05%), điện (POW +1,12%). Rút khỏi đâu: công nghệ (-2,67% bình quân mỗi mã, FPT bị bán 271,3 tỷ), bất động sản nhóm Vin, ngân hàng bị khối ngoại bán 411,2 tỷ. Diễn biến này xác nhận xu hướng giảm của các phiên gần đây về điểm số (tuần này -2,61%) nhưng bác bỏ kịch bản bán tháo diện rộng: tỷ lệ mã trên giá bình quân tăng từ 43,0% lên 54,3%, khớp lệnh giảm 16,4% cho thấy người bán đã thưa. Theo dõi phiên 20/11: VN-Index có lấy lại 1.690 điểm không, và tỷ lệ mã trên giá bình quân có giữ trên 50% thêm một phiên không; giữ được thì đó là điều kiện mua thăm dò.
 Giá khớp so với giá bình quân
 phiên 19/11
-Kết luận: số đông đã thôi bị bán đè, nên không bán tháo; chỉ mua thăm dò khi tỷ lệ này giữ trên 50% thêm một phiên. Có 204/376 mã HOSE đóng cửa trên giá bình quân, tức 54,3%, so với 45,1% hết phiên sáng (tốt hơn 9,2 điểm %) và 43,0% phiên 18/11 (tốt hơn 11,3 điểm %); tính theo giá trị, 42,1% so với 24,8% phiên 18/11. Nói đơn giản, giá đóng cửa của đa số mã cao hơn mức giá trung bình người mua đã trả trong ngày, tức lực mua mạnh dần về chiều. Theo nhóm vốn hóa: VN30 chỉ 10/30 mã (33%), VNMidcap 41/70 (59%), VNSmallcap 114/197 (58%), Ngoài chỉ số 39/79 (49%); nhóm trụ VN30 kéo tỷ lệ chung xuống trong khi nhóm vừa và nhỏ được mua lại. Thẻ đáy giữ bậc Xác nhận đáy: 9 đợt tương tự từ 10/2022, 85% số lần VN-Index cao hơn sau 20 phiên, lần xấu nhất -8,1%; dấu hiệu đang bật là VN30 dưới 35% số mã trên giá bình quân. Đọc chéo: đáy ngắn hạn theo độ rộng vẫn đứng nhưng chưa có xúc tác tiền tệ, nên giữ tỷ trọng thấp 35%.
+Kết luận: số đông đã thôi bị bán đè, nên không bán tháo; chỉ mua thăm dò khi tỷ lệ này giữ trên 50% thêm một phiên. Có 204/376 mã HOSE đóng cửa trên giá bình quân, tức 54,3%, so với 45,1% hết phiên sáng (tốt hơn 9,2 điểm %) và 43,0% phiên 18/11 (tốt hơn 11,3 điểm %); tính theo giá trị, 42,1% so với 24,8% phiên 18/11. Nói đơn giản, giá đóng cửa của đa số mã cao hơn mức giá trung bình người mua đã trả trong ngày, tức lực mua mạnh dần về chiều. Theo nhóm vốn hóa: VN30 chỉ 10/30 mã (33%), VNMidcap 41/70 (59%), VNSmallcap 114/197 (58%), Ngoài chỉ số 39/79 (49%); nhóm trụ VN30 kéo tỷ lệ chung xuống trong khi nhóm vừa và nhỏ được mua lại. Thẻ đáy giữ bậc Xác nhận đáy: 9 đợt tương tự từ 10/2022, 85% số lần VN-Index cao hơn sau 20 phiên, lần xấu nhất -8,1%; dấu hiệu đang bật là VN30 dưới 35% số mã trên giá bình quân. Đọc chéo: đáy ngắn hạn theo độ rộng vẫn đứng nhưng chưa có xúc tác tiền tệ, nên giữ tỷ trọng hiện tại.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 20/11
 Cơ sở
@@ -158,8 +158,8 @@ Nhóm Vin ngừng bị bán, tỷ lệ mã trên giá bình quân giữ trên 50
 Tiêu cực
 1.660 - 1.680 điểm
 Khối ngoại bán ròng trên 1.000 tỷ phiên thứ tư, Hang Seng và lợi suất Mỹ tiếp tục gây sức ép; VIC, ngân hàng giảm tiếp, đáy trong phiên 1.683,43 bị thủng.
-Mốc xác nhận: đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân là kịch bản Tích cực và là điều kiện trở lại 40%; đóng cửa dưới 1.680 điểm nghiêng về Tiêu cực, dưới 1.660 điểm thì hạ về 30%. Tín hiệu sớm: hết phiên sáng tỷ lệ mã trên giá bình quân dưới 40% nghiêng về Tiêu cực, trên 55% nghiêng về Tích cực (ngưỡng TVN).
-Kết luận: hạ tỷ trọng cổ phiếu về 35% trong phiên 20/11 bằng cách bán NLG và giảm một nửa VHM, giữ nguyên các vị thế còn lại; không bán tháo và chưa mua mới. Trở lại 40% khi VN-Index đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân; hạ về 30% nếu đóng cửa dưới 1.660 điểm (ngưỡng cũ là hạ về 35% dưới 1.690 và trở lại 45% trên 1.727; đổi vì ngưỡng 1.690 đã thực hiện, bậc kế tiếp lấy mức gãy 1.705 của phiên 18/11). Thẻ đáy vẫn ở Xác nhận đáy, lịch sử 85% số lần cao hơn sau 20 phiên nhưng 69% số lần còn một đáy thấp hơn trong 10 phiên, nên chỉ mua thăm dò một phần ba khi tỷ lệ mã trên giá bình quân giữ trên 50% thêm một phiên; không dùng ký quỹ khi khối ngoại còn bán ròng ba phiên liền và Fed còn nghiêng về tăng lãi suất ngày 09/12.
+Mốc xác nhận: đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân là kịch bản Tích cực và là điều kiện trở lại 40%; đóng cửa dưới 1.680 điểm nghiêng về Tiêu cực; mốc VN-Index cần theo dõi là 1.660 điểm. Tín hiệu sớm: hết phiên sáng tỷ lệ mã trên giá bình quân dưới 40% nghiêng về Tiêu cực, trên 55% nghiêng về Tích cực (ngưỡng TVN).
+Kết luận: hạ tỷ trọng trong phiên 20/11 bằng cách bán NLG và giảm một nửa VHM, giữ nguyên các vị thế còn lại; không bán tháo và chưa mua mới. Nâng tỷ trọng khi VN-Index đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân; các mốc VN-Index cần theo dõi là 1.727 điểm, 1.690 điểm và 1.660 điểm. Thẻ đáy vẫn ở Xác nhận đáy, lịch sử 85% số lần cao hơn sau 20 phiên nhưng 69% số lần còn một đáy thấp hơn trong 10 phiên, nên chỉ mua thăm dò một phần ba khi tỷ lệ mã trên giá bình quân giữ trên 50% thêm một phiên; không dùng ký quỹ khi khối ngoại còn bán ròng ba phiên liền và Fed còn nghiêng về tăng lãi suất ngày 09/12.
 Chiến lược
 Mã
 Hành động
@@ -175,7 +175,7 @@ bán khi mở cửa 20/11 (đóng 23.200)
 không áp dụng
 không áp dụng
 ngay phiên 20/11
-Hạ tỷ trọng về 35% theo ngưỡng 1.690 đã đặt; NLG giảm 2,11% về 23.200 đồng, chỉ cách cắt lỗ 22.900 khoảng 1,3%, giá trị khớp chỉ 20,0 tỷ đồng; bất động sản giảm 1,04% bình quân mỗi mã, yếu thứ ba toàn sàn.
+Hạ tỷ trọng theo ngưỡng 1.690 đã đặt; NLG giảm 2,11% về 23.200 đồng, chỉ cách cắt lỗ 22.900 khoảng 1,3%, giá trị khớp chỉ 20,0 tỷ đồng; bất động sản giảm 1,04% bình quân mỗi mã, yếu thứ ba toàn sàn.
 Quốc hội biểu quyết Luật Đất đai, Luật Nhà ở sửa đổi trong đợt 2 ngày 20-21/11 có thể kéo bất động sản hồi; không mua lại trong 10 phiên nếu không có dữ kiện mới.
 VHM
 Giảm tỷ trọng
@@ -250,11 +250,11 @@ Giá cách cắt lỗ 68.800 khoảng 1,9%; đóng cửa dưới mức đó thì
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 20/11/2026, giá đóng cửa phiên 19/11 làm mốc. NLG, FPT, CTG, VPB để trống mục tiêu, cắt lỗ vì là lệnh bán hoặc quan điểm đứng ngoài. Tiếp tục giữ: MSN.
-Nhà đầu tư cá nhân: hạ tỷ trọng cổ phiếu về 35% bằng cách bán NLG và giảm một nửa VHM; trở lại 40% khi VN-Index đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân, hạ về 30% nếu dưới 1.660 điểm.
+Nhà đầu tư cá nhân: hạ tỷ trọng bằng cách bán NLG và giảm một nửa VHM; nâng tỷ trọng khi VN-Index đóng cửa trên 1.705 điểm với hơn 50% số mã trên giá bình quân; mốc VN-Index cần theo dõi là 1.660 điểm.
 Người đang giữ HPG, MSN: đặt sẵn lệnh cắt ở 20.300 và 68.800 đồng; giá chỉ cách 0,7% và 1,9%.
 Doanh nghiệp xây dựng, vật liệu: chuẩn bị hồ sơ nghiệm thu, thanh toán sớm vì giải ngân đầu tư công phải tăng tốc khoảng 2,7 lần nhịp hiện tại trong sáu tuần cuối năm.
 Doanh nghiệp xuất khẩu dây thép: rà soát xuất xứ nguyên liệu và hồ sơ chứng minh sản xuất vì Ukraine mở điều tra chống lẩn tránh thuế với dây thép Việt Nam.
-Tổng hợp: VN-Index thủng 1.690 chủ yếu vì VIC, khối ngoại bán phiên thứ ba, nên hạ về 35% bằng cách bán NLG và giảm một nửa VHM; độ rộng đã tốt lên 54,3% nên không bán tháo; trên 1.705 trở lại 40%, dưới 1.660 hạ về 30%.
+Tổng hợp: VN-Index thủng 1.690 chủ yếu vì VIC, khối ngoại bán phiên thứ ba, nên hạ tỷ trọng bằng cách bán NLG và giảm một nửa VHM; độ rộng đã tốt lên 54,3% nên không bán tháo; trên 1.705 nâng tỷ trọng; mốc VN-Index cần theo dõi là 1.660 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 20/11 – 03/12/2026

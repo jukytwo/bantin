@@ -397,7 +397,7 @@ const TinMoi = (() => {
       (o.lam ? '<div style="font-size:14.5px;line-height:1.55;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)"><b>Anh/Chị làm gì:</b> ' + esc(o.lam) + "</div>" : "") +
       (o.ky ? '<div class="sm mute" style="margin-top:6px">' + esc(o.ky) + "</div>" : "") + "</section>";
   }
-  function klTT(ed) { var h = ed ? hanhDongEd(ed) : ""; return h ? "Tỷ trọng theo " + edTen(ed) + ": " + h.charAt(0).toLowerCase() + h.slice(1) + "." : ""; }
+  function klTT(ed) { var h = ed ? hanhDongEd(ed) : ""; return h ? (/%/.test(h) ? "Tỷ trọng theo " + edTen(ed) + ": " + h.charAt(0).toLowerCase() + h.slice(1) : h + " (" + edTen(ed) + ")") + "." : ""; }
   function vni20(TC) {   /* % VN-Index sau 20 phiên, từ chuỗi vni của toan_canh_mobile */
     var v = TC && TC.vni, c = (TC && TC.vni_cot || []).indexOf("dong_cua"); if (!Array.isArray(v) || c < 0 || v.length < 21) return null;
     var a = +v[v.length - 21][c], b = +v[v.length - 1][c]; return a > 0 && b > 0 ? (b / a - 1) * 100 : null;
@@ -413,7 +413,7 @@ const TinMoi = (() => {
     if (xu && T != null && T > -50 && cao(td.day)) k = /bán tháo/i.test(td.day) ? "Thị trường yếu: đã có pha bán tháo nhưng chưa xác nhận đáy, cả theo phiên lẫn theo tuần." : "Thị trường yếu: thước theo phiên đã thấy dấu hiệu tạo đáy, nhưng thước theo tuần thì chưa.";
     else if (le && T != null && T < 50 && cao(td.dinh)) k = /hưng phấn|suy yếu/i.test(td.dinh) ? "Thị trường còn mạnh: theo phiên đã thấy dấu hiệu nóng, nhưng đó chưa phải tín hiệu bán." : "Thị trường còn mạnh: thước theo phiên đã thấy dấu hiệu tạo đỉnh, nhưng thước theo tuần thì chưa.";
     var D = LB && LB.da_thi_truong, tt = String(X.da_tt || ""), ls = D && D.lich_su_26_tuan_pct && D.lich_su_26_tuan_pct[tt], n = D && D.lich_su_so_tuan && D.lich_su_so_tuan[tt], all = D && D.lich_su_26_tuan_pct && D.lich_su_26_tuan_pct["Tất cả các tuần"], nd = theDay(R0, null);
-    return { kl: k, y: [nkKet(X, dh), nd.split(/; tỷ trọng đổi/)[0].replace(/\.?$/, nd ? "." : ""),
+    return { kl: k, y: [nkKet(X, dh), nd.split(/; (?:tỷ trọng đổi|(?:hai |các )?mốc VN-Index)/)[0].replace(/\.?$/, nd ? "." : ""),
       ls != null && n >= 30 ? "Trong " + num(n) + " tuần ở trạng thái “" + tt + "” từ 2020 (các tuần liền nhau, không phải từng ấy lần độc lập), VN-Index sau 26 tuần bình quân " + sg(ls, 1) + "%" + (all != null ? ", so với " + sg(all, 1) + "% tính trên mọi tuần" : "") + "." : ""],
       lam: klTT(ed) + (T != null && T > -50 && xu ? " Chưa mua thêm chỉ vì thấy nhiều người sợ." : "") };
   }
@@ -491,7 +491,7 @@ const TinMoi = (() => {
     var x = R0 && R0.the_day; if (!x || typeof x !== "object") return "";
     var b = [["đáy", x.day], ["đỉnh", x.dinh]].filter(function (v) { return typeof v[1] === "string" && v[1] && !/^(?:chưa có|theo dõi)$/i.test(v[1]); }).map(function (v) { return "thang tạo " + v[0] + " đang ở bậc “" + v[1] + "”"; }).join(", "); if (!b) return "";
     var hd = ed ? hanhDongEd(ed) : "";
-    return "Đo theo từng phiên" + (x.ngay ? " (" + x.ngay + ")" : "") + " thì " + b + ". Thang này nói về xác suất 20 phiên tới, không phải lệnh mua bán; tỷ trọng đổi theo bộ mốc của bản tin" + (hd ? ": " + hd.charAt(0).toLowerCase() + hd.slice(1) : "") + ".";
+    return "Đo theo từng phiên" + (x.ngay ? " (" + x.ngay + ")" : "") + " thì " + b + ". Thang này nói về xác suất 20 phiên tới, không phải lệnh mua bán; " + (hd && !/%/.test(hd) ? hd.charAt(0).toLowerCase() + hd.slice(1) : "tỷ trọng đổi theo bộ mốc của bản tin" + (hd ? ": " + hd.charAt(0).toLowerCase() + hd.slice(1) : "")) + ".";
   }
   function khongDau(t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d"); }   /* tìm số cũ không cần gõ dấu */
   function cap(t) { t = String(t || "").trim(); return t.charAt(0).toUpperCase() + t.slice(1); }
@@ -689,19 +689,27 @@ const TinMoi = (() => {
   function gonVe(a, n) { var o = "", i = 0; for (; i < a.length; i++) { var t = o ? o + "; " + a[i] : a[i]; if (o && t.length > n) break; o = t; } return o.replace(/[;,.\s]+$/, ""); }
   function edTruong(j, k) { var v = j ? j[k] : null; if (v == null && j && j.snap) v = j.snap[k]; return v; }
   function soMoc(v) { var x = typeof v === "number" ? v : +String(v == null ? "" : v).replace(/\s|điểm/g, "").replace(/\./g, "").replace(",", "."); return isFinite(x) && x > 0 ? x : null; }
-  function hdCT(j) { var H = edTruong(j, "hanh_dong"); return H && typeof H === "object" && !Array.isArray(H) && H.giu != null && String(H.giu).trim() ? H : null; }
-  function hdVe(H, k) { var a = H[k]; return Array.isArray(a) && a[0] != null && String(a[0]).trim() && soMoc(a[1]) ? [a[0], soMoc(a[1])] : null; }
+  function hdCT(j) { var H = edTruong(j, "hanh_dong"); return H && typeof H === "object" && !Array.isArray(H) && (H.khong_ty || H.giu != null && String(H.giu).trim()) ? H : null; }   /* khong_ty (01/01/2027): bản công khai chỉ ghi hai mốc, không ghi số tỷ trọng */
+  function hdVe(H, k) { var a = H[k]; return Array.isArray(a) && (H.khong_ty || a[0] != null && String(a[0]).trim()) && soMoc(a[1]) ? [a[0], soMoc(a[1])] : null; }
   function tyLe(s) { s = String(s).trim().replace(/\s*[-–]\s*/, "–"); return /%$/.test(s) ? s : s + "%"; }
   /* câu hành động của một số bản tin: snap.hanh_dong trước, không có thì tách từ câu kết luận (hanhDong) */
+  /* 01/01/2027: câu "Hai mốc VN-Index cần theo dõi: 1.600 điểm và 1.540 điểm" của bản công khai (kho_public.bo_ty_trong) */
+  function mocTD(t) { var m = /mốc VN-Index cần theo dõi(?::| là) ((?:\d\.\d{3}(?:,\d+)? điểm(?:, | và )?)+)/i.exec(plain(t)); return m ? m[1].match(/\d\.\d{3}(?:,\d+)?/g) : []; }
+  function cauMoc(a) { if (!a.length) return ""; var d = a.map(function (x) { return x + " điểm"; }), c = d.pop(); return (a.length === 1 ? "Mốc" : a.length === 2 ? "Hai mốc" : "Các mốc") + " VN-Index cần theo dõi: " + (d.length ? d.join(", ") + " và " : "") + c; }
+  function nhanHD(h) { return /%/.test(h) ? "Hành động" : "Theo dõi"; }
+  function dongHD(h) { var i = h.indexOf(": "); return /%/.test(h) || i < 0 ? "<b>Hành động:</b> " + esc(h) : "<b>" + esc(h.slice(0, i)) + ":</b> " + esc(h.slice(i + 2)); }   /* câu hai mốc tự có nhãn, không lặp chữ */
   function hanhDongEd(j) {
-    var H = hdCT(j); if (!H) return j ? hanhDong(j.key) : "";
+    var H = hdCT(j); if (!H) return j ? hanhDong(j.key) || cauMoc(mocTD(j.key)) : "";
+    if (H.khong_ty) return cauMoc([hdVe(H, "len"), hdVe(H, "ve")].filter(Boolean).map(function (x) { return num(x[1], x[1] % 1 ? 2 : 0); })) || cauMoc(mocTD(j.key));
     var len = hdVe(H, "len"), ve = hdVe(H, "ve"), d = function (x) { return num(x, x % 1 ? Math.min(2, (String(x).split(".")[1] || "").length) : 0); };   /* giữ phần lẻ như câu kết luận ("1.689,84") */
     var dk = dkKey(j.key), dc = function (a, b) { return typeof a === "string" ? plain(a) : b; };   /* hanh_dong.dk_len, dk_ve (gói 10) đọc trước; số cũ thì tách từ câu kết luận */
     return "Giữ " + tyLe(H.giu) + " cổ phiếu" + (len ? veMoc("trên", d(len[1]), dc(H.dk_len, dk.len), tyLe(len[0])) : "") + (ve ? veMoc("dưới", d(ve[1]), dc(H.dk_ve, dk.ve), tyLe(ve[0])) : "");
   }
   /* ngưỡng vẽ trên biểu đồ VN-Index: snap.hanh_dong trước; dưới 2 mốc (câu chỉ tách được một vế) thì bổ sung từ câu kết luận (mocKey), bỏ mốc trùng */
   function mocEd(j) { var H = hdCT(j), o = []; if (H) { var len = hdVe(H, "len"), ve = hdVe(H, "ve"); if (len) o.push({ y: len[1], up: true }); if (ve) o.push({ y: ve[1], up: false }); }
-    if (o.length < 2 && j) mocKey(j.key).forEach(function (m) { if (o.length < 2 && !o.some(function (x) { return x.y === m.y; })) o.push(m); }); return o; }
+    if (o.length < 2 && j) mocKey(j.key).forEach(function (m) { if (o.length < 2 && !o.some(function (x) { return x.y === m.y; })) o.push(m); });
+    if (o.length < 2 && j) { var td = mocTD(j.key).map(soMoc); if (td.length > 1) o = [{ y: td[0], up: true }, { y: td[1], up: false }]; }
+    return o; }
   /* tóm tắt ngắn của nhịp do bộ sinh ghi sẵn; rỗng thì nơi gọi rút câu bằng clause, ngan */
   function ttNgan(S, B) { var a = (B && B.tom_tat_ngan) || (S && S.tom_tat_ngan); return Array.isArray(a) ? a.filter(function (x) { return typeof x === "string"; }).map(function (x) { x = plain(tach(x)); return x ? cap(x.length > 140 ? cut(x, 140) : x).replace(/([^.…!?])$/, "$1.") : ""; }).filter(Boolean) : []; }
 
@@ -1151,7 +1159,7 @@ const TinMoi = (() => {
     var coG = sr.some(function (r) { return r.g != null; }), z = sr[sr.length - 1], doi = doiRo(sr);
     var mk = (moc || []).map(function (m) { return { y: m.y, c: m.up ? "var(--up)" : "var(--dn)", t: (m.up ? "trên " : "dưới ") + num(m.y, m.y % 1 ? 1 : 0) }; });
     return chBox({ alt: "VN-Index " + sr.length + " phiên" + (coG ? " và giá trị giao dịch HOSE gồm thỏa thuận" : "") + (doi ? ", từ 28/12 gồm 299 mã từ HNX" : ""), doi: doi, x: sr.map(function (r) { return r.d; }), lines: [{ v: sr.map(function (r) { return r.c; }), cls: "ln" }], bars: coG ? sr.map(function (r) { return r.g; }) : null, marks: mk }) +
-      '<div class="chl"><span><i style="background:var(--navy)"></i>VN-Index ' + sr.length + " phiên</span>" + (coG ? '<span><i style="background:var(--chart-axis)"></i>GTGD HOSE (gồm thỏa thuận), tỷ đồng</span>' : "") + (doi ? '<span><i class="doi"></i>từ 28/12 gồm 299 mã từ HNX</span>' : "") + (mk.length ? '<span><i style="background:var(--mute)"></i>Ngưỡng hành động của bản tin</span>' : "") + "</div>" +
+      '<div class="chl"><span><i style="background:var(--navy)"></i>VN-Index ' + sr.length + " phiên</span>" + (coG ? '<span><i style="background:var(--chart-axis)"></i>GTGD HOSE (gồm thỏa thuận), tỷ đồng</span>' : "") + (doi ? '<span><i class="doi"></i>từ 28/12 gồm 299 mã từ HNX</span>' : "") + (mk.length ? '<span><i style="background:var(--mute)"></i>Mốc của bản tin</span>' : "") + "</div>" +
       (z.k != null ? '<div class="sm mute" style="margin-top:4px">Phiên ' + esc(dmy(z.d)) + ": " + (z.g != null ? "GTGD HOSE " + num(z.g) + " tỷ, trong đó " : "") + "khớp lệnh " + num(z.k) + " tỷ.</div>" : "");
   }
   /* dòng phiên đang diễn ra (V1): ngày giao dịch 9:00–15:00, số trên trang còn là số chốt phiên trước */
@@ -1445,7 +1453,7 @@ const TinMoi = (() => {
       /* GoldenKey ý 3 (10/12/2026): dòng "Sai khi:" chỉ đọc trường tùy chọn sai_khi (gốc số hoặc snap; bd.snapshot chép từ C["sai_khi"]); không tự suy từ mốc hạ của hanh_dong (dòng Hành động đã ghi mốc đó) */
       var saiK = ed ? edTruong(ed, "sai_khi") : null; saiK = typeof saiK === "string" ? plain(saiK) : "";
       var cV = soCau(ed); if (cV) cV = '<div class="sm mute">Khuyến nghị theo mã: ' + esc(cV) + "</div>";   /* 28/12/2026: khách VIP chưa có bản đủ */
-      if (hd0 || rcT || cV) q.push(["", "Hành động", esc(hd0) + (hd0 && rcT ? "<br>" : "") + esc(rcT) + cV + (saiK ? '<div class="khi">Sai khi: ' + esc(tru(saiK)) + "</div>" : "")]);
+      if (hd0 || rcT || cV) q.push(["", hd0 ? nhanHD(hd0) : "Hành động", esc(hd0.replace(" cần theo dõi", "")) + (hd0 && rcT ? "<br>" : "") + esc(rcT) + cV + (saiK ? '<div class="khi">Sai khi: ' + esc(tru(saiK)) + "</div>" : "")]);
       /* V33 (anh Vũ duyệt 09/12/2026): bỏ thẻ "Bản tin mới nhất"; tiêu đề bản tin thành dòng mờ cạnh nút "Đọc bản tin", nhãn Mới chuyển sang nút */
       var L1 = '<section class="card hi"><h2 class="lab" style="margin-bottom:8px">Đọc nhanh</h2>' + q.map(function (x) { return '<div class="qi"><span class="e" aria-hidden="true"></span><div><b>' + x[1] + ".</b> " + x[2] + "</div></div>"; }).join("") +
         (ed ? '<div class="acts" style="margin-top:12px;align-items:center"><a class="btn pr" href="#bantin/' + ed._k + '">Đọc bản tin ›' + tmNhan(ed._k) + '</a><span class="sm mute bt1">' + esc(edNhan(ed)) + ": " + esc(tieuDe(ed)) + "</span></div>" : "") + "</section>";
@@ -1473,7 +1481,7 @@ const TinMoi = (() => {
       var sc = ed && ed.snap && ed.snap.scen || [], kbK = ed ? khiKB(ed, sc.length) : [];   /* GoldenKey ý 2: dòng "Khi:" khi bộ sinh có scen_khi */
       /* V33 (09/12/2026): tên thẻ theo loại bản tin; bản sáng viết cho chính phiên hôm đó nên không ghi "phiên tới" */
       var kbTen = ed && ed._k === "sang" ? "Kịch bản phiên " + (ed.date_short || "") : ed && ed._k === "tuan" ? "Kịch bản tuần tới · lập " + (ed.date_short || "") : "Kịch bản phiên kế tiếp · lập " + (ed && ed.date_short || "");
-      var kb = sc.length ? '<section class="card kb"><h2 class="lab" style="margin-bottom:8px">' + esc(kbTen) + '</h2>' + sc.map(function (s, i) { return dongKB(s, i, kbK); }).join("") + (hd0 ? '<div class="sm mute" style="margin-top:10px;line-height:1.45">Vùng trên là biên độ dự kiến của chỉ số. Đổi tỷ trọng theo một bộ mốc: ' + esc(hd0) + ".</div>" : "") + "</section>" : "";   /* Đánh giá 17/12 mục 3 */
+      var kb = sc.length ? '<section class="card kb"><h2 class="lab" style="margin-bottom:8px">' + esc(kbTen) + '</h2>' + sc.map(function (s, i) { return dongKB(s, i, kbK); }).join("") + (hd0 ? '<div class="sm mute" style="margin-top:10px;line-height:1.45">Vùng trên là biên độ dự kiến của chỉ số. ' + (/%/.test(hd0) ? 'Đổi tỷ trọng theo một bộ mốc: ' : '') + esc(hd0) + ".</div>" : "") + "</section>" : "";   /* Đánh giá 17/12 mục 3 */
       var wa = LL && LL.watch ? theoDoi(LL.watch, ed, LL) : [];
       if (!wa.length && ed && Array.isArray(ed.events)) wa = theoDoi(ed.events.filter(Array.isArray).slice(0, 8).map(function (e) { return (e[0] || "") + " " + (e[1] || ""); }), null, ed);   /* gói 10: vế của nhịp đã qua hết thì lấy lịch của bản tin */
       var wt = wa.length ? '<section class="card"><h2 class="lab" style="margin-bottom:6px">Theo dõi tiếp</h2><div style="font-size:13.5px;line-height:1.55">' + esc(cap(gonVe(wa, 260))) + ".</div></section>" : "";
@@ -1545,7 +1553,7 @@ const TinMoi = (() => {
       /* C3d (16/11/2026): bỏ ảnh PNG nền trắng (chú thích sai, không có khối ngoại), thay bằng biểu đồ SVG theo màu nền; số chốt phiên theo C1 */
       var sr = vniSeries(TC, d[3]);
       var cu = btMoi(edx, LL);
-      var h = cu ? '<section class="card hi"><h2 class="lab" style="margin-bottom:6px">' + esc(cap(edTen(edx))) + ' đã ra sau nhịp này</h2><div style="font-size:15px;line-height:1.55;font-weight:600">' + esc(concl(edx)) + "</div>" + (hanhDongEd(edx) ? '<div style="font-size:14px;line-height:1.5;margin-top:6px"><b>Hành động:</b> ' + esc(hanhDongEd(edx)) + ".</div>" : "") + '<div class="acts" style="margin-top:10px"><a class="btn pr" href="#bantin/' + edx._k + '">Đọc bản tin ›</a></div></section>' : "";   /* gói 10 */
+      var h = cu ? '<section class="card hi"><h2 class="lab" style="margin-bottom:6px">' + esc(cap(edTen(edx))) + ' đã ra sau nhịp này</h2><div style="font-size:15px;line-height:1.55;font-weight:600">' + esc(concl(edx)) + "</div>" + (hanhDongEd(edx) ? '<div style="font-size:14px;line-height:1.5;margin-top:6px">' + dongHD(hanhDongEd(edx)) + ".</div>" : "") + '<div class="acts" style="margin-top:10px"><a class="btn pr" href="#bantin/' + edx._k + '">Đọc bản tin ›</a></div></section>' : "";   /* gói 10 */
       h += '<section class="card"><div class="lab">' + esc(LL.slot || "") + (String(LL.updated || "").slice(0, 10) !== vnNow().iso && String(LL.slot || "").indexOf(dmy(LL.updated)) < 0 ? " " + dmy(LL.updated) : "") + " · số đến " + soDen(LL) + " · đăng " + hm(LL.updated) + '</div><div class="hd" style="font-size:19px">' + rich(tach(LL.headline, ghi)) + '</div><div class="g2 g4" style="margin-top:12px">' +
         kpiChot(LL, TC).map(function (k) { return oKpi(k, TC, String(LL.updated || "").slice(0, 10)); }).join("") + "</div>" +   /* GoldenKey ý 1 */
         (sr ? chVNI(sr, edx ? mocEd(edx) : []) : "") + "</section>";
@@ -1579,14 +1587,14 @@ const TinMoi = (() => {
         var hdB = lechTT && edx ? (hanhDongEd(edx) || (tB != null ? "Giữ " + tB + "% cổ phiếu" : "")) : "";
         var dong = Object.keys(NDL).filter(function (k) { return ND[k] && !(k === "moc" && plain(ND[k]) === plain(LL.watch)); }).map(function (k) {
           if (k !== "hanh_dong" || khopTT) return ndDong(k);
-          var v = hdB ? esc(hdB) + ' <span class="mute">(theo ' + esc(edNhan(edx).toLowerCase()) + ")</span>"
+          var v = hdB ? esc(/%/.test(hdB) ? hdB : hdB.slice(hdB.indexOf(": ") + 2)) + ' <span class="mute">(theo ' + esc(edNhan(edx).toLowerCase()) + ")</span>"
             : 'xem <a href="#bantin' + (edx ? "/" + esc(edx._k) : "") + '">' + (edx ? esc(edNhan(edx).toLowerCase()) : "bản tin mới nhất") + "</a> (tỷ trọng, mốc theo bản tin)";
-          return "<li><b>" + NDL[k] + ":</b> " + v + "</li>";
+          return "<li><b>" + (hdB && !/%/.test(hdB) ? "Hai mốc VN-Index" : NDL[k]) + ":</b> " + v + "</li>";
         });
         /* Đánh giá 17/12 mục 3: một bộ mốc cho cả app: mốc đổi tỷ trọng là của bản tin; Cơ sở, Tích cực, Tiêu cực của nhịp luôn ghi là mốc kỹ thuật trong phiên và dẫn về bộ mốc chung */
         var hdChung = edx ? hanhDongEd(edx) : "";
         /* gói 10: bản tin đã ra sau nhịp thì cả khối gập lại và nói rõ viết trước bản tin, để mốc cũ (1.640) không đứng ngang mốc mới (1.600) */
-        h += '<section class="card"' + (cu ? ' style="padding:4px 14px"' : "") + ">" + (cu ? '<details class="ndcu"><summary>' + esc(LBL.nhan_dinh || "Nhận định") + " lúc " + hm(LL.updated) + ", viết trước " + esc(edTen(edx)) + "</summary>" : '<h2 class="lab" style="margin-bottom:6px">' + esc(LBL.nhan_dinh || "Nhận định") + " · mốc kỹ thuật trong phiên</h2>") + '<ul class="b">' + dong.join("") + "</ul>" + (cu ? '<div class="sm mute" style="margin:8px 0 10px;line-height:1.5">Mốc và tỷ trọng ở đoạn trên đã được thay bằng bộ mốc của ' + esc(edTen(edx)) + " ở đầu màn.</div></details>" : "") + (hdChung && !cu ? '<div class="sm" style="margin-top:8px;line-height:1.5"><b>Mốc đổi tỷ trọng dùng chung:</b> ' + esc(hdChung) + ' <span class="mute">(' + esc(edNhan(edx, " ").toLowerCase()) + "). Các mốc kỹ thuật ở trên chỉ để theo dõi trong phiên.</span></div>" : "") + "</section>";
+        h += '<section class="card"' + (cu ? ' style="padding:4px 14px"' : "") + ">" + (cu ? '<details class="ndcu"><summary>' + esc(LBL.nhan_dinh || "Nhận định") + " lúc " + hm(LL.updated) + ", viết trước " + esc(edTen(edx)) + "</summary>" : '<h2 class="lab" style="margin-bottom:6px">' + esc(LBL.nhan_dinh || "Nhận định") + " · mốc kỹ thuật trong phiên</h2>") + '<ul class="b">' + dong.join("") + "</ul>" + (cu ? '<div class="sm mute" style="margin:8px 0 10px;line-height:1.5">Mốc ở đoạn trên đã được thay bằng bộ mốc của ' + esc(edTen(edx)) + " ở đầu màn.</div></details>" : "") + (hdChung && !cu ? '<div class="sm" style="margin-top:8px;line-height:1.5"><b>Mốc dùng chung:</b> ' + esc(hdChung) + ' <span class="mute">(' + esc(edNhan(edx, " ").toLowerCase()) + "). Các mốc kỹ thuật ở trên chỉ để theo dõi trong phiên.</span></div>" : "") + "</section>";
       }
       var rest = Object.keys(S).filter(function (k) { return k !== "tom_tat" && k !== "tom_tat_ngan" && (k !== "nhan_dinh_ma" || (L._vip && laVIP())) && !(k === "nhan_dinh" && ndObj) && co(S[k]); });   /* 2d: VIP (vé còn hạn, dữ liệu từ p/nhip_ma) thấy Nhịp theo mã */   /* D8 (13/12/2026): nhan_dinh_ma (Nhịp theo mã, VIP) không in dù live.json chưa gỡ; lớp chặn thứ hai sau go_nhan_dinh_ma lúc dựng */
       if (rest.length) h += '<section class="card" style="padding:4px 14px">' + rest.map(function (k) { var v = S[k]; return '<details' + (k === "nhan_dinh" ? " open" : "") + "><summary>" + esc(LBL[k] || (k === "nhan_dinh_ma" ? "Nhận định theo mã" : k)) + '</summary><ul class="b" style="margin-bottom:10px">' + (Array.isArray(v) ? v : [v]).map(function (x) { return "<li>" + nd(x) + "</li>"; }).join("") + "</ul></details>"; }).join("") + "</section>";
@@ -1670,7 +1678,7 @@ const TinMoi = (() => {
       var h = list.map(function (j, iJ) {
         var hdJ = iJ ? "" : hanhDongEd(j);   /* gói 11: số mới nhất ghi luôn việc cần làm */
         var f = j.files || {}, co = [f.nghe ? "có bản nghe" : "", f.clip ? "có clip" : "", f.full || (dauVIP() && (j.khoa_tep || []).indexOf("pdf") >= 0) ? "có PDF" : ""].filter(Boolean).join(" · ");
-        return '<a class="card' + (iJ ? "" : " hi") + '" href="#bantin/' + j._k + '"><div class="row"><span class="tmw"><span class="lab">' + esc(edNhan(j)) + '</span>' + tmNhan(j._k) + '</span><span class="sm mute">' + hm(j.updated) + '</span></div><div class="hd">' + esc(tieuDe(j)) + '</div><div class="sm mute" style="margin-top:6px;font-size:13px;line-height:1.5">' + esc(concl(j)) + "</div>" + (hdJ ? '<div style="font-size:14px;line-height:1.5;margin-top:6px"><b>Hành động:</b> ' + esc(hdJ) + ".</div>" : "") + (co ? '<div class="sm mute" style="margin-top:6px">' + co + "</div>" : "") + "</a>";
+        return '<a class="card' + (iJ ? "" : " hi") + '" href="#bantin/' + j._k + '"><div class="row"><span class="tmw"><span class="lab">' + esc(edNhan(j)) + '</span>' + tmNhan(j._k) + '</span><span class="sm mute">' + hm(j.updated) + '</span></div><div class="hd">' + esc(tieuDe(j)) + '</div><div class="sm mute" style="margin-top:6px;font-size:13px;line-height:1.5">' + esc(concl(j)) + "</div>" + (hdJ ? '<div style="font-size:14px;line-height:1.5;margin-top:6px">' + dongHD(hdJ) + ".</div>" : "") + (co ? '<div class="sm mute" style="margin-top:6px">' + co + "</div>" : "") + "</a>";
       }).join("");
       /* D10 (13/12/2026): khóa theo ngày của số (edIso), không theo ngày cập nhật: bản tin sửa lại sang hôm sau thì số đang hiện hành không lặp trong Số cũ */
       var cur = {}; list.forEach(function (j) { cur[edIso(j) + j._k] = 1; });

@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Tư 02/12/2026
-Kết luận: trụ bị bán đè, khối ngoại bán ròng 1.510,6 tỷ đồng và VN30 chỉ còn 6/30 mã trên giá bình quân, nhưng nhóm vừa và nhỏ vẫn giữ được, nên phiên 03/12 giữ 30% cổ phiếu, không mua thêm. Giữ TCB thăm dò, FPT, POW; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm.
+Kết luận: trụ bị bán đè, khối ngoại bán ròng 1.510,6 tỷ đồng và VN30 chỉ còn 6/30 mã trên giá bình quân, nhưng nhóm vừa và nhỏ vẫn giữ được, nên phiên 03/12 giữ nguyên tỷ trọng, không mua thêm. Giữ TCB thăm dò, FPT, POW; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm.
 VN-Index 02/12
 1.669,74
 -6,33 điểm, -0,38%
@@ -23,10 +23,10 @@ Trụ bị bán đè
 VN30 còn 6/30 mã trên giá bình quân, hôm qua 25/30.
 Khối ngoại bán qua thỏa thuận
 -1.510,6 tỷ; riêng HDB -844,5 tỷ.
-Giữ 30% cổ phiếu
-Không mua thêm; về 25% dưới 1.640.
+Giữ nguyên tỷ trọng
+Không mua thêm; mốc VN-Index cần theo dõi là 1.640 điểm.
 Tóm tắt
-Kết luận quan trọng nhất: các trụ bị bán đè chứ thị trường chưa bán tháo, nên giữ 30% cổ phiếu và không mua thêm trong phiên 03/12. VN-Index mất 6,33 điểm (-0,38%) về 1.669,74 sau khi có lúc lên 1.689,23; trong rổ VN30 chỉ 6/30 mã đóng cửa trên giá bình quân, phiên 01/12 là 25/30, còn nhóm vừa và nhỏ VNSmallcap vẫn có 106/191 mã trên giá bình quân. Toàn sàn 48,2% số mã trên giá bình quân, kém phiên 01/12 (55,4%) nhưng tốt hơn hẳn phiên sáng (26,7%).
+Kết luận quan trọng nhất: các trụ bị bán đè chứ thị trường chưa bán tháo, nên giữ nguyên tỷ trọng và không mua thêm trong phiên 03/12. VN-Index mất 6,33 điểm (-0,38%) về 1.669,74 sau khi có lúc lên 1.689,23; trong rổ VN30 chỉ 6/30 mã đóng cửa trên giá bình quân, phiên 01/12 là 25/30, còn nhóm vừa và nhỏ VNSmallcap vẫn có 106/191 mã trên giá bình quân. Toàn sàn 48,2% số mã trên giá bình quân, kém phiên 01/12 (55,4%) nhưng tốt hơn hẳn phiên sáng (26,7%).
 Điểm chính của phiên
 Khối ngoại
 -1.510,6 tỷ
@@ -150,10 +150,10 @@ Tự doanh ròng HOSE phiên 02/12
 +681,3 tỷ
 Trong đó khớp lệnh
 +218,7 tỷ
-Kết luận: phiên 02/12 xấu với các trụ nhưng chưa phải bán tháo, nên giữ 30% cổ phiếu, không mua đuổi, và chỉ đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm (về 25%) hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên (lên 35%). Tiền phiên này rút khỏi ngân hàng, chứng khoán, công nghệ và các trụ VN30, chỉ còn 6/30 mã trong rổ đóng cửa trên giá bình quân so với 25/30 phiên 01/12; tiền vẫn ở lại nhóm vừa và nhỏ (VNSmallcap 106/191 mã trên giá bình quân), xây dựng, vật liệu và hàng công nghiệp. Vì sao chỉ số mất ít mà trụ bị bán nhiều: giá bình quân là mức giá trung bình người mua đã trả trong phiên; trụ đóng cửa dưới mức đó nghĩa là ai mua trong phiên đều đang lỗ, giống một buổi chợ mà người bán hạ giá dần về cuối. Diễn biến này bác bỏ cách đọc rằng nhịp tăng 23,43 điểm phiên 01/12 đã có tiền mới, vì khớp lệnh vẫn chỉ khoảng 86% bình quân 20 phiên; nhưng chưa bác bỏ nhịp hồi từ đáy 1.629,68 điểm ngày 26/11, vì toàn sàn còn 48,2% số mã trên giá bình quân. Điều thị trường chưa thấy: khối ngoại bán 1.510,6 tỷ nhưng tự doanh mua ròng 681,3 tỷ, tức có người đỡ ở ngân hàng như MBB, MSB, ACB. Phiên 03/12 cần theo dõi: VN30 giữ trên 1.756 điểm, khớp lệnh HOSE vượt 10.000 tỷ đồng và khối ngoại bán ròng dưới 500 tỷ (ngưỡng TVN).
+Kết luận: phiên 02/12 xấu với các trụ nhưng chưa phải bán tháo, nên giữ nguyên tỷ trọng, không mua đuổi, và chỉ đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên. Tiền phiên này rút khỏi ngân hàng, chứng khoán, công nghệ và các trụ VN30, chỉ còn 6/30 mã trong rổ đóng cửa trên giá bình quân so với 25/30 phiên 01/12; tiền vẫn ở lại nhóm vừa và nhỏ (VNSmallcap 106/191 mã trên giá bình quân), xây dựng, vật liệu và hàng công nghiệp. Vì sao chỉ số mất ít mà trụ bị bán nhiều: giá bình quân là mức giá trung bình người mua đã trả trong phiên; trụ đóng cửa dưới mức đó nghĩa là ai mua trong phiên đều đang lỗ, giống một buổi chợ mà người bán hạ giá dần về cuối. Diễn biến này bác bỏ cách đọc rằng nhịp tăng 23,43 điểm phiên 01/12 đã có tiền mới, vì khớp lệnh vẫn chỉ khoảng 86% bình quân 20 phiên; nhưng chưa bác bỏ nhịp hồi từ đáy 1.629,68 điểm ngày 26/11, vì toàn sàn còn 48,2% số mã trên giá bình quân. Điều thị trường chưa thấy: khối ngoại bán 1.510,6 tỷ nhưng tự doanh mua ròng 681,3 tỷ, tức có người đỡ ở ngân hàng như MBB, MSB, ACB. Phiên 03/12 cần theo dõi: VN30 giữ trên 1.756 điểm, khớp lệnh HOSE vượt 10.000 tỷ đồng và khối ngoại bán ròng dưới 500 tỷ (ngưỡng TVN).
 Giá khớp so với giá bình quân
 phiên 02/12
-Kết luận: phiên 02/12 xấu hơn phiên 01/12 nhưng tốt hơn hẳn phiên sáng, nghĩa là trụ bị bán đè còn nhóm vừa và nhỏ được mua lại trong phiên chiều; giữ 30% cổ phiếu, đổi kết luận khi tỷ lệ về dưới 40% (ngưỡng TVN). So với phiên sáng 02/12, tỷ lệ mã đóng cửa trên giá bình quân 48,2% so với 26,7%, tốt hơn (+21,6 điểm %); tính theo giá trị 33,0% so với 9,2%. So với phiên 01/12, tỷ lệ mã đóng cửa trên giá bình quân 48,2% so với 55,4%, xấu hơn (−7,2 điểm %); tính theo giá trị 33,0% so với 71,5%. Theo nhóm vốn hóa: VN30 6/30 (20%), VNMidcap 30/70 (43%), VNSmallcap 106/191 (55%), Ngoài chỉ số 36/78 (46%). Nhóm VN30 kéo tỷ lệ chung xuống: chỉ 6/30 mã trên giá bình quân, phiên 01/12 là 25/30, trong khi VNSmallcap lên 106/191 mã từ 102/190. Thẻ chu kỳ ở bậc có dấu hiệu tạo đáy ban đầu, chưa xác nhận, với tiền lớn bán đè và trụ bị bán đè vừa bật; 13 đợt tương tự từ 10/2022 cho 83% số lần VN-Index cao hơn sau 20 phiên nhưng 67% số lần còn một đáy thấp hơn trong 10 phiên. Có dấu hiệu tạo đáy ban đầu nhưng các trụ đang bị bán đè và chính sách chưa hạ giá vốn, nên chưa phải lúc dồn tiền.
+Kết luận: phiên 02/12 xấu hơn phiên 01/12 nhưng tốt hơn hẳn phiên sáng, nghĩa là trụ bị bán đè còn nhóm vừa và nhỏ được mua lại trong phiên chiều; giữ nguyên tỷ trọng, đổi kết luận khi tỷ lệ về dưới 40% (ngưỡng TVN). So với phiên sáng 02/12, tỷ lệ mã đóng cửa trên giá bình quân 48,2% so với 26,7%, tốt hơn (+21,6 điểm %); tính theo giá trị 33,0% so với 9,2%. So với phiên 01/12, tỷ lệ mã đóng cửa trên giá bình quân 48,2% so với 55,4%, xấu hơn (−7,2 điểm %); tính theo giá trị 33,0% so với 71,5%. Theo nhóm vốn hóa: VN30 6/30 (20%), VNMidcap 30/70 (43%), VNSmallcap 106/191 (55%), Ngoài chỉ số 36/78 (46%). Nhóm VN30 kéo tỷ lệ chung xuống: chỉ 6/30 mã trên giá bình quân, phiên 01/12 là 25/30, trong khi VNSmallcap lên 106/191 mã từ 102/190. Thẻ chu kỳ ở bậc có dấu hiệu tạo đáy ban đầu, chưa xác nhận, với tiền lớn bán đè và trụ bị bán đè vừa bật; 13 đợt tương tự từ 10/2022 cho 83% số lần VN-Index cao hơn sau 20 phiên nhưng 67% số lần còn một đáy thấp hơn trong 10 phiên. Có dấu hiệu tạo đáy ban đầu nhưng các trụ đang bị bán đè và chính sách chưa hạ giá vốn, nên chưa phải lúc dồn tiền.
 La bàn chu kỳ TVN
 tạm tính 02/12
 La bàn chu kỳ TVN: đà −87, trạng thái Đà xuống; tâm lý −57, mức Sợ hãi mạnh, vượt ngưỡng −50 từ −43 tuần trước (tạm tính). Chưa có tín hiệu hiện hành; VN-Index cần lấy lại 1.716,72 điểm, cao hơn mức đóng cửa 1.669,74 khoảng 2,8%. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -169,7 +169,7 @@ Tiêu cực
 1.630 - 1.655 điểm
 Trụ ngân hàng bị bán tiếp, khối ngoại bán ròng trên 1.000 tỷ phiên thứ hai, tỷ giá trung tâm vượt 25.750; VN-Index thử lại vùng đáy 1.629,68 điểm.
 Mốc phân định: VN30 trên 1.781 điểm kèm khớp lệnh HOSE trên 10.000 tỷ đồng xác nhận kịch bản tích cực; VN-Index đóng cửa dưới 1.655 điểm và dưới 40% số mã trên giá bình quân xác nhận kịch bản tiêu cực; giữa hai mốc là kịch bản cơ sở.
-Giữ tỷ trọng cổ phiếu 30% trong phiên 03/12, không mua thêm, không mua đuổi mã tăng trần. Lý do: thẻ chu kỳ báo dấu hiệu tạo đáy ban đầu, chưa xác nhận, với hai dấu hiệu mới bật là tiền lớn bán đè và trụ bị bán đè; lịch sử 13 đợt tương tự từ 10/2022 cho 83% số lần cao hơn sau 20 phiên nhưng 67% số lần còn một đáy thấp hơn trong 10 phiên. Giữ TCB thăm dò, FPT, POW; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên; về 25% nếu đóng cửa dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm, các ngưỡng giữ nguyên như bản 01/12. Chuẩn bị danh sách mua cho một phiên bán tháo có độ rộng dưới 25% số mã trên giá bình quân, khi đó mới giải ngân thêm.
+Giữ nguyên tỷ trọng trong phiên 03/12, không mua thêm, không mua đuổi mã tăng trần. Lý do: thẻ chu kỳ báo dấu hiệu tạo đáy ban đầu, chưa xác nhận, với hai dấu hiệu mới bật là tiền lớn bán đè và trụ bị bán đè; lịch sử 13 đợt tương tự từ 10/2022 cho 83% số lần cao hơn sau 20 phiên nhưng 67% số lần còn một đáy thấp hơn trong 10 phiên. Giữ TCB thăm dò, FPT, POW; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm. Chuẩn bị danh sách mua cho một phiên bán tháo có độ rộng dưới 25% số mã trên giá bình quân, khi đó mới giải ngân thêm.
 Chiến lược
 Mã
 Hành động
@@ -300,11 +300,11 @@ Thôi quan điểm khi giá đóng cửa trên 60.400 đồng.
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán; nhà đầu tư tự chịu trách nhiệm quyết định. Tiếp tục giữ quan điểm: NLG, SSI, CTG, VPB, HPG, VHM.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 03/12/2026, giá đóng cửa phiên 02/12 làm mốc; các mã Đứng ngoài để trống mục tiêu, cắt lỗ, cột cuối là điều kiện thôi quan điểm.
-Nhà đầu tư cá nhân: giữ 30% cổ phiếu, không mua thêm khi trụ đang bị bán đè; lập danh sách mua cho phiên bán tháo; liên kết tài khoản chứng khoán với VNeID trước hạn 31/12.
+Nhà đầu tư cá nhân: giữ nguyên tỷ trọng, không mua thêm khi trụ đang bị bán đè; lập danh sách mua cho phiên bán tháo; liên kết tài khoản chứng khoán với VNeID trước hạn 31/12.
 Khách hàng của PNJ và nhà đầu tư cổ phiếu PNJ: theo dõi công bố chính thức về chuyển đổi và phát hành riêng lẻ; phát biểu của lãnh đạo về lỗ hàng tháng mới là số quản trị, chưa soát xét.
 Doanh nghiệp xây dựng, vật liệu: chuẩn bị hồ sơ thanh toán khối lượng tháng 12 khi Chính phủ đòi giải ngân 100%, hiện mới 83,55% kế hoạch.
 Doanh nghiệp có nhu cầu vốn ngắn hạn: thanh khoản ngân hàng được giữ bằng hoán đổi 2 tỷ USD, nhưng lãi suất qua đêm còn quanh 6%; chưa nên chốt lãi vay dài hạn trước kỳ họp Fed 08-09/12.
-Kết luận: trụ bị bán đè nhưng thị trường chưa bán tháo; giữ 30% cổ phiếu, giữ TCB, FPT, POW, không mua thêm. Ba bằng chứng: VN30 chỉ còn 6/30 mã trên giá bình quân, khối ngoại bán ròng 1.510,6 tỷ đồng, nhưng nhóm vừa và nhỏ vẫn có 106/191 mã trên giá bình quân và tự doanh mua ròng 681,3 tỷ. Chính sách giữ thanh khoản bằng hoán đổi và dồn lực giải ngân đầu tư công, có lợi cho xây dựng, vật liệu; lợi suất Mỹ quanh 5% trước kỳ họp Fed 08-09/12 vẫn là lực cản chính với ngân hàng. Đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm (về 25%) hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên (lên 35%).
+Kết luận: trụ bị bán đè nhưng thị trường chưa bán tháo; giữ nguyên tỷ trọng, giữ TCB, FPT, POW, không mua thêm. Ba bằng chứng: VN30 chỉ còn 6/30 mã trên giá bình quân, khối ngoại bán ròng 1.510,6 tỷ đồng, nhưng nhóm vừa và nhỏ vẫn có 106/191 mã trên giá bình quân và tự doanh mua ròng 681,3 tỷ. Chính sách giữ thanh khoản bằng hoán đổi và dồn lực giải ngân đầu tư công, có lợi cho xây dựng, vật liệu; lợi suất Mỹ quanh 5% trước kỳ họp Fed 08-09/12 vẫn là lực cản chính với ngân hàng. Đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 02/12 – 15/12/2026
@@ -585,7 +585,7 @@ Cao
 16%
 40%
 11%
-Phiên 03/12: VN30 giữ trên 1.756 điểm và khớp lệnh HOSE vượt 10.000 tỷ đồng; VN-Index đóng cửa dưới 1.640 điểm thì về 25% cổ phiếu.
+Phiên 03/12: VN30 giữ trên 1.756 điểm và khớp lệnh HOSE vượt 10.000 tỷ đồng; mốc VN-Index cần theo dõi là 1.640 điểm.
 Khối ngoại: bán ròng dưới 500 tỷ đồng là đợt bán qua thỏa thuận HDB chỉ là giao dịch một lần (ngưỡng TVN); trên 1.000 tỷ phiên thứ hai là rút vốn thật.
 Tự doanh: tiếp tục mua ròng ngân hàng MBB, ACB thêm hai phiên là có lực đỡ ở trụ; quay sang bán ròng là tín hiệu xấu.
 La bàn chu kỳ TVN: đà −87 (Đà xuống), tâm lý −57 Sợ hãi mạnh (tạm tính); ngưỡng VN-Index cần lấy lại 1.716,72 điểm. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.

@@ -1,7 +1,7 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Năm 12/11/2026
 Khối ngoại bán ròng 876,5 tỷ đồng, riêng FPT chiếm 449,4 tỷ. Một cú sốc từ Nvidia hay một đợt rút vốn khỏi Việt Nam?
-Kết luận: cả hai, nhưng phần rút vốn diện rộng chưa xác nhận; giữ tỷ trọng cổ phiếu ở cận dưới 50%, không bắt đáy FPT, hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm, nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng. VN-Index giảm 12,15 điểm (-0,70%) về 1.734,75 điểm, VN30 giảm 0,85%. Khối ngoại bán ròng 876,5 tỷ đồng trên HOSE, mạnh nhất kể từ phiên 26/10; FPT chiếm 51% với 449,4 tỷ đồng, đúng đêm cổ phiếu Nvidia mất 8,6% ngoài giờ vì tin hội đồng quản trị bàn về vị trí CEO. Bỏ FPT ra vẫn còn khoảng 427 tỷ đồng bán ròng, nên không chỉ là chuyện một mã. Dấu hiệu đáng lo hơn điểm số: chỉ 28,4% giá trị khớp nằm ở mã đóng cửa trên giá bình quân, từ 66,6% phiên 11/11, tức bên bán chủ động về cuối phiên, nhất là ở VN30 (7/30 mã). Điểm đỡ: tự doanh quay sang mua ròng 324,8 tỷ đồng sau phiên bán 557,0 tỷ. Về tiền tệ, Ngân hàng Nhà nước chưa mua được USD vì tỷ giá liên ngân hàng 25.680-25.685 cao hơn giá mua 25.500, nên kênh bơm tiền đồng mới chưa chảy.
+Kết luận: cả hai, nhưng phần rút vốn diện rộng chưa xác nhận; giữ tỷ trọng cổ phiếu, không bắt đáy FPT; hai mốc VN-Index cần theo dõi là 1.756 điểm và 1.730 điểm. VN-Index giảm 12,15 điểm (-0,70%) về 1.734,75 điểm, VN30 giảm 0,85%. Khối ngoại bán ròng 876,5 tỷ đồng trên HOSE, mạnh nhất kể từ phiên 26/10; FPT chiếm 51% với 449,4 tỷ đồng, đúng đêm cổ phiếu Nvidia mất 8,6% ngoài giờ vì tin hội đồng quản trị bàn về vị trí CEO. Bỏ FPT ra vẫn còn khoảng 427 tỷ đồng bán ròng, nên không chỉ là chuyện một mã. Dấu hiệu đáng lo hơn điểm số: chỉ 28,4% giá trị khớp nằm ở mã đóng cửa trên giá bình quân, từ 66,6% phiên 11/11, tức bên bán chủ động về cuối phiên, nhất là ở VN30 (7/30 mã). Điểm đỡ: tự doanh quay sang mua ròng 324,8 tỷ đồng sau phiên bán 557,0 tỷ. Về tiền tệ, Ngân hàng Nhà nước chưa mua được USD vì tỷ giá liên ngân hàng 25.680-25.685 cao hơn giá mua 25.500, nên kênh bơm tiền đồng mới chưa chảy.
 Ngoại bán theo chủ đề
 FPT chiếm 449,4/876,5 tỷ đồng bán ròng, trùng cú sốc Nvidia.
 Bán đè cuối phiên
@@ -9,7 +9,7 @@ Chỉ 28,4% giá trị khớp ở mã trên giá bình quân, VN30 còn 14,4%.
 Vòi USD chưa chảy
 Liên ngân hàng 25.680, cao hơn giá mua 25.500 của NHNN.
 Tóm tắt
-Kết luận: phiên 12/11 xấu hơn điểm số cho thấy; giữ tỷ trọng cổ phiếu ở cận dưới 50%, không bắt đáy FPT và trụ VN30, hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm, nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng.
+Kết luận: phiên 12/11 xấu hơn điểm số cho thấy; giữ tỷ trọng cổ phiếu, không bắt đáy FPT và trụ VN30; hai mốc VN-Index cần theo dõi là 1.756 điểm và 1.730 điểm.
 Điểm chính của phiên
 Độ rộng HOSE
 102/203
@@ -114,10 +114,10 @@ Tự doanh ròng HOSE phiên 12/11
 Trong đó rổ VN30
 +114,1 tỷ đồng
 margin-top:12px
-Kết luận: phiên này xấu hơn điểm số cho thấy, nên giữ tỷ trọng ở cận dưới 50%, không bắt đáy FPT và trụ VN30; kết luận chuyển sang phòng thủ 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm, chuyển tích cực nếu lấy lại 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng. Chỉ số chỉ mất 0,70%, nhưng giá trị khớp ở mã đóng trên giá bình quân rơi từ 66,6% xuống 28,4%; giá bình quân giống mức giá trung bình mọi người đã mua trong ngày, nên đóng cửa dưới mức đó nghĩa là phần lớn người mua hôm nay đang lỗ và bên bán chủ động ép giá về cuối phiên. Lực ép nằm ở nhóm vốn hóa lớn: VN30 chỉ 7/30 mã trên giá bình quân, trong khi nhóm vốn hóa nhỏ vẫn 61,9%; đây là bán ở trụ, không phải bán tháo cả thị trường. Khối ngoại bán ròng 876,5 tỷ đồng, trong đó FPT 449,4 tỷ. Tự doanh làm ngược lại, mua ròng 324,8 tỷ đồng, nên VN-Index không mất sâu hơn. Điều thị trường có thể chưa thấy: khớp lệnh chỉ tăng 4,0% lên 10.347 tỷ, vẫn chỉ bằng 0,82 lần bình quân 20 phiên, tức người bán chưa hoảng, người mua chưa quay lại. Phiên 13/11 cần xem VN-Index có giữ 1.730 điểm và khối ngoại có giảm bán FPT. Câu đọng lại: điểm số giảm nhẹ, nhưng người mua trong phiên đã thua.
+Kết luận: phiên này xấu hơn điểm số cho thấy, nên giữ tỷ trọng, không bắt đáy FPT và trụ VN30; kết luận chuyển sang phòng thủ nếu VN-Index đóng cửa dưới 1.730 điểm, chuyển tích cực nếu lấy lại 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng. Chỉ số chỉ mất 0,70%, nhưng giá trị khớp ở mã đóng trên giá bình quân rơi từ 66,6% xuống 28,4%; giá bình quân giống mức giá trung bình mọi người đã mua trong ngày, nên đóng cửa dưới mức đó nghĩa là phần lớn người mua hôm nay đang lỗ và bên bán chủ động ép giá về cuối phiên. Lực ép nằm ở nhóm vốn hóa lớn: VN30 chỉ 7/30 mã trên giá bình quân, trong khi nhóm vốn hóa nhỏ vẫn 61,9%; đây là bán ở trụ, không phải bán tháo cả thị trường. Khối ngoại bán ròng 876,5 tỷ đồng, trong đó FPT 449,4 tỷ. Tự doanh làm ngược lại, mua ròng 324,8 tỷ đồng, nên VN-Index không mất sâu hơn. Điều thị trường có thể chưa thấy: khớp lệnh chỉ tăng 4,0% lên 10.347 tỷ, vẫn chỉ bằng 0,82 lần bình quân 20 phiên, tức người bán chưa hoảng, người mua chưa quay lại. Phiên 13/11 cần xem VN-Index có giữ 1.730 điểm và khối ngoại có giảm bán FPT. Câu đọng lại: điểm số giảm nhẹ, nhưng người mua trong phiên đã thua.
 Giá khớp so với giá bình quân
 phiên 12/11
-Kết luận: xấu cho trụ, trung tính cho nhóm vốn hóa nhỏ; giữ tỷ trọng ở cận dưới 50%, không mua đuổi VN30; kết luận đổi khi tỷ lệ giá trị ở mã trên giá bình quân hồi trên 50%. 185/370 mã đóng cửa trên giá bình quân (50,0%), 153 mã dưới, 32 mã bằng, nhưng tính theo giá trị chỉ 28,4%. So với phiên sáng 12/11, tỷ lệ mã trên giá bình quân tốt hơn (50,0% so với 43,4%, +6,6 điểm %), còn tỷ lệ theo giá trị thấp hơn (28,4% so với 41,1%): mã nhỏ được mua lên trong phiên chiều, mã lớn bị bán đè. So với phiên 11/11, tỷ lệ mã xấu hơn 6,8 điểm % (56,8%) và tỷ lệ theo giá trị rơi từ 66,6%. Theo nhóm vốn hóa: VN30 7/30, VNMidcap 33/70, VNSmallcap 108/192; chính VN30 kéo tỷ lệ chung xuống. Ngành cao nhất là dầu khí 3/4 và hàng cá nhân 17/24; thấp nhất là dịch vụ tài chính 4/21 và ngân hàng 9/23.
+Kết luận: xấu cho trụ, trung tính cho nhóm vốn hóa nhỏ; giữ tỷ trọng, không mua đuổi VN30; kết luận đổi khi tỷ lệ giá trị ở mã trên giá bình quân hồi trên 50%. 185/370 mã đóng cửa trên giá bình quân (50,0%), 153 mã dưới, 32 mã bằng, nhưng tính theo giá trị chỉ 28,4%. So với phiên sáng 12/11, tỷ lệ mã trên giá bình quân tốt hơn (50,0% so với 43,4%, +6,6 điểm %), còn tỷ lệ theo giá trị thấp hơn (28,4% so với 41,1%): mã nhỏ được mua lên trong phiên chiều, mã lớn bị bán đè. So với phiên 11/11, tỷ lệ mã xấu hơn 6,8 điểm % (56,8%) và tỷ lệ theo giá trị rơi từ 66,6%. Theo nhóm vốn hóa: VN30 7/30, VNMidcap 33/70, VNSmallcap 108/192; chính VN30 kéo tỷ lệ chung xuống. Ngành cao nhất là dầu khí 3/4 và hàng cá nhân 17/24; thấp nhất là dịch vụ tài chính 4/21 và ngân hàng 9/23.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 13/11
 Cơ sở
@@ -130,7 +130,7 @@ Tiêu cực
 1.705 - 1.720 điểm
 Đóng cửa dưới 1.730 điểm, khối ngoại bán ròng trên 800 tỷ đồng phiên thứ hai, tỷ giá trung tâm vượt 25.650; công nghệ, chứng khoán, ngân hàng tư nhân kéo lùi.
 Mốc xác nhận: đóng cửa trên 1.746 điểm, mức tham chiếu phiên 12/11, với khớp lệnh trên 13.000 tỷ đồng nghiêng về Tích cực; đóng cửa dưới 1.730 điểm nghiêng về Tiêu cực; giữa hai mốc là Cơ sở.
-Kết luận: giữ tỷ trọng cổ phiếu ở cận dưới 50%, không bắt đáy FPT và trụ VN30 khi khối ngoại còn bán, chỉ thăm dò rất nhỏ ở NLG có tin MSCI và tự doanh mua. Hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm; nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng. Lý do chưa bán mạnh: khớp lệnh chỉ 0,82 lần bình quân, nhóm vốn hóa nhỏ vẫn có 61,9% giá trị ở mã trên giá bình quân, và tự doanh đang mua. Lý do chưa mua: Ngân hàng Nhà nước chưa bơm được tiền qua kênh USD, còn Fed gần như chắc tăng lãi suất tháng 12.
+Kết luận: giữ tỷ trọng cổ phiếu, không bắt đáy FPT và trụ VN30 khi khối ngoại còn bán, chỉ thăm dò rất nhỏ ở NLG có tin MSCI và tự doanh mua. Hai mốc VN-Index cần theo dõi: 1.756 điểm và 1.730 điểm. Lý do chưa bán mạnh: khớp lệnh chỉ 0,82 lần bình quân, nhóm vốn hóa nhỏ vẫn có 61,9% giá trị ở mã trên giá bình quân, và tự doanh đang mua. Lý do chưa mua: Ngân hàng Nhà nước chưa bơm được tiền qua kênh USD, còn Fed gần như chắc tăng lãi suất tháng 12.
 Chiến lược
 Mã
 Hành động
@@ -204,7 +204,7 @@ Khuyến nghị có hiệu lực cho phiên 13/11/2026, giá đóng cửa phiên
 Nhà đầu tư đang giữ cổ phiếu: giữ vị thế trong ngưỡng cắt lỗ, tiếp tục hạ VIC ở vùng 243.000-248.000; không bình quân giá FPT.
 Nhà đầu tư đang cầm tiền: chỉ thăm dò 1/3 vị thế ở NLG; chờ khối ngoại ngừng bán ròng và khớp lệnh trên 13.000 tỷ đồng mới giải ngân thêm.
 Nhà đầu tư dùng ký quỹ: không tăng ký quỹ; giảm bớt nếu VN-Index đóng cửa dưới 1.730 điểm.
-Kết luận: tư thế cho phiên 13/11 là giữ ở cận dưới 50%, không bắt đáy, thăm dò rất chọn lọc. Phiên 12/11 xấu hơn điểm số vì bên bán chủ động ở trụ và khối ngoại bán mạnh nhất kể từ 26/10, nhưng thanh khoản chưa bùng lên nên chưa phải bán tháo. Mốc đổi tư thế: dưới 1.730 điểm hạ về 40-45%; trên 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng nâng lên 60%.
+Kết luận: tư thế cho phiên 13/11 là giữ ở cận dưới 50%, không bắt đáy, thăm dò rất chọn lọc. Phiên 12/11 xấu hơn điểm số vì bên bán chủ động ở trụ và khối ngoại bán mạnh nhất kể từ 26/10, nhưng thanh khoản chưa bùng lên nên chưa phải bán tháo. Mốc đổi tư thế: hai mốc VN-Index cần theo dõi là 1.756 điểm và 1.730 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 12/11 – 25/11/2026

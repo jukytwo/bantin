@@ -1,13 +1,13 @@
 CHỐT TUẦN
 Thứ Bảy 07/11/2026
 Thanh khoản HOSE tăng 16,9% mà VN-Index vẫn mất 0,93%. Tiền nhiều hơn trong tuần đã đi đâu?
-Kết luận: tuần 02-06/11 trung tính nghiêng xấu cho chỉ số nhưng tốt hơn bề ngoài cho dòng tiền; giữ tỷ trọng cổ phiếu 50-55%, chưa mua đuổi, chỉ nâng lên 60% khi VN-Index đóng cửa trên 1.750 điểm với khớp lệnh HOSE trên 15.000 tỷ đồng, hạ về 40-45% nếu đóng cửa dưới 1.699 điểm. VN-Index mất 16,26 điểm (-0,93%) còn 1.725,36 điểm, tuần giảm thứ hai liên tiếp, nhưng giá trị giao dịch HOSE bình quân tăng 16,9% lên 16.820 tỷ đồng mỗi phiên và khối ngoại chỉ bán ròng khoảng 869 tỷ đồng trên HOSE, bằng một phần ba tuần trước. Tiền không rời thị trường mà đổi chỗ: rút khỏi công nghệ và ngân hàng tư nhân lớn (FPT, MBB, VCB, ACB) để vào chứng khoán và một phần bất động sản, ngân hàng quốc doanh (VIX, VND, CTG, MSN, HPG). Đêm thứ Sáu, bảng lương Mỹ tăng 165 nghìn việc làm, gấp khoảng 2,5 lần dự báo, giữ khả năng Fed tăng lãi suất tháng 12 ở vùng 70-78%, trong khi Brent mất khoảng 13,8% trong tuần, mức giảm tuần mạnh nhất từ 2020.
+Kết luận: tuần 02-06/11 trung tính nghiêng xấu cho chỉ số nhưng tốt hơn bề ngoài cho dòng tiền; hai mốc VN-Index cần theo dõi là 1.750 điểm và 1.699 điểm. VN-Index mất 16,26 điểm (-0,93%) còn 1.725,36 điểm, tuần giảm thứ hai liên tiếp, nhưng giá trị giao dịch HOSE bình quân tăng 16,9% lên 16.820 tỷ đồng mỗi phiên và khối ngoại chỉ bán ròng khoảng 869 tỷ đồng trên HOSE, bằng một phần ba tuần trước. Tiền không rời thị trường mà đổi chỗ: rút khỏi công nghệ và ngân hàng tư nhân lớn (FPT, MBB, VCB, ACB) để vào chứng khoán và một phần bất động sản, ngân hàng quốc doanh (VIX, VND, CTG, MSN, HPG). Đêm thứ Sáu, bảng lương Mỹ tăng 165 nghìn việc làm, gấp khoảng 2,5 lần dự báo, giữ khả năng Fed tăng lãi suất tháng 12 ở vùng 70-78%, trong khi Brent mất khoảng 13,8% trong tuần, mức giảm tuần mạnh nhất từ 2020.
 Tiền đổi chỗ, không bỏ đi
 GTGD HOSE bình quân +16,9% lên 16.820 tỷ; dịch vụ tài chính hút ròng chủ động 1.330 tỷ, công nghệ và ngân hàng tư nhân lớn bị bán.
 Khối ngoại bớt bán, chọn mã
 Bán ròng khoảng 869 tỷ trên HOSE, bằng 1/3 tuần trước; mua VIX 596 tỷ, MSN 330 tỷ, bán MBB 653 tỷ, VCB 588 tỷ.
 1.699 và 1.750 là hai ngưỡng
-Dưới 1.699 điểm hạ tỷ trọng về 40-45%; trên 1.750 điểm kèm khớp lệnh trên 15.000 tỷ mới nâng lên 60%.
+Dưới 1.699 điểm; mốc VN-Index cần theo dõi là 1.750 điểm.
 Số liệu chính
 phiên Mỹ 06/11 và tuần 02-06/11
 Thị trường thế giới, chốt phiên Mỹ 06/11 và thay đổi cả tuần
@@ -139,7 +139,7 @@ Kết luận: số việc làm mạnh gấp khoảng 2,5 lần dự báo nên Fe
 margin-top:18px
 Tổng kết tuần giao dịch
 02-06/11/2026
-Kết luận: tuần 02-06/11 trung tính nghiêng xấu cho chỉ số nhưng tốt hơn bề ngoài cho dòng tiền; giữ tỷ trọng cổ phiếu 50-55%, chưa mua đuổi, chỉ nâng lên 60% khi VN-Index đóng cửa trên 1.750 điểm với khớp lệnh HOSE trên 15.000 tỷ đồng, hạ về 40-45% nếu đóng cửa dưới 1.699 điểm. VN-Index mất 16,26 điểm (-0,93%) còn 1.725,36 điểm, tuần giảm thứ hai liên tiếp, nhưng giá trị giao dịch HOSE bình quân tăng 16,9% lên 16.820 tỷ đồng mỗi phiên và khối ngoại chỉ bán ròng khoảng 869 tỷ đồng trên HOSE, bằng một phần ba tuần trước. Tiền không rời thị trường mà đổi chỗ: rút khỏi công nghệ và ngân hàng tư nhân lớn (FPT, MBB, VCB, ACB) để vào chứng khoán và một phần bất động sản, ngân hàng quốc doanh (VIX, VND, CTG, MSN, HPG). Đêm thứ Sáu, bảng lương Mỹ tăng 165 nghìn việc làm, gấp khoảng 2,5 lần dự báo, giữ khả năng Fed tăng lãi suất tháng 12 ở vùng 70-78%, trong khi Brent mất khoảng 13,8% trong tuần, mức giảm tuần mạnh nhất từ 2020.
+Kết luận: tuần 02-06/11 trung tính nghiêng xấu cho chỉ số nhưng tốt hơn bề ngoài cho dòng tiền; hai mốc VN-Index cần theo dõi là 1.750 điểm và 1.699 điểm. VN-Index mất 16,26 điểm (-0,93%) còn 1.725,36 điểm, tuần giảm thứ hai liên tiếp, nhưng giá trị giao dịch HOSE bình quân tăng 16,9% lên 16.820 tỷ đồng mỗi phiên và khối ngoại chỉ bán ròng khoảng 869 tỷ đồng trên HOSE, bằng một phần ba tuần trước. Tiền không rời thị trường mà đổi chỗ: rút khỏi công nghệ và ngân hàng tư nhân lớn (FPT, MBB, VCB, ACB) để vào chứng khoán và một phần bất động sản, ngân hàng quốc doanh (VIX, VND, CTG, MSN, HPG). Đêm thứ Sáu, bảng lương Mỹ tăng 165 nghìn việc làm, gấp khoảng 2,5 lần dự báo, giữ khả năng Fed tăng lãi suất tháng 12 ở vùng 70-78%, trong khi Brent mất khoảng 13,8% trong tuần, mức giảm tuần mạnh nhất từ 2020.
 Kết luận quan trọng nhất của tuần
 Thị trường
 -0,93%
@@ -226,7 +226,7 @@ Giai đoạn 3 · tháng 6/2027
 100%
 Giai đoạn 4 · tháng 9/2027
 margin-top:16px;padding-bottom:14px
-Kết luận: tuần này trung tính nghiêng xấu cho chỉ số nhưng không phải tín hiệu bán tháo; giữ tỷ trọng 50-55%, chưa mua đuổi, đổi kết luận nếu VN-Index đóng cửa dưới 1.699 điểm hoặc trên 1.750 điểm với khớp lệnh trên 15.000 tỷ đồng. Chúng tôi đọc tuần này qua một phép so ít người để ý: thanh khoản tăng 16,9% nhưng chỉ số giảm 0,93%, nghĩa là có thêm khoảng 2.433 tỷ đồng mỗi phiên vào thị trường mà không đẩy được giá chung. Lý do là tiền đổi chỗ chứ không bỏ đi: nó rút khỏi ba nhóm vốn hóa lớn đang chịu sức ép riêng (công nghệ theo Phố Wall, ngân hàng tư nhân theo yêu cầu giảm lãi suất, nhóm Vingroup theo chốt lời) để chảy vào chứng khoán, bất động sản vừa và ngân hàng quốc doanh. Ví dụ dễ hiểu: giống một khu chợ đông khách hơn nhưng khách dồn vào vài sạp, còn ba sạp lớn nhất đang hạ giá xả hàng, nên tổng doanh thu tăng mà giá bình quân cả chợ vẫn giảm. Thị trường đang hiểu sai ở chỗ coi phiên 02/11 (khớp lệnh cao nhất từ 21/10 khi chỉ số mất 30,90 điểm) là đáy bán tháo; chúng tôi thấy đó là phiên chuyển giao giữa hai nhóm cổ phiếu, nên đáy thật cần thêm một phiên kiểm định quanh 1.699-1.710 điểm. Mốc kiểm chứng tuần tới: khối ngoại mua ròng ít nhất hai phiên trước kỳ rà soát MSCI sáng 12/11, và tỷ lệ mã HOSE đóng cửa trên giá bình quân giữ trên 50% trong phiên giảm.
+Kết luận: tuần này trung tính nghiêng xấu cho chỉ số nhưng không phải tín hiệu bán tháo; giữ nguyên tỷ trọng, chưa mua đuổi, đổi kết luận nếu VN-Index đóng cửa dưới 1.699 điểm hoặc trên 1.750 điểm với khớp lệnh trên 15.000 tỷ đồng. Chúng tôi đọc tuần này qua một phép so ít người để ý: thanh khoản tăng 16,9% nhưng chỉ số giảm 0,93%, nghĩa là có thêm khoảng 2.433 tỷ đồng mỗi phiên vào thị trường mà không đẩy được giá chung. Lý do là tiền đổi chỗ chứ không bỏ đi: nó rút khỏi ba nhóm vốn hóa lớn đang chịu sức ép riêng (công nghệ theo Phố Wall, ngân hàng tư nhân theo yêu cầu giảm lãi suất, nhóm Vingroup theo chốt lời) để chảy vào chứng khoán, bất động sản vừa và ngân hàng quốc doanh. Ví dụ dễ hiểu: giống một khu chợ đông khách hơn nhưng khách dồn vào vài sạp, còn ba sạp lớn nhất đang hạ giá xả hàng, nên tổng doanh thu tăng mà giá bình quân cả chợ vẫn giảm. Thị trường đang hiểu sai ở chỗ coi phiên 02/11 (khớp lệnh cao nhất từ 21/10 khi chỉ số mất 30,90 điểm) là đáy bán tháo; chúng tôi thấy đó là phiên chuyển giao giữa hai nhóm cổ phiếu, nên đáy thật cần thêm một phiên kiểm định quanh 1.699-1.710 điểm. Mốc kiểm chứng tuần tới: khối ngoại mua ròng ít nhất hai phiên trước kỳ rà soát MSCI sáng 12/11, và tỷ lệ mã HOSE đóng cửa trên giá bình quân giữ trên 50% trong phiên giảm.
 Chính sách và tiền tệ
 mới từ 17:00 thứ Sáu và cả tuần
 Mới từ 17:00 thứ Sáu 06/11 tới lúc phát hành
@@ -644,15 +644,15 @@ Chuyển từ Đứng ngoài sang bỏ theo dõi: FPT về 50.800 đồng, vùng
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho tuần 09-13/11/2026, giá đóng cửa phiên 06/11 làm mốc. VIC, TCB để trống mục tiêu, cắt lỗ vì là giảm tỷ trọng; FPT bỏ khỏi danh mục.
-Nhà đầu tư cá nhân đang giữ 50-55% cổ phiếu.
-Giữ nguyên trong tuần 09-13/11, không mua đuổi chứng khoán; nâng lên 60% khi VN-Index đóng cửa trên 1.750 điểm với khớp lệnh trên 15.000 tỷ, hạ về 40-45% nếu dưới 1.699 điểm.
+Nhà đầu tư cá nhân đang giữ cổ phiếu.
+Giữ nguyên trong tuần 09-13/11, không mua đuổi chứng khoán; hai mốc VN-Index cần theo dõi là 1.750 điểm và 1.699 điểm.
 Nhà đầu tư đang giữ FPT.
 Không bình quân giá xuống; đặt lại kế hoạch khi giá đóng cửa trên 53.000 đồng hai phiên liền.
 Doanh nghiệp có nhu cầu vay VND kỳ hạn 3-6 tháng.
 Đàm phán lại lãi vay sau ngày 09/11 khi tiền hoán đổi vào hệ thống; lấy liên ngân hàng 3 tháng 6,6% làm mốc.
 Doanh nghiệp niêm yết, công ty chứng khoán.
 Rà điều khoản cho vay chứng khoán theo Thông tư 145/2026 trước 16/11; nhắc khách hàng liên kết VNeID trước giữa tháng 12.
-Tổng hợp: tiền vào nhiều hơn nhưng đổi chỗ, chỉ số mất 0,93%; giữ 50-55%, ưu tiên CTG, HPG, thăm dò MSN, bỏ FPT khỏi danh mục, dùng nhịp hồi để giảm VIC, TCB. Nâng tỷ trọng khi VN-Index đóng cửa trên 1.750 điểm với khớp lệnh trên 15.000 tỷ đồng; hạ khi đóng cửa dưới 1.699 điểm.
+Tổng hợp: tiền vào nhiều hơn nhưng đổi chỗ, chỉ số mất 0,93%; giữ nguyên tỷ trọng, ưu tiên CTG, HPG, thăm dò MSN, bỏ FPT khỏi danh mục, dùng nhịp hồi để giảm VIC, TCB. Nâng tỷ trọng khi VN-Index đóng cửa trên 1.750 điểm với khớp lệnh trên 15.000 tỷ đồng; hạ khi đóng cửa dưới 1.699 điểm.
 Tổng hợp
 Tài sản số và kim loại quý
 Pháp lý thế giới
@@ -764,7 +764,7 @@ Hạn Mục 301 với Việt Nam ngày 29/11 còn nguyên, mức hiện 12,5%.
 Nội tại thị trường Việt Nam
 VN-Index -0,93%, tuần giảm thứ hai; la bàn TVN đà -60, Đà xuống.
 Trên thang từ âm 10 tới cộng 10; Thận trọng: dầu rẻ đỡ lạm phát nhưng Fed, thuế quan và đà giảm nội tại vẫn nghiêng xấu.
-Kết luận: tổng điểm vĩ mô cải thiện từ -3 lên -2, tâm thế vẫn Thận trọng; giữ tỷ trọng 50-55%, chưa lên 60%. Điểm cộng duy nhất đến từ giá dầu; ba trục còn lại không đổi hoặc xấu, nên cải thiện này mong manh và có thể mất ngay nếu Brent quay lại trên 105 USD.
+Kết luận: tổng điểm vĩ mô cải thiện từ -3 lên -2, tâm thế vẫn Thận trọng; giữ nguyên tỷ trọng, chưa nâng tỷ trọng. Điểm cộng duy nhất đến từ giá dầu; ba trục còn lại không đổi hoặc xấu, nên cải thiện này mong manh và có thể mất ngay nếu Brent quay lại trên 105 USD.
 Phần kết: ba điều theo dõi và ba kịch bản
 tuần 09-13/11/2026
 Ba điều cần theo dõi nhất tuần tới
@@ -780,7 +780,7 @@ CPI Mỹ thấp hơn 3,7%, khả năng Fed tăng tháng 12 lùi dưới 60%; kh�
 Tiêu cực
 1.670 - 1.700 điểm
 CPI Mỹ nóng đẩy khả năng Fed tăng trên 85%, công nghệ toàn cầu bán tiếp; chỉ số thủng đáy 1.699,62 ngày 03/11, khối ngoại bán trên 500 tỷ một phiên.
-Kết luận: giữ tỷ trọng cổ phiếu 50-55% trong tuần 09-13/11, chưa mua đuổi; nâng lên 60% khi VN-Index đóng cửa trên 1.750 điểm với khớp lệnh HOSE trên 15.000 tỷ đồng, hạ về 40-45% nếu đóng cửa dưới 1.699 điểm. Thứ tự ưu tiên hành động: một là theo dõi phiên 09/11, phiên đầu định giá số việc làm Mỹ; hai là giữ CTG, HPG và thăm dò MSN ở vùng giá đã nêu; ba là dùng nhịp hồi để hạ VIC, TCB và không bắt đáy FPT. Ba điều cần theo dõi nhất: CPI Mỹ tối 10/11, kết quả trúng thầu hoán đổi và lãi suất liên ngân hàng 3 tháng sau 09/11, kỳ rà soát MSCI sáng 12/11 cùng hành vi khối ngoại trước đó.
+Kết luận: hai mốc VN-Index cần theo dõi là 1.750 điểm và 1.699 điểm. Thứ tự ưu tiên hành động: một là theo dõi phiên 09/11, phiên đầu định giá số việc làm Mỹ; hai là giữ CTG, HPG và thăm dò MSN ở vùng giá đã nêu; ba là dùng nhịp hồi để hạ VIC, TCB và không bắt đáy FPT. Ba điều cần theo dõi nhất: CPI Mỹ tối 10/11, kết quả trúng thầu hoán đổi và lãi suất liên ngân hàng 3 tháng sau 09/11, kỳ rà soát MSCI sáng 12/11 cùng hành vi khối ngoại trước đó.
 Chiến lược
 Brent quanh 95-105 USD và tin tàu chở dầu ở Hormuz.
 Kết quả biểu quyết kế hoạch kinh tế - xã hội 2027 của Quốc hội sáng 07/11.

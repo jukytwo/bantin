@@ -1,6 +1,6 @@
 CHÍNH SÁCH VÀ TIỀN TỆ
 Chủ Nhật 15/11/2026
-Kết luận: Bitcoin và vàng cùng rơi khi lợi suất 10 năm Mỹ đứng ở 5,152%, nghĩa là tiền toàn cầu đang ưu tiên đồng USD, nên Ngân hàng Nhà nước còn giữ thanh khoản chặt dù đang thanh tra việc giảm lãi suất, và phiên 16/11 chưa phải lúc mua mới. Giữ tỷ trọng 50%, mức thấp của khoảng 50-55%; hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm, nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng.
+Kết luận: Bitcoin và vàng cùng rơi khi lợi suất 10 năm Mỹ đứng ở 5,152%, nghĩa là tiền toàn cầu đang ưu tiên đồng USD, nên Ngân hàng Nhà nước còn giữ thanh khoản chặt dù đang thanh tra việc giảm lãi suất, và phiên 16/11 chưa phải lúc mua mới. Hai mốc VN-Index cần theo dõi: 1.756 điểm và 1.730 điểm.
 Bitcoin 14:00 ngày 15/11
 64.459 USD
 -4,32% 24 giờ; 7 ngày -14,88%
@@ -26,7 +26,7 @@ Công văn 10488, báo cáo trong tháng 11.
 Mỹ - Trung bàn cắt thuế
 Gói 30 + 30 tỷ USD, gặp nhau 19/11.
 Tóm tắt
-Kết luận: tiền toàn cầu cuối tuần rút khỏi cả Bitcoin lẫn vàng trong lúc lợi suất 10 năm Mỹ đứng ở 5,152%, nên áp lực lên tỷ giá và thanh khoản tiền đồng chưa hết; giữ tỷ trọng cổ phiếu 50%, mức thấp của khoảng 50-55%, không mua mới trong phiên 16/11; kết luận đổi khi VN-Index đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng hoặc dưới 1.730 điểm.
+Kết luận: tiền toàn cầu cuối tuần rút khỏi cả Bitcoin lẫn vàng trong lúc lợi suất 10 năm Mỹ đứng ở 5,152%, nên áp lực lên tỷ giá và thanh khoản tiền đồng chưa hết; giữ nguyên tỷ trọng, không mua mới trong phiên 16/11; kết luận đổi khi VN-Index đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng hoặc dưới 1.730 điểm.
 Điểm chính của ngày
 Bitcoin 7 ngày
 -14,88%
@@ -370,7 +370,7 @@ Chính sách đang nói gì
 Ngân hàng Nhà nước đang ép giảm lãi suất bằng mệnh lệnh hành chính thay vì bơm tiền: thanh tra giảm lãi suất cùng lúc hút ròng 25.236 tỷ đồng, nên lãi suất niêm yết có thể hạ mà chi phí vốn liên ngân hàng chưa hạ. (Suy luận, tin cậy trung bình: hai dữ kiện chính thức nhưng chưa có kết quả thanh tra).
 Thị trường đang quan tâm gì
 phiên 15/11
-5 phát ngôn, văn bản chính sách nghiêng về +15 trong khi tin tức, F247 ở −57: chính sách đang thoáng hơn tâm trạng thị trường. Kết luận: tâm lý cuối tuần thận trọng, trung tính với cổ phiếu; không có chủ đề nào đủ mạnh để đổi tư thế giữ 50%; kết luận đổi khi chủ đề tiền số hay lãi suất vượt 20 tin một ngày. Báo chí dồn vào tỷ giá (13 tin) và bất động sản (12 tin, gấp đôi mức thường ngày), hạ tầng nổi lên với 9 tin; diễn đàn chỉ có 5 chủ đề mới, bàn rủi ro tự doanh công ty chứng khoán.
+5 phát ngôn, văn bản chính sách nghiêng về +15 trong khi tin tức, F247 ở −57: chính sách đang thoáng hơn tâm trạng thị trường. Kết luận: tâm lý cuối tuần thận trọng, trung tính với cổ phiếu; không có chủ đề nào đủ mạnh để đổi tư thế giữ nguyên tỷ trọng; kết luận đổi khi chủ đề tiền số hay lãi suất vượt 20 tin một ngày. Báo chí dồn vào tỷ giá (13 tin) và bất động sản (12 tin, gấp đôi mức thường ngày), hạ tầng nổi lên với 9 tin; diễn đàn chỉ có 5 chủ đề mới, bàn rủi ro tự doanh công ty chứng khoán.
 Đồng hồ tâm lý TVN
 Tâm lý thị trường: Rất sợ · chưa cải thiện so với phiên 13/11
 Kim đứng ở **Rất sợ (-50)** vì giọng tin và diễn đàn kéo xuống -57, chính sách chỉ bù được +15. So với phiên 13/11 tâm lý **gần như không đổi** (-50 sang -50), cuối tuần chưa có gì làm đám đông bớt sợ. Đồng hồ ở mức Rất sợ, -50 điểm, không đổi so với phiên 13/11. Thành phần giọng tin và diễn đàn ở -57 (giảm thêm 3 điểm) là lực kéo chính, do cuối tuần tin xấu dồn vào tiền số, vàng và lãi suất; thành phần chính sách +15 (tăng 7 điểm) nhờ thanh tra giảm lãi suất và quyết định gộp ban chỉ đạo công trình trọng điểm. Đám đông và chính sách đang vênh nhau: chính sách nghiêng hỗ trợ nhưng chưa đổi được cảm nhận, vì công cụ là mệnh lệnh chứ chưa phải tiền rẻ. Mốc cần theo dõi là phiên 16/11: điểm giọng tin có thoát vùng Rất sợ hay không. Độ tin cậy vừa: ngày nghỉ, diễn đàn chỉ có 5 chủ đề mới.

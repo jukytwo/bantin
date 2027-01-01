@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Hai 30/11/2026
-Kết luận: bên bán đã yếu nhưng bên mua chưa tới, nên phiên 01/12 chưa phải lúc nâng tỷ trọng dù 64,0% số mã đóng cửa trên giá bình quân. Giữ tỷ trọng cổ phiếu 25%, giữ FPT và POW, không mua đuổi; lên 30% khi VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân, về 20% nếu dưới 1.580 điểm.
+Kết luận: bên bán đã yếu nhưng bên mua chưa tới, nên phiên 01/12 chưa phải lúc nâng tỷ trọng dù 64,0% số mã đóng cửa trên giá bình quân. Hai mốc VN-Index cần theo dõi: 1.660 điểm và 1.580 điểm.
 VN-Index 30/11
 1.652,64
 -1,26 điểm, -0,08%
@@ -23,10 +23,10 @@ Bán đã yếu, mua chưa tới
 64,0% mã trên giá bình quân; khớp 8.113,4 tỷ.
 Khối ngoại bán ở hai mã
 Bỏ FUEVFVND và VIC, còn mua ròng 28,2 tỷ.
-Giữ 25%, chờ 1.660
+Giữ nguyên tỷ trọng, chờ 1.660
 Giữ FPT, POW; không mua đuổi.
 Tóm tắt
-Kết luận quan trọng nhất: bên bán đã yếu nhưng bên mua chưa tới. Phiên 30/11 khớp lệnh HOSE chỉ 8.113,4 tỷ đồng, thấp nhất từ phiên 10/04/2025, bằng 72,1% bình quân 20 phiên, dù đúng ngày quỹ tái cơ cấu rổ MSCI Frontier và ba ngày sau khi Ngân hàng Nhà nước bơm ròng kỷ lục; nhưng 64,0% số mã HOSE đóng cửa trên giá bình quân, phiên sáng chỉ 47,1%. VN-Index giảm 1,26 điểm về 1.652,64 chỉ vì VIC lấy đi 7,98 điểm. Với phiên 01/12: giữ tỷ trọng cổ phiếu 25%, chưa mua đuổi, chờ VN-Index đóng cửa trên 1.660 điểm.
+Kết luận quan trọng nhất: bên bán đã yếu nhưng bên mua chưa tới. Phiên 30/11 khớp lệnh HOSE chỉ 8.113,4 tỷ đồng, thấp nhất từ phiên 10/04/2025, bằng 72,1% bình quân 20 phiên, dù đúng ngày quỹ tái cơ cấu rổ MSCI Frontier và ba ngày sau khi Ngân hàng Nhà nước bơm ròng kỷ lục; nhưng 64,0% số mã HOSE đóng cửa trên giá bình quân, phiên sáng chỉ 47,1%. VN-Index giảm 1,26 điểm về 1.652,64 chỉ vì VIC lấy đi 7,98 điểm. Với phiên 01/12: giữ nguyên tỷ trọng, chưa mua đuổi, chờ VN-Index đóng cửa trên 1.660 điểm.
 Điểm chính của phiên
 Khối ngoại
 +28,2 tỷ
@@ -167,7 +167,7 @@ chưa có số lúc phát hành
 Kết luận: phiên 30/11 trung tính, xác nhận bên bán đã yếu nhưng chưa xác nhận bên mua quay lại; giữ tỷ trọng, chưa mua đuổi, và chỉ đổi kết luận khi khớp lệnh HOSE vượt 10.000 tỷ đồng cùng lúc VN-Index đóng cửa trên 1.660 điểm. Tiền phiên này vào ngân hàng (BID, VPB, CTG, VCB cùng đỡ 3,77 điểm), bảo hiểm và công nghệ, rút khỏi bất động sản và dầu khí; nhưng tổng tiền nhỏ, khớp lệnh 8.113,4 tỷ đồng là đáy 19 tháng. Vì sao giá vẫn giữ được khi tiền cạn: phần lớn hàng yếu đã ra ở phiên 26/11 (khớp 13.479 tỷ, VN-Index -57,77 điểm), nên hôm nay người muốn bán ít, chỉ cần ít tiền là giá đứng; giống chợ cuối buổi vắng cả người mua lẫn người bán. Diễn biến này xác nhận nhịp hồi hai phiên có độ rộng tốt (64,0% số mã trên giá bình quân, phiên 27/11 là 61,7%), nhưng bác bỏ cách đọc rằng tiền bơm kỷ lục của Ngân hàng Nhà nước đã chảy vào cổ phiếu. Điều thị trường chưa thấy: VN-Index đỏ là do VIC; bỏ VIC, chỉ số tăng khoảng 6,7 điểm và VN30 tăng 0,45%. Phiên 01/12 cần theo dõi ba mốc: VN30 giữ 1.743 điểm và vượt 1.766 điểm, khớp lệnh HOSE trở lại trên 10.000 tỷ đồng, và khối ngoại có ngừng bán qua FUEVFVND hay không.
 Giá khớp so với giá bình quân
 phiên 30/11
-Kết luận: lực mua mạnh dần về cuối phiên và độ rộng thực đang cải thiện, tốt cho giá nhưng chưa đủ tiền để thành xu hướng; giữ tỷ trọng, chưa mua đuổi. 240 trong 375 mã HOSE có khớp lệnh (64,0%) đóng cửa trên giá bình quân, 105 mã dưới, 30 mã bằng; tính theo giá trị khớp là 70,0%. So với phiên sáng 30/11, tỷ lệ này tăng từ 47,1% lên 64,0%, tốt hơn 16,9 điểm %, nghĩa là bên mua mạnh dần trong phiên chiều thay vì bị bán đè cuối phiên; so với phiên 27/11 (61,7%) tốt hơn 2,3 điểm %, độ rộng thực cải thiện nhẹ. Cao nhất là bảo hiểm 5/5 mã, ngân hàng 20/23, bán lẻ 8/9; thấp nhất là các sản phẩm và dịch vụ công nghiệp 13/38. Theo nhóm vốn hóa, VN30 22/30 (73%), VNMidcap 46/70 (66%), VNSmallcap 130/195 (67%), ngoài chỉ số 42/80 (52%): trụ VN30 kéo tỷ lệ chung lên (phiên 27/11 là 20/30) trong khi nhóm vừa yếu đi (phiên 27/11 là 53/70), đúng cảnh giữ trụ, bán cổ phiếu vừa. Thẻ chu kỳ ở bậc Theo dõi khả năng tạo đáy với một dấu hiệu sớm là tâm lý trượt về sợ hãi; 8 đợt tương tự từ 10/2022 cho VN-Index 20 phiên sau bình quân +4,6%, 95% số lần cao hơn, nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Kết luận: thị trường ở bậc theo dõi đáy trong lúc chính sách giữ thanh khoản trước, hạ giá tiền sau, nên đáy nếu có sẽ hình thành chậm; giữ tỷ trọng cổ phiếu 25%, chưa bắt đáy mạnh.
+Kết luận: lực mua mạnh dần về cuối phiên và độ rộng thực đang cải thiện, tốt cho giá nhưng chưa đủ tiền để thành xu hướng; giữ tỷ trọng, chưa mua đuổi. 240 trong 375 mã HOSE có khớp lệnh (64,0%) đóng cửa trên giá bình quân, 105 mã dưới, 30 mã bằng; tính theo giá trị khớp là 70,0%. So với phiên sáng 30/11, tỷ lệ này tăng từ 47,1% lên 64,0%, tốt hơn 16,9 điểm %, nghĩa là bên mua mạnh dần trong phiên chiều thay vì bị bán đè cuối phiên; so với phiên 27/11 (61,7%) tốt hơn 2,3 điểm %, độ rộng thực cải thiện nhẹ. Cao nhất là bảo hiểm 5/5 mã, ngân hàng 20/23, bán lẻ 8/9; thấp nhất là các sản phẩm và dịch vụ công nghiệp 13/38. Theo nhóm vốn hóa, VN30 22/30 (73%), VNMidcap 46/70 (66%), VNSmallcap 130/195 (67%), ngoài chỉ số 42/80 (52%): trụ VN30 kéo tỷ lệ chung lên (phiên 27/11 là 20/30) trong khi nhóm vừa yếu đi (phiên 27/11 là 53/70), đúng cảnh giữ trụ, bán cổ phiếu vừa. Thẻ chu kỳ ở bậc Theo dõi khả năng tạo đáy với một dấu hiệu sớm là tâm lý trượt về sợ hãi; 8 đợt tương tự từ 10/2022 cho VN-Index 20 phiên sau bình quân +4,6%, 95% số lần cao hơn, nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Kết luận: thị trường ở bậc theo dõi đáy trong lúc chính sách giữ thanh khoản trước, hạ giá tiền sau, nên đáy nếu có sẽ hình thành chậm; giữ nguyên tỷ trọng, chưa bắt đáy mạnh.
 La bàn chu kỳ TVN
 tạm tính 30/11
 Kết luận: la bàn cho thấy đà còn xuống nhưng tâm lý đã vào vùng sợ hãi mạnh, đọc ngược chiều là vùng lịch sử thường có lợi cho người kiên nhẫn; giữ tỷ trọng, không bán tháo, đổi kết luận khi VN-Index lấy lại 1.715,01 điểm. Điểm đà −89 (tạm tính), trạng thái Đà xuống; điểm tâm lý −52 (tạm tính), mức Sợ hãi mạnh, vừa vượt ngưỡng ±50 từ −40; bản tạm tính chưa có tín hiệu hiệu lực; ngưỡng VN-Index cần lấy lại là 1.715,01 điểm. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -183,7 +183,7 @@ Tiêu cực
 1.620 - 1.640 điểm
 VIC, VHM bị bán tiếp, dầu khí giảm theo Brent; VN30 thủng 1.743 điểm và số mã trên giá bình quân về dưới 45%.
 Mốc phân định: VN30 trên 1.766 điểm kèm khớp lệnh HOSE trên 10.000 tỷ đồng xác nhận kịch bản tích cực; VN30 dưới 1.743 điểm và dưới 45% số mã trên giá bình quân xác nhận kịch bản tiêu cực; giữa hai mốc là kịch bản cơ sở.
-Giữ tỷ trọng cổ phiếu 25%, không mua đuổi phiên 01/12; giữ FPT phần thăm dò và POW. Chỉ nâng lên 30% khi VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân, ưu tiên ngân hàng và công nghệ là hai nhóm vừa được khối ngoại mua; hạ về 20% khi đóng cửa dưới 1.580 điểm. Không mua VIC, VHM khi bên mua, bên bán các lệnh thỏa thuận lớn chưa được công bố; không mua dầu khí khi Brent tháng 11 giảm khoảng 19%. VNM và GAS chỉ mua thăm dò khi giá về vùng chờ. Ngưỡng 1.660 và 1.580 điểm giữ nguyên như bản chốt tuần 28/11.
+Giữ nguyên tỷ trọng, không mua đuổi phiên 01/12; giữ FPT phần thăm dò và POW. Hai mốc VN-Index cần theo dõi: 1.660 điểm và 1.580 điểm. Không mua VIC, VHM khi bên mua, bên bán các lệnh thỏa thuận lớn chưa được công bố; không mua dầu khí khi Brent tháng 11 giảm khoảng 19%. VNM và GAS chỉ mua thăm dò khi giá về vùng chờ. Ngưỡng 1.660 và 1.580 điểm giữ nguyên như bản chốt tuần 28/11.
 Chiến lược
 Mã
 Hành động
@@ -306,11 +306,11 @@ Thôi quan điểm khi kế hoạch lợi nhuận 10.000-11.500 tỷ được th
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán; nhà đầu tư tự chịu trách nhiệm quyết định. Tiếp tục giữ quan điểm: NLG, SSI, CTG, VPB, HPG, VHM, MSN.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 01/12/2026, giá đóng cửa phiên 30/11 làm mốc; các mã Đứng ngoài để trống mục tiêu, cắt lỗ, cột cuối là điều kiện thôi quan điểm.
-Nhà đầu tư cá nhân: giữ tỷ trọng cổ phiếu 25%, không mua đuổi khi khớp lệnh HOSE dưới 10.000 tỷ đồng; liên kết tài khoản chứng khoán với VNeID ngay tuần đầu tháng 12, trước hạn 31/12.
+Nhà đầu tư cá nhân: giữ nguyên tỷ trọng, không mua đuổi khi khớp lệnh HOSE dưới 10.000 tỷ đồng; liên kết tài khoản chứng khoán với VNeID ngay tuần đầu tháng 12, trước hạn 31/12.
 Doanh nghiệp có nghĩa vụ ngoại tệ: rà lại hợp đồng, báo giá có ghi giá bằng USD vì Luật 23/2026/QH16 cấm niêm yết, báo giá bằng ngoại tệ từ 01/12 trừ trường hợp luật cho phép.
 Doanh nghiệp niêm yết có kế hoạch huy động vốn: chuẩn bị hồ sơ phát hành sau khi Moody's nâng hạng Ba1; trái phiếu và vay nước ngoài có thể rẻ hơn sau vài quý, nhưng chưa nên chốt lãi suất trước kỳ họp Fed 09/12.
 Doanh nghiệp trong chuỗi dầu khí: theo dõi văn bản hướng dẫn Nghị định 425/2026/NĐ-CP trước 15/01/2027 để xác định phần việc Petrovietnam có thể giao trong năm 2027.
-Kết luận: thị trường đang ở trạng thái cạn cả hai phía, bán đã yếu mà mua chưa tới; giữ 25% cổ phiếu, giữ FPT và POW, chờ VN-Index đóng cửa trên 1.660 điểm mới nâng lên 30%. Ba bằng chứng: 64,0% số mã trên giá bình quân, khớp lệnh 8.113,4 tỷ đồng thấp nhất 19 tháng, và khối ngoại chỉ bán ở FUEVFVND cùng VIC. Moody's nâng hạng và các văn bản mới tốt cho chi phí vốn sau vài quý, nhưng trước kỳ họp Fed 09/12 dòng tiền ngoại vẫn chịu sức ép đồng đô la. Đổi kết luận khi khớp lệnh HOSE vượt 10.000 tỷ đồng cùng VN-Index trên 1.660 điểm, hoặc khi VN-Index đóng cửa dưới 1.580 điểm.
+Kết luận: thị trường đang ở trạng thái cạn cả hai phía, bán đã yếu mà mua chưa tới; mốc VN-Index cần theo dõi là 1.660 điểm. Ba bằng chứng: 64,0% số mã trên giá bình quân, khớp lệnh 8.113,4 tỷ đồng thấp nhất 19 tháng, và khối ngoại chỉ bán ở FUEVFVND cùng VIC. Moody's nâng hạng và các văn bản mới tốt cho chi phí vốn sau vài quý, nhưng trước kỳ họp Fed 09/12 dòng tiền ngoại vẫn chịu sức ép đồng đô la. Đổi kết luận khi khớp lệnh HOSE vượt 10.000 tỷ đồng cùng VN-Index trên 1.660 điểm, hoặc khi VN-Index đóng cửa dưới 1.580 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 01/12 – 11/12/2026
@@ -421,7 +421,7 @@ Trái phiếu Chính phủ
 phiên 02/12 gọi thầu 5.500 tỷ
 30%
 38%
-Kết luận: thanh khoản hệ thống vẫn căng dù tiền bơm kỷ lục, trung tính hơi xấu với cổ phiếu trong một hai tuần; giữ 25% và đổi kết luận khi qua đêm về dưới 5% (ngưỡng TVN). Chuyện gì xảy ra: tuần 23-27/11 Ngân hàng Nhà nước bơm ròng 120.228,54 tỷ đồng mà qua đêm vẫn 6,10%, 1 tuần lên 6,20%. Vì sao: tiền bơm qua kênh cầm cố là tiền vay có kỳ hạn, phần lớn các ngân hàng dùng để bù thiếu hụt cuối tháng chứ không cho vay ra; giống người vay nóng để trả nợ đến hạn, tiền vào rồi đi ngay. Kênh tới cổ phiếu: chứng khoán, bất động sản phụ thuộc vốn vay ngắn hạn chịu thiệt; khớp lệnh HOSE 8.113,4 tỷ là bằng chứng tiền chưa chảy sang. Điều thị trường chưa thấy: tỷ giá trung tâm giảm 5 đồng là lần đầu sau chuỗi kỷ lục, cho thấy sức ép tỷ giá đã chững trước kỳ họp Fed 09/12. Theo dõi: kết quả thị trường mở tuần 30/11-04/12, qua đêm dưới 5% và tỷ giá trung tâm vượt 25.700 đồng.
+Kết luận: thanh khoản hệ thống vẫn căng dù tiền bơm kỷ lục, trung tính hơi xấu với cổ phiếu trong một hai tuần; giữ nguyên tỷ trọng và đổi kết luận khi qua đêm về dưới 5% (ngưỡng TVN). Chuyện gì xảy ra: tuần 23-27/11 Ngân hàng Nhà nước bơm ròng 120.228,54 tỷ đồng mà qua đêm vẫn 6,10%, 1 tuần lên 6,20%. Vì sao: tiền bơm qua kênh cầm cố là tiền vay có kỳ hạn, phần lớn các ngân hàng dùng để bù thiếu hụt cuối tháng chứ không cho vay ra; giống người vay nóng để trả nợ đến hạn, tiền vào rồi đi ngay. Kênh tới cổ phiếu: chứng khoán, bất động sản phụ thuộc vốn vay ngắn hạn chịu thiệt; khớp lệnh HOSE 8.113,4 tỷ là bằng chứng tiền chưa chảy sang. Điều thị trường chưa thấy: tỷ giá trung tâm giảm 5 đồng là lần đầu sau chuỗi kỷ lục, cho thấy sức ép tỷ giá đã chững trước kỳ họp Fed 09/12. Theo dõi: kết quả thị trường mở tuần 30/11-04/12, qua đêm dưới 5% và tỷ giá trung tâm vượt 25.700 đồng.
 Chính sách trong 72 giờ
 văn bản, dự thảo và phát ngôn
 Moody's nâng hạng tín nhiệm Việt Nam lên Ba1, triển vọng ổn định
@@ -449,7 +449,7 @@ Hạn liên kết trùng tuần chuyển sàn HNX sang HOSE 24-28/12, dồn tả
 Nhà đầu tư lớn tuổi, ở nước ngoài khó hoàn tất định danh mức 2.
 Nguồn: Nghị định 320/2026/NĐ-CP; GenK dẫn Đời sống và Pháp luật 28/11/2026.
 Kết luận: trung tính với giá, rủi ro nằm ở vận hành; nhà đầu tư nên liên kết ngay tuần đầu tháng 12, không chờ sát hạn. Hạn 31/12 trùng tuần cổ phiếu HNX chuyển sang HOSE nên công ty chứng khoán sẽ quá tải nếu khách dồn về cuối tháng. Đổi kết luận nếu có văn bản gia hạn hoặc tỷ lệ tài khoản đã liên kết được công bố dưới một nửa.
-Kết luận: chính sách 72 giờ qua tốt cho chi phí vốn và tỷ giá sau vài quý, trung tính với phiên 01/12; giữ 25%, đổi kết luận khi qua đêm về dưới 5% hoặc tỷ giá trung tâm vượt 25.700 đồng. Chuyện gì xảy ra: Moody's nâng hạng Ba1, Luật 23/2026/QH16 cấm báo giá bằng ngoại tệ từ 01/12, Nghị định 425 cho Petrovietnam cơ chế tài chính riêng, DATC sắp được chuyển nợ thành vốn. Vì sao: hạng tín nhiệm giống điểm tín dụng của một quốc gia, điểm cao hơn thì vay rẻ hơn, nhưng phần rẻ đó đến khi ngân hàng, doanh nghiệp đi vay đợt mới, không đến ngay. Hàm ý số trước về lãi suất được hạ bằng chỉ đạo ở đầu vào chưa chạm điều kiện xác nhận hay bác bỏ vì chưa có số liên ngân hàng mới; hàm ý về giữ tỷ giá được củng cố khi tỷ giá trung tâm giảm 5 đồng. Điều thị trường chưa thấy: hạng tín nhiệm nâng nhưng khối ngoại vẫn rút qua quỹ ETF, tức kênh chênh lệch lãi suất với Mỹ đang nặng hơn. Theo dõi: kỳ họp Fed 09/12 và kết quả thị trường mở tuần này.
+Kết luận: chính sách 72 giờ qua tốt cho chi phí vốn và tỷ giá sau vài quý, trung tính với phiên 01/12; giữ nguyên tỷ trọng, đổi kết luận khi qua đêm về dưới 5% hoặc tỷ giá trung tâm vượt 25.700 đồng. Chuyện gì xảy ra: Moody's nâng hạng Ba1, Luật 23/2026/QH16 cấm báo giá bằng ngoại tệ từ 01/12, Nghị định 425 cho Petrovietnam cơ chế tài chính riêng, DATC sắp được chuyển nợ thành vốn. Vì sao: hạng tín nhiệm giống điểm tín dụng của một quốc gia, điểm cao hơn thì vay rẻ hơn, nhưng phần rẻ đó đến khi ngân hàng, doanh nghiệp đi vay đợt mới, không đến ngay. Hàm ý số trước về lãi suất được hạ bằng chỉ đạo ở đầu vào chưa chạm điều kiện xác nhận hay bác bỏ vì chưa có số liên ngân hàng mới; hàm ý về giữ tỷ giá được củng cố khi tỷ giá trung tâm giảm 5 đồng. Điều thị trường chưa thấy: hạng tín nhiệm nâng nhưng khối ngoại vẫn rút qua quỹ ETF, tức kênh chênh lệch lãi suất với Mỹ đang nặng hơn. Theo dõi: kỳ họp Fed 09/12 và kết quả thị trường mở tuần này.
 Tài sản số và kim loại quý
 Giá Bitcoin đúng mốc 16:00 New York ngày 27/11 chưa tra được; mốc gần nhất có nguồn là 59.780,83 USD lúc 17:33 giờ New York (Yahoo Finance). Lúc 17:18 giờ Việt Nam 30/11 theo CoinMarketCap, Bitcoin khoảng 60.402 USD (+1,78% trong 24 giờ), tổng vốn hóa tiền số 2,06 nghìn tỷ USD (+1,35%). Quỹ ETF Bitcoin giao ngay của Mỹ rút ròng 389,0 triệu USD phiên 27/11, phiên rút thứ 8 liên tiếp (Farside); tháng 11 rút khoảng 5,78 tỷ USD theo KuCoin, 5,39 tỷ USD theo Motley Fool. Vàng tháng 11 giảm khoảng 5,4% (Reuters), kháng cự gần nhất 3.689,87 USD (FXEmpire).
 Pháp lý thế giới
@@ -602,7 +602,7 @@ Trung bình
 16%
 40%
 11%
-Phiên 01/12: VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân thì nâng tỷ trọng lên 30%; dưới 1.580 điểm thì hạ về 20%.
+Phiên 01/12: VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân thì nâng tỷ trọng; mốc VN-Index cần theo dõi là 1.580 điểm.
 Khớp lệnh HOSE trở lại trên 10.000 tỷ đồng: dấu hiệu bên mua quay lại; dưới 8.000 tỷ thêm hai phiên là thị trường cạn cả hai phía.
 FUEVFVND: khối ngoại ngừng bán ròng qua quỹ là tín hiệu đầu tiên dòng vốn ngoại thôi rút.
 La bàn chu kỳ TVN: đà −89, tâm lý −52 (tạm tính); ngưỡng VN-Index cần lấy lại 1.715,01 điểm. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -610,7 +610,7 @@ Lãi suất qua đêm liên ngân hàng tuần 30/11-04/12: về dưới 5% là 
 Nguồn: FireAnt (giá, khối ngoại, thỏa thuận HOSE); CafeF, VnEconomy, Tuổi Trẻ, index.vn, Mekong ASEAN, Thương Trường 30/11 (chỉ số, độ rộng, ngành); Thời báo Ngân hàng, CafeF, VOV, Doanh nghiệp và Tiếp thị 30/11 (tiền tệ, tỷ giá); Báo Chính phủ, Người Quan Sát, Thời báo Tài chính, Tiền Phong 27-30/11 (chính sách); Reuters, AP, NBS, Yonhap, CoinMarketCap, Farside 29-30/11 (quốc tế, tài sản số).
 Chính sách đang nói gì
 24/11–30/11
-Kết luận: điều hành đang giữ thanh khoản trước, hạ giá tiền sau (Suy luận, tin cậy cao: số thị trường mở chính thức và hai nguồn độc lập), nên chính sách tuần này tốt cho vài quý tới nhưng chưa đổi dòng tiền phiên 01/12; giữ 25%. Hàm ý số trước về giữ tỷ giá được củng cố khi tỷ giá trung tâm giảm 5 đồng ngày 30/11.
+Kết luận: điều hành đang giữ thanh khoản trước, hạ giá tiền sau (Suy luận, tin cậy cao: số thị trường mở chính thức và hai nguồn độc lập), nên chính sách tuần này tốt cho vài quý tới nhưng chưa đổi dòng tiền phiên 01/12; giữ nguyên tỷ trọng. Hàm ý số trước về giữ tỷ giá được củng cố khi tỷ giá trung tâm giảm 5 đồng ngày 30/11.
 Thị trường đang quan tâm gì
 phiên 30/11
 6 phát ngôn, văn bản chính sách nghiêng về +13 trong khi tin tức, F247 ở −47: chính sách đang thoáng hơn tâm trạng thị trường. Kết luận: báo chí hôm nay dồn vào bất động sản (49 tin so với khoảng 22 tin bình thường), doanh nghiệp nhà nước (9 so với 4) và APEC Phú Quốc (7 so với 1), còn chủ đề lãi suất hạ nhiệt (18 so với 31); trung tính với giá, vì nhiều tin bất động sản lại đi cùng VIC, VHM bị bán, tức mức chú ý chưa thành tiền vào. Diễn đàn chia đôi giữa chờ Fed, chờ chính sách và đi tìm cổ phiếu hồi trước nhóm V; chưa có hưng phấn để chốt lời hay hoảng loạn để bán.

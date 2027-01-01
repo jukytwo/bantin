@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Hai 07/12/2026
-Kết luận: tiền lớn đang đổi chủ qua thỏa thuận và tự doanh bán thỏa thuận 947 tỷ đồng, còn khớp lệnh cạn vì nhà đầu tư chờ Fed rạng sáng 10/12, nên chưa có lực để mua thêm. Phiên 08/12 giữ 30% cổ phiếu, không mua thêm; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm.
+Kết luận: tiền lớn đang đổi chủ qua thỏa thuận và tự doanh bán thỏa thuận 947 tỷ đồng, còn khớp lệnh cạn vì nhà đầu tư chờ Fed rạng sáng 10/12, nên chưa có lực để mua thêm. Phiên 08/12: các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm.
 VN-Index 07/12
 1.657,8
 -1,75 điểm, -0,11%
@@ -23,10 +23,10 @@ Tiền đi đường vòng
 Thỏa thuận 6.054 tỷ, khớp 8.106 tỷ.
 Đáy chưa xác nhận
 52,2% mã trên giá bình quân.
-Giữ 30%, chờ Fed
+Giữ nguyên tỷ trọng, chờ Fed
 Không mua thêm trước 10/12.
 Tóm tắt
-Kết luận quan trọng nhất: thanh khoản khớp lệnh HOSE rơi xuống 8.106 tỷ đồng, thấp nhất kể từ 10/4/2025, trong khi giao dịch thỏa thuận lên 6.054 tỷ, bằng 42,8% tổng giá trị; tiền lớn đang đổi chủ ngoài sổ lệnh và tự doanh bán thỏa thuận 947,2 tỷ, nên VN-Index chỉ giữ được 1.657,8 điểm nhờ trụ và chưa có lực cầu để gọi là đáy. Giữ 30% cổ phiếu, không mua thêm trước Fed rạng sáng 10/12.
+Kết luận quan trọng nhất: thanh khoản khớp lệnh HOSE rơi xuống 8.106 tỷ đồng, thấp nhất kể từ 10/4/2025, trong khi giao dịch thỏa thuận lên 6.054 tỷ, bằng 42,8% tổng giá trị; tiền lớn đang đổi chủ ngoài sổ lệnh và tự doanh bán thỏa thuận 947,2 tỷ, nên VN-Index chỉ giữ được 1.657,8 điểm nhờ trụ và chưa có lực cầu để gọi là đáy. Giữ nguyên tỷ trọng, không mua thêm trước Fed rạng sáng 10/12.
 Điểm chính của phiên
 Khớp lệnh HOSE
 8.106 tỷ
@@ -152,10 +152,10 @@ Bán thỏa thuận mạnh nhất
 KBC 494,3 tỷ, BWE 486,2 tỷ
 Mua thỏa thuận mạnh nhất
 EIB 145,0 tỷ
-Kết luận: xấu nhẹ cho người muốn mua mới vì khớp lệnh cạn kiệt và trụ bị bán đè, nên giữ 30% cổ phiếu, không bắt đáy; đổi kết luận khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, hoặc về 25% nếu dưới 1.640 điểm. Chuyện gì xảy ra: khớp lệnh HOSE chỉ 8.106 tỷ đồng, thấp nhất kể từ 10/4/2025, trong khi thỏa thuận 6.054 tỷ chiếm 42,8% tổng giá trị. Vì sao: thỏa thuận là giao dịch thương lượng trước giữa hai bên, giống bán nguyên lô hàng tại kho thay vì bày ra chợ; tiền lớn đổi chủ ở MCH, KBC, BWE, TCB mà không cần sổ lệnh, còn nhà đầu tư cá nhân ngồi chờ Fed rạng sáng 10/12. Đọc dòng tiền: tự doanh bán ròng 806,4 tỷ nhưng chủ yếu là hai lô thỏa thuận KBC và BWE, trên khớp lệnh họ vẫn mua ròng 140,8 tỷ; khối ngoại mua ròng phiên thứ hai, chọn HPG, FPT, CTG, tức là chọn mã lớn có câu chuyện riêng chứ không mua cả rổ. Điều thị trường chưa thấy: chỉ số đứng được là nhờ VIC và MCH bù 4,51 điểm, trong khi chỉ 14/30 mã VN30 đóng cửa trên giá bình quân; diễn biến này bác bỏ nhịp hồi 0,59% của phiên 04/12 chứ chưa xác nhận đáy. Theo dõi phiên 08/12: khớp lệnh có trở lại trên 9.000 tỷ không và BID không hưởng quyền có gây áp lực lên nhóm ngân hàng không. So với phiên sáng, tỷ lệ mã đóng cửa trên giá bình quân tốt hơn 4,8 điểm %, nhưng so với phiên 04/12 xấu hơn 14,6 điểm %: lực mua chỉ hồi trong phiên chiều, chưa phải dòng tiền mới.
+Kết luận: xấu nhẹ cho người muốn mua mới vì khớp lệnh cạn kiệt và trụ bị bán đè; hai mốc VN-Index cần theo dõi là 1.700 điểm và 1.640 điểm. Chuyện gì xảy ra: khớp lệnh HOSE chỉ 8.106 tỷ đồng, thấp nhất kể từ 10/4/2025, trong khi thỏa thuận 6.054 tỷ chiếm 42,8% tổng giá trị. Vì sao: thỏa thuận là giao dịch thương lượng trước giữa hai bên, giống bán nguyên lô hàng tại kho thay vì bày ra chợ; tiền lớn đổi chủ ở MCH, KBC, BWE, TCB mà không cần sổ lệnh, còn nhà đầu tư cá nhân ngồi chờ Fed rạng sáng 10/12. Đọc dòng tiền: tự doanh bán ròng 806,4 tỷ nhưng chủ yếu là hai lô thỏa thuận KBC và BWE, trên khớp lệnh họ vẫn mua ròng 140,8 tỷ; khối ngoại mua ròng phiên thứ hai, chọn HPG, FPT, CTG, tức là chọn mã lớn có câu chuyện riêng chứ không mua cả rổ. Điều thị trường chưa thấy: chỉ số đứng được là nhờ VIC và MCH bù 4,51 điểm, trong khi chỉ 14/30 mã VN30 đóng cửa trên giá bình quân; diễn biến này bác bỏ nhịp hồi 0,59% của phiên 04/12 chứ chưa xác nhận đáy. Theo dõi phiên 08/12: khớp lệnh có trở lại trên 9.000 tỷ không và BID không hưởng quyền có gây áp lực lên nhóm ngân hàng không. So với phiên sáng, tỷ lệ mã đóng cửa trên giá bình quân tốt hơn 4,8 điểm %, nhưng so với phiên 04/12 xấu hơn 14,6 điểm %: lực mua chỉ hồi trong phiên chiều, chưa phải dòng tiền mới.
 Giá khớp so với giá bình quân
 phiên 07/12
-Kết luận: độ rộng của giá trung tính, chưa có pha bán tháo nên chưa phải điểm mua đáy; giữ 30% cổ phiếu, đổi kết luận khi có một phiên dưới 25% mã trên giá bình quân. 199/381 mã HOSE (52,2%) đóng cửa trên giá bình quân, cao nhất bảo hiểm 4/4 mã, thấp nhất dầu khí 1/4 mã. So với phiên sáng 07/12, tỷ lệ là 52,2% so với 47,4%, tốt hơn 4,8 điểm %, nghĩa là lực mua mạnh dần trong phiên chiều; nhưng so với phiên 04/12 là 52,2% so với 66,8%, xấu hơn 14,6 điểm %, và tính theo giá trị khớp chỉ 51,3% so với 78,7%: độ rộng thực của dòng tiền đang suy yếu. Theo nhóm vốn hóa, VN30 chỉ 14/30 mã (47%) trong khi VNSmallcap 109/197 mã (55%): trụ bị bán đè về cuối phiên, mã nhỏ được đỡ. Thẻ đáy, đỉnh: chưa phải đáy, mới ở bậc Theo dõi với một dấu hiệu là tâm lý trượt về sợ hãi; 8 đợt tương tự từ 10/2022 cho VN-Index bình quân +4,6% sau 20 phiên, nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: chưa phải đáy và chính sách chưa có chất xúc tác tiền rẻ cho cổ phiếu, nên giữ 30%, không bắt đáy trước Fed rạng sáng 10/12.
+Kết luận: độ rộng của giá trung tính, chưa có pha bán tháo nên chưa phải điểm mua đáy; giữ nguyên tỷ trọng, đổi kết luận khi có một phiên dưới 25% mã trên giá bình quân. 199/381 mã HOSE (52,2%) đóng cửa trên giá bình quân, cao nhất bảo hiểm 4/4 mã, thấp nhất dầu khí 1/4 mã. So với phiên sáng 07/12, tỷ lệ là 52,2% so với 47,4%, tốt hơn 4,8 điểm %, nghĩa là lực mua mạnh dần trong phiên chiều; nhưng so với phiên 04/12 là 52,2% so với 66,8%, xấu hơn 14,6 điểm %, và tính theo giá trị khớp chỉ 51,3% so với 78,7%: độ rộng thực của dòng tiền đang suy yếu. Theo nhóm vốn hóa, VN30 chỉ 14/30 mã (47%) trong khi VNSmallcap 109/197 mã (55%): trụ bị bán đè về cuối phiên, mã nhỏ được đỡ. Thẻ đáy, đỉnh: chưa phải đáy, mới ở bậc Theo dõi với một dấu hiệu là tâm lý trượt về sợ hãi; 8 đợt tương tự từ 10/2022 cho VN-Index bình quân +4,6% sau 20 phiên, nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: chưa phải đáy và chính sách chưa có chất xúc tác tiền rẻ cho cổ phiếu, nên giữ nguyên tỷ trọng, không bắt đáy trước Fed rạng sáng 10/12.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 08/12
 Cơ sở
@@ -168,7 +168,7 @@ Tiêu cực
 1.625 - 1.645 điểm
 Trụ ngân hàng tiếp tục bị bán, BID điều chỉnh giá tham chiếu sau ngày không hưởng quyền làm nhóm ngân hàng thêm nặng; dưới 40% mã đóng cửa trên giá bình quân là dấu hiệu bán đè.
 Mốc xác nhận: giữ trên 1.645 điểm với hơn 50% mã trên giá bình quân là kịch bản cơ sở; đóng cửa trên 1.670 kèm khớp lệnh trên 9.500 tỷ xác nhận kịch bản tích cực; thủng 1.645 trong phiên chiều với khớp lệnh dưới 8.000 tỷ nghiêng về kịch bản tiêu cực.
-Giữ 30% cổ phiếu trong phiên 08/12, không mua thêm trước quyết định của Fed rạng sáng 10/12. Kết luận: thị trường đang đi ngang trong thanh khoản cạn, chưa có pha bán tháo để mua đáy và chưa có tiền để mua đuổi; đổi kết luận khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên (lên 35%), hoặc dưới 1.640 điểm (về 25%). Giữ nguyên bốn vị thế FPT, MBB, TCB, POW với cắt lỗ cũ; không mở lệnh mới vì tuần này đã dùng một trong hai lệnh mua mới cho MBB và tín hiệu đáy chưa đủ. Mã đứng ngoài giữ nguyên quan điểm; HPG được khối ngoại mua ròng mạnh nhất nhưng chỉ đưa vào danh sách chờ mua.
+Giữ nguyên tỷ trọng trong phiên 08/12, không mua thêm trước quyết định của Fed rạng sáng 10/12. Kết luận: thị trường đang đi ngang trong thanh khoản cạn, chưa có pha bán tháo để mua đáy và chưa có tiền để mua đuổi; đổi kết luận khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, hoặc dưới 1.640 điểm. Giữ nguyên bốn vị thế FPT, MBB, TCB, POW với cắt lỗ cũ; không mở lệnh mới vì tuần này đã dùng một trong hai lệnh mua mới cho MBB và tín hiệu đáy chưa đủ. Mã đứng ngoài giữ nguyên quan điểm; HPG được khối ngoại mua ròng mạnh nhất nhưng chỉ đưa vào danh sách chờ mua.
 Chiến lược
 Mã
 Hành động
@@ -299,10 +299,10 @@ Không hưởng quyền cổ tức 1.500 đồng/cp ngày 17/12, vùng mua so v�
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 08/12/2026, giá đóng cửa phiên 07/12 làm mốc; mã Đứng ngoài để trống mục tiêu, cắt lỗ. BID không hưởng quyền cổ tức cổ phiếu 100:17,9636 ngày 08/12 nên giá tham chiếu điều chỉnh.
-Nhà đầu tư cá nhân. Giữ 30% cổ phiếu, không bình quân giá xuống ở FPT, MBB, TCB; liên kết tài khoản chứng khoán với VNeID ngay trong tuần, hạn 31/12.
+Nhà đầu tư cá nhân. Giữ nguyên tỷ trọng, không bình quân giá xuống ở FPT, MBB, TCB; liên kết tài khoản chứng khoán với VNeID ngay trong tuần, hạn 31/12.
 Doanh nghiệp niêm yết đang tính bán vốn, đổi chủ lô lớn. Thỏa thuận 6.054 tỷ đồng một phiên cho thấy kênh thương lượng vẫn thông dù khớp lệnh cạn; công bố thông tin giao dịch lô lớn đầy đủ, đúng hạn để tránh tin đồn ép giá.
 Công ty chứng khoán. Góp ý dự thảo sửa Thông tư 121/2020/TT-BTC trước 12/12, nhất là cách tính vốn chủ theo báo cáo riêng; rà dư nợ ký quỹ theo công ty mẹ để chuẩn bị một năm chuyển tiếp.
-Kết luận: phiên 07/12 là phiên chờ, xấu nhẹ cho người mua mới và trung tính cho người đang giữ; giữ 30% cổ phiếu, giữ bốn vị thế với cắt lỗ cũ, không mở lệnh mới trước 10/12. Khớp lệnh thấp nhất kể từ 10/4/2025 và tự doanh bán thỏa thuận 947,2 tỷ cho thấy tiền lớn đang tái cơ cấu danh mục chứ không rút đi; khối ngoại mua ròng hai phiên liên tiếp là điểm sáng duy nhất. Đổi kết luận khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, hoặc khi có một phiên dưới 25% mã trên giá bình quân trong lúc chỉ số dưới 1.678 điểm.
+Kết luận: phiên 07/12 là phiên chờ, xấu nhẹ cho người mua mới và trung tính cho người đang giữ; giữ nguyên tỷ trọng, giữ bốn vị thế với cắt lỗ cũ, không mở lệnh mới trước 10/12. Khớp lệnh thấp nhất kể từ 10/4/2025 và tự doanh bán thỏa thuận 947,2 tỷ cho thấy tiền lớn đang tái cơ cấu danh mục chứ không rút đi; khối ngoại mua ròng hai phiên liên tiếp là điểm sáng duy nhất. Đổi kết luận khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, hoặc khi có một phiên dưới 25% mã trên giá bình quân trong lúc chỉ số dưới 1.678 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 08/12 – 18/12/2026

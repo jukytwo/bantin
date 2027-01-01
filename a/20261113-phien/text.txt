@@ -1,7 +1,7 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Sáu 13/11/2026
 96% lượng mua ròng 320,6 tỷ đồng của khối ngoại hôm nay nằm ở đúng một mã VIX, và bên bán phần lớn là tự doanh trong nước
-Kết luận: phiên 13/11 khá hơn nhưng chưa đủ đổi tư thế, vì mua ròng 320,6 tỷ đồng của khối ngoại gần như chỉ ở VIX và HOSE có 192 mã giảm so với 108 mã tăng. Giữ tỷ trọng 50%, mức thấp của khoảng 50-55%, không mua mới; hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm, nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng.
+Kết luận: phiên 13/11 khá hơn nhưng chưa đủ đổi tư thế, vì mua ròng 320,6 tỷ đồng của khối ngoại gần như chỉ ở VIX và HOSE có 192 mã giảm so với 108 mã tăng. Hai mốc VN-Index cần theo dõi: 1.756 điểm và 1.730 điểm.
 VN-Index 13/11
 1.734,93
 +0,18 điểm, +0,01%
@@ -27,7 +27,7 @@ Tiền lớn thôi bán trụ
 NHNN rút tiền ròng
 Hút ròng 18.153 tỷ, qua đêm 4,8%.
 Tóm tắt
-Kết luận: phiên 13/11 khá hơn phiên trước ở chất lượng dòng tiền lớn nhưng chưa đủ để đổi tư thế; giữ tỷ trọng cổ phiếu 50%, mức thấp của khoảng 50-55%, không mua mới, hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm, nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng.
+Kết luận: phiên 13/11 khá hơn phiên trước ở chất lượng dòng tiền lớn nhưng chưa đủ để đổi tư thế; hai mốc VN-Index cần theo dõi là 1.756 điểm và 1.730 điểm.
 Điểm chính của phiên
 Độ rộng HOSE
 108/192
@@ -135,10 +135,10 @@ Trong đó khớp lệnh
 +575,2 tỷ đồng
 Bán thỏa thuận VIX
 -269,8 tỷ đồng
-Kết luận: trung tính cho nhà đầu tư; giữ tỷ trọng 50%, không mua mới, vì dòng tiền lớn ở trụ đã thôi bán đè nhưng khối ngoại chưa thật sự quay lại; kết luận chuyển tích cực khi VN-Index đóng cửa trên 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng, chuyển phòng thủ nếu dưới 1.730 điểm. Con số khối ngoại mua ròng 320,6 tỷ đồng dễ đọc nhầm: VIX chiếm 308,1 tỷ, phần lớn là thỏa thuận mua lại từ tự doanh, giống một cuộc chuyển nhượng giữa hai tổ chức chứ không phải tiền mới vào thị trường. Thứ đổi thật là chất lượng tiền ở trụ: giá trị khớp ở mã trên giá bình quân lên 56,4% từ 28,4%, VN30 lên 61,6% từ 14,4%; giá bình quân giống mức giá trung bình mọi người đã mua trong ngày, nên đa số tiền hôm nay mua ở trụ đang có lãi. Điều thị trường có thể chưa thấy: độ rộng vẫn xấu, 192 mã giảm so với 108 mã tăng, và đợt bán khớp lệnh đóng cửa là của quỹ ETF cơ cấu, một lần rồi thôi; phiên 16/11 mới cho biết lực mua có ở lại. Câu đọng lại: tiền lớn đã ngừng bán, nhưng tiền mới chưa vào.
+Kết luận: trung tính cho nhà đầu tư; giữ nguyên tỷ trọng, không mua mới, vì dòng tiền lớn ở trụ đã thôi bán đè nhưng khối ngoại chưa thật sự quay lại; kết luận chuyển tích cực khi VN-Index đóng cửa trên 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng, chuyển phòng thủ nếu dưới 1.730 điểm. Con số khối ngoại mua ròng 320,6 tỷ đồng dễ đọc nhầm: VIX chiếm 308,1 tỷ, phần lớn là thỏa thuận mua lại từ tự doanh, giống một cuộc chuyển nhượng giữa hai tổ chức chứ không phải tiền mới vào thị trường. Thứ đổi thật là chất lượng tiền ở trụ: giá trị khớp ở mã trên giá bình quân lên 56,4% từ 28,4%, VN30 lên 61,6% từ 14,4%; giá bình quân giống mức giá trung bình mọi người đã mua trong ngày, nên đa số tiền hôm nay mua ở trụ đang có lãi. Điều thị trường có thể chưa thấy: độ rộng vẫn xấu, 192 mã giảm so với 108 mã tăng, và đợt bán khớp lệnh đóng cửa là của quỹ ETF cơ cấu, một lần rồi thôi; phiên 16/11 mới cho biết lực mua có ở lại. Câu đọng lại: tiền lớn đã ngừng bán, nhưng tiền mới chưa vào.
 Giá khớp so với giá bình quân
 phiên 13/11
-Kết luận: tốt hơn phiên trước ở dòng tiền lớn, chưa đủ để mua mới; giữ tỷ trọng 50%, kết luận đổi nếu tỷ lệ giá trị trên giá bình quân giữ trên 50% thêm hai phiên. So với phiên sáng 13/11, tỷ lệ mã đóng cửa trên giá bình quân 47,1% so với 42,2%, tốt hơn (+5,0 điểm %); tính theo giá trị 56,4% so với 43,6%. So với phiên 12/11, tỷ lệ mã đóng cửa trên giá bình quân 47,1% so với 50,0%, xấu hơn (−2,9 điểm %); tính theo giá trị 56,4% so với 28,4%. So với phiên sáng tốt hơn nghĩa là lực mua mạnh dần trong phiên chiều; so với phiên 12/11, số mã trên giá bình quân ít hơn nhưng giá trị ở mã trên giá bình quân gấp đôi, tức tiền lớn ở trụ thôi bán đè trong khi cổ phiếu nhỏ yếu đi. Theo nhóm vốn hóa: VN30 15/30 (50%), VNMidcap 30/70 (43%), VNSmallcap 101/194 (52%), Ngoài chỉ số 27/73 (37%). VN30 kéo tỷ lệ chung lên (15/30 mã, 61,6% giá trị, từ 7/30 mã và 14,4%), còn nhóm ngoài chỉ số kéo xuống. Thẻ chu kỳ: chưa phải đáy, mới ở bậc Theo dõi khả năng tạo đáy; 8 đợt tương tự từ 10/2022 cho VN-Index 20 phiên sau bình quân +4,6% nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Chưa phải đáy, mới là vùng cần theo dõi; hàm ý tiền tệ giữ chặt chưa cho xúc tác, nên giữ tỷ trọng 50% và chưa bắt đáy.
+Kết luận: tốt hơn phiên trước ở dòng tiền lớn, chưa đủ để mua mới; giữ nguyên tỷ trọng, kết luận đổi nếu tỷ lệ giá trị trên giá bình quân giữ trên 50% thêm hai phiên. So với phiên sáng 13/11, tỷ lệ mã đóng cửa trên giá bình quân 47,1% so với 42,2%, tốt hơn (+5,0 điểm %); tính theo giá trị 56,4% so với 43,6%. So với phiên 12/11, tỷ lệ mã đóng cửa trên giá bình quân 47,1% so với 50,0%, xấu hơn (−2,9 điểm %); tính theo giá trị 56,4% so với 28,4%. So với phiên sáng tốt hơn nghĩa là lực mua mạnh dần trong phiên chiều; so với phiên 12/11, số mã trên giá bình quân ít hơn nhưng giá trị ở mã trên giá bình quân gấp đôi, tức tiền lớn ở trụ thôi bán đè trong khi cổ phiếu nhỏ yếu đi. Theo nhóm vốn hóa: VN30 15/30 (50%), VNMidcap 30/70 (43%), VNSmallcap 101/194 (52%), Ngoài chỉ số 27/73 (37%). VN30 kéo tỷ lệ chung lên (15/30 mã, 61,6% giá trị, từ 7/30 mã và 14,4%), còn nhóm ngoài chỉ số kéo xuống. Thẻ chu kỳ: chưa phải đáy, mới ở bậc Theo dõi khả năng tạo đáy; 8 đợt tương tự từ 10/2022 cho VN-Index 20 phiên sau bình quân +4,6% nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Chưa phải đáy, mới là vùng cần theo dõi; hàm ý tiền tệ giữ chặt chưa cho xúc tác, nên giữ nguyên tỷ trọng và chưa bắt đáy.
 La bàn chu kỳ TVN
 chính thức tuần 13/11
 Kết luận: trung tính nghiêng xấu, chưa có tín hiệu mua; La bàn bản chính thức tuần đến 13/11 cho đà thị trường -52, trạng thái Đà xuống, điểm tâm lý -14 (Trung tính, đọc ngược chiều), chưa có tín hiệu. VN-Index 1.734,93 điểm chỉ cách ngưỡng 1.755,08 điểm khoảng 1,2%; lấy lại ngưỡng này là điều kiện đầu tiên để đà đổi chiều. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -154,7 +154,7 @@ Tiêu cực
 1.705 - 1.722 điểm
 Lợi suất 10 năm Mỹ giữ trên 5,15%, Ngân hàng Nhà nước tiếp tục hút ròng, khối ngoại bán FPT phiên thứ ba; đóng cửa dưới 1.730 điểm kéo chỉ số về vùng 1.705-1.722.
 Mốc xác nhận: đóng cửa trên 1.748 điểm với khớp lệnh trên 13.000 tỷ đồng nghiêng về Tích cực; dưới 1.722 điểm nghiêng về Tiêu cực; giữa hai mốc là Cơ sở. Ngưỡng đổi tỷ trọng giữ như số trước: 1.730 và 1.756 điểm.
-Kết luận: giữ tỷ trọng cổ phiếu 50%, mức thấp của khoảng 50-55%, không mua mới trong phiên 16/11, giữ các vị thế thăm dò POW, NLG trong ngưỡng cắt lỗ. Hạ về 40-45% nếu VN-Index đóng cửa dưới 1.730 điểm; nâng lên 60% khi đóng cửa trên 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng. Lý do chưa mua: khối ngoại mua ròng gần như chỉ ở VIX, độ rộng 108 mã tăng so với 192 mã giảm, và Ngân hàng Nhà nước đang hút tiền. Lý do chưa bán: 56,4% giá trị khớp đã nằm ở mã trên giá bình quân, VN30 có 15/30 mã trên giá bình quân, tức trụ thôi bị bán đè.
+Kết luận: giữ nguyên tỷ trọng, không mua mới trong phiên 16/11, giữ các vị thế thăm dò POW, NLG trong ngưỡng cắt lỗ. Hai mốc VN-Index cần theo dõi: 1.756 điểm và 1.730 điểm. Lý do chưa mua: khối ngoại mua ròng gần như chỉ ở VIX, độ rộng 108 mã tăng so với 192 mã giảm, và Ngân hàng Nhà nước đang hút tiền. Lý do chưa bán: 56,4% giá trị khớp đã nằm ở mã trên giá bình quân, VN30 có 15/30 mã trên giá bình quân, tức trụ thôi bị bán đè.
 Chiến lược
 Mã
 Hành động
@@ -256,7 +256,7 @@ Khuyến nghị có hiệu lực cho phiên 16/11/2026, giá đóng cửa phiên
 Nhà đầu tư đang giữ cổ phiếu: giữ vị thế trong ngưỡng cắt lỗ, không mua đuổi POW sau phiên tăng 3,57%; không bình quân giá FPT.
 Nhà đầu tư đang cầm tiền: chưa giải ngân mới; chờ khối ngoại mua ròng khớp lệnh ngoài VIX và khớp lệnh trên 13.000 tỷ đồng.
 Nhà đầu tư dùng ký quỹ: không tăng ký quỹ khi Ngân hàng Nhà nước còn hút tiền; giảm bớt nếu VN-Index đóng cửa dưới 1.730 điểm.
-Kết luận: tư thế cho phiên 16/11 là giữ 50%, không mua mới, không bán tháo. Phiên 13/11 cho thấy tiền lớn ở trụ đã thôi bán đè, nhưng khối ngoại mua ròng chủ yếu là một giao dịch VIX và Ngân hàng Nhà nước đang rút tiền. Mốc đổi tư thế giữ nguyên: dưới 1.730 điểm hạ về 40-45%; trên 1.756 điểm với khớp lệnh trên 13.000 tỷ đồng nâng lên 60%.
+Kết luận: tư thế cho phiên 16/11 là giữ nguyên tỷ trọng, không mua mới, không bán tháo. Phiên 13/11 cho thấy tiền lớn ở trụ đã thôi bán đè, nhưng khối ngoại mua ròng chủ yếu là một giao dịch VIX và Ngân hàng Nhà nước đang rút tiền. Mốc đổi tư thế giữ nguyên: hai mốc VN-Index cần theo dõi là 1.756 điểm và 1.730 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 13/11 – 27/11/2026

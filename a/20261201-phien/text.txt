@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Ba 01/12/2026
-Kết luận: tiền phiên 01/12 chủ yếu đổi chỗ sang ngân hàng chứ chưa phải tiền mới, nhưng VN-Index đóng cửa 1.676,07 điểm với 55,4% số mã trên giá bình quân nên điều kiện nâng tỷ trọng đã đạt. Nâng cổ phiếu từ 25% lên 30% bằng mua thăm dò TCB, giữ FPT và POW; lên 35% khi VN-Index đóng cửa trên 1.700 điểm, về 25% nếu dưới 1.640 điểm và 20% nếu dưới 1.580 điểm.
+Kết luận: tiền phiên 01/12 chủ yếu đổi chỗ sang ngân hàng chứ chưa phải tiền mới, nhưng VN-Index đóng cửa 1.676,07 điểm với 55,4% số mã trên giá bình quân nên điều kiện nâng tỷ trọng đã đạt. Nâng tỷ trọng bằng mua thăm dò TCB, giữ FPT và POW; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm.
 VN-Index 01/12
 1.676,07
 +23,43 điểm, +1,42%
@@ -24,9 +24,9 @@ Tiền đổi chỗ vào ngân hàng
 Đủ điều kiện nâng tỷ trọng
 1.676,07 điểm, 55,4% mã trên giá bình quân.
 Lên 30%, thăm dò TCB
-Giữ FPT, POW; về 25% dưới 1.640.
+Giữ FPT, POW; mốc VN-Index cần theo dõi là 1.640 điểm.
 Tóm tắt
-Kết luận quan trọng nhất: tiền phiên 01/12 chủ yếu đổi chỗ sang ngân hàng chứ chưa phải tiền mới, nhưng điều kiện nâng tỷ trọng đã đạt. VN-Index tăng 23,43 điểm (+1,42%) lên 1.676,07, đóng cửa cao nhất ngày, với 55,4% số mã HOSE trên giá bình quân (phiên sáng 44,3%); ngân hàng khớp 3.556 tỷ đồng, 38,4% khớp lệnh HOSE, cao nhất 18 phiên, trong khi tổng khớp lệnh 9.263 tỷ vẫn dưới bình quân 20 phiên. Với phiên 02/12: nâng tỷ trọng cổ phiếu từ 25% lên 30%, phần tăng thêm mua thăm dò TCB, không mua đuổi.
+Kết luận quan trọng nhất: tiền phiên 01/12 chủ yếu đổi chỗ sang ngân hàng chứ chưa phải tiền mới, nhưng điều kiện nâng tỷ trọng đã đạt. VN-Index tăng 23,43 điểm (+1,42%) lên 1.676,07, đóng cửa cao nhất ngày, với 55,4% số mã HOSE trên giá bình quân (phiên sáng 44,3%); ngân hàng khớp 3.556 tỷ đồng, 38,4% khớp lệnh HOSE, cao nhất 18 phiên, trong khi tổng khớp lệnh 9.263 tỷ vẫn dưới bình quân 20 phiên. Với phiên 02/12: nâng tỷ trọng, phần tăng thêm mua thăm dò TCB, không mua đuổi.
 Điểm chính của phiên
 Khối ngoại
 +34,6 tỷ
@@ -169,7 +169,7 @@ Tiêu cực
 1.635 - 1.660 điểm
 TCB, VIC bị chốt lời mạnh, lợi suất Mỹ vượt 5% đẩy tỷ giá; VN-Index mất lại 1.660 điểm và số mã trên giá bình quân về dưới 45%.
 Mốc phân định: VN-Index trên 1.690 điểm kèm khớp lệnh HOSE trên 10.000 tỷ đồng xác nhận kịch bản tích cực; đóng cửa dưới 1.660 điểm và dưới 45% số mã trên giá bình quân xác nhận kịch bản tiêu cực; giữa hai mốc là kịch bản cơ sở.
-Nâng tỷ trọng cổ phiếu từ 25% lên 30% trong phiên 02/12, phần tăng thêm mua thăm dò 1/3 TCB ở 20.900-21.300 đồng, không mua đuổi giá trần. Điều kiện đặt từ bản 28/11 đã đạt: VN-Index đóng cửa 1.676,07 điểm, trên 1.660, với 55,4% số mã trên giá bình quân; thẻ chu kỳ vẫn khuyên chia nhỏ, chừa tiền cho một nhịp thủng đáy. Giữ FPT, POW; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên; về 25% nếu đóng cửa dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm như cũ. Mốc mới 1.700 và 1.640 điểm thay cho mốc 1.660 điểm đã vượt: 1.700 là mốc hết theo dõi đáy, 1.640 là vùng hỗ trợ trước nhịp tăng 01/12.
+Nâng tỷ trọng trong phiên 02/12, phần tăng thêm mua thăm dò 1/3 TCB ở 20.900-21.300 đồng, không mua đuổi giá trần. Điều kiện đặt từ bản 28/11 đã đạt: VN-Index đóng cửa 1.676,07 điểm, trên 1.660, với 55,4% số mã trên giá bình quân; thẻ chu kỳ vẫn khuyên chia nhỏ, chừa tiền cho một nhịp thủng đáy. Giữ FPT, POW; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm. Mốc mới 1.700 và 1.640 điểm thay cho mốc 1.660 điểm đã vượt: 1.700 là mốc hết theo dõi đáy, 1.640 là vùng hỗ trợ trước nhịp tăng 01/12.
 Chiến lược
 Mã
 Hành động
@@ -185,7 +185,7 @@ thăm dò 1/3 ở 20.900-21.300 (đóng 21.600)
 23.500
 19.900
 2-6 tuần
-Nguồn tiền: phần nâng tỷ trọng từ 25% lên 30%, lấy từ tiền mặt. Tăng 6,14% lên 21.600 đồng với 815 tỷ khớp lệnh, lớn nhất sàn, khối ngoại mua ròng 114,6 tỷ, nhiều nhất HOSE; Moody's nâng TCB từ Ba3 lên Ba2 ngày 30/11, Thông tư 50 nâng trần cho vay trên tiền gửi lên 95%.
+Nguồn tiền: phần nâng tỷ trọng, lấy từ tiền mặt. Tăng 6,14% lên 21.600 đồng với 815 tỷ khớp lệnh, lớn nhất sàn, khối ngoại mua ròng 114,6 tỷ, nhiều nhất HOSE; Moody's nâng TCB từ Ba3 lên Ba2 ngày 30/11, Thông tư 50 nâng trần cho vay trên tiền gửi lên 95%.
 Tăng 6,14% trong một phiên nên dễ bị chốt lời, diễn đàn nghi nhịp tăng do trụ kéo; tính 5 phiên tiền vào ngân hàng mới 82,3% bình quân. Đóng cửa dưới 19.900 đồng thì cắt.
 FPT
 Nắm giữ
@@ -300,11 +300,11 @@ Thôi quan điểm khi giá đóng cửa trên 60.400 đồng.
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán; nhà đầu tư tự chịu trách nhiệm quyết định. Tiếp tục giữ quan điểm: PNJ, NLG, SSI, CTG, VPB, HPG, VHM.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 02/12/2026, giá đóng cửa phiên 01/12 làm mốc; các mã Đứng ngoài để trống mục tiêu, cắt lỗ, cột cuối là điều kiện thôi quan điểm.
-Nhà đầu tư cá nhân: nâng tỷ trọng cổ phiếu lên 30% từng phần, ưu tiên ngân hàng có khối ngoại mua; không mua mã đã tăng trần; liên kết tài khoản chứng khoán với VNeID trong tuần này, trước hạn 31/12.
+Nhà đầu tư cá nhân: nâng tỷ trọng từng phần, ưu tiên ngân hàng có khối ngoại mua; không mua mã đã tăng trần; liên kết tài khoản chứng khoán với VNeID trong tuần này, trước hạn 31/12.
 Ngân hàng và công ty tài chính: rà quy trình nhận biết khách hàng theo Nghị định 427/2026/NĐ-CP có hiệu lực 01/12, ngưỡng 400 triệu đồng mỗi ngày với tiền mặt, chuyển tiền và 1.000 USD với tài sản mã hóa.
 Doanh nghiệp xây dựng, vật liệu: chuẩn bị hồ sơ thanh toán khối lượng tháng 12 khi Chính phủ đòi giải ngân 100% vốn đầu tư công 2026, hiện mới 75,3% tới 12/11.
 Doanh nghiệp có kế hoạch huy động vốn: ngân hàng được nâng hạng tín nhiệm sẽ cho vay, phát hành trái phiếu thuận lợi hơn sau vài quý; chưa nên chốt lãi suất dài hạn trước kỳ họp Fed 09/12.
-Kết luận: thị trường đã đủ điều kiện nâng tỷ trọng nhưng tiền mới chưa vào; lên 30% cổ phiếu bằng mua thăm dò TCB, giữ FPT và POW, chia nhỏ lệnh. Ba bằng chứng: VN-Index đóng cửa 1.676,07 điểm với 55,4% số mã trên giá bình quân, ngân hàng chiếm 38,4% khớp lệnh, và khối ngoại bỏ quỹ ETF thì vẫn mua ròng cổ phiếu. Chính sách nghiêng về hạ lãi vay bằng chỉ đạo và bơm thanh khoản, có lợi cho ngân hàng, xây dựng; còn lợi suất Mỹ gần 5% trước kỳ họp Fed 09/12 là lực cản chính. Đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm (về 25%) hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên (lên 35%).
+Kết luận: thị trường đã đủ điều kiện nâng tỷ trọng nhưng tiền mới chưa vào; nâng tỷ trọng bằng mua thăm dò TCB, giữ FPT và POW, chia nhỏ lệnh. Ba bằng chứng: VN-Index đóng cửa 1.676,07 điểm với 55,4% số mã trên giá bình quân, ngân hàng chiếm 38,4% khớp lệnh, và khối ngoại bỏ quỹ ETF thì vẫn mua ròng cổ phiếu. Chính sách nghiêng về hạ lãi vay bằng chỉ đạo và bơm thanh khoản, có lợi cho ngân hàng, xây dựng; còn lợi suất Mỹ gần 5% trước kỳ họp Fed 09/12 là lực cản chính. Đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 02/12 – 14/12/2026
@@ -609,7 +609,7 @@ Cao
 16%
 40%
 11%
-Phiên 02/12: VN-Index giữ trên 1.660 điểm và khớp lệnh HOSE vượt 10.000 tỷ đồng; đóng cửa dưới 1.640 điểm thì về 25% cổ phiếu.
+Phiên 02/12: VN-Index giữ trên 1.660 điểm và khớp lệnh HOSE vượt 10.000 tỷ đồng; mốc VN-Index cần theo dõi là 1.640 điểm.
 Ngân hàng: giữ trên 35% khớp lệnh HOSE thêm ba phiên là tiền thật sự chọn nhóm này; tụt về dưới 30% là nhịp tăng 01/12 chỉ là phản ứng tin.
 FUEVFVND: khối ngoại ngừng bán ròng qua quỹ là tín hiệu đầu tiên dòng vốn ngoại thôi rút.
 La bàn chu kỳ TVN: đà −90 (Đà xuống), tâm lý −53 Sợ hãi mạnh (tạm tính); ngưỡng VN-Index cần lấy lại 1.717,35 điểm. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.

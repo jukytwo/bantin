@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Ba 15/12/2026
-Kết luận: VN-Index giảm 0,17% chỉ vì VIC lấy đi 6,32 điểm, còn 65,2% số mã đóng cửa trên giá bình quân, gấp 1,7 lần phiên trước; tiền nhỏ đã quay lại nhưng khớp lệnh chỉ bằng 81% bình quân 20 phiên nên chưa mua đuổi. Giữ 30% cổ phiếu; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm.
+Kết luận: VN-Index giảm 0,17% chỉ vì VIC lấy đi 6,32 điểm, còn 65,2% số mã đóng cửa trên giá bình quân, gấp 1,7 lần phiên trước; tiền nhỏ đã quay lại nhưng khớp lệnh chỉ bằng 81% bình quân 20 phiên nên chưa mua đuổi. Hai mốc VN-Index cần theo dõi: 1.700 điểm và 1.640 điểm.
 VN-Index 15/12
 1.659,18
 −2,84 điểm, −0,17%
@@ -23,10 +23,10 @@ Chỉ số giảm, độ rộng tốt lên
 65,2% mã trên giá bình quân, từ 39,1%.
 Tiền nhỏ, sóng nhỏ
 Khớp lệnh 7.550 tỷ, bằng 81% bình quân 20 phiên.
-Giữ 30%, chưa mua đuổi
+Giữ nguyên tỷ trọng, chưa mua đuổi
 Ngưỡng nâng 1.700, ngưỡng hạ 1.640.
 Tóm tắt
-Kết luận: VN-Index đóng cửa 1.659,18 điểm, giảm 2,84 điểm (−0,17%), nhưng riêng VIC (−1,63% về 241.000 đồng) đã lấy đi 6,32 điểm; bỏ VIC, chỉ số tăng khoảng 3,5 điểm. Bên dưới, 65,2% số mã HOSE đóng cửa trên giá bình quân, từ 39,1% phiên 14/12 và 41,6% lúc hết phiên sáng: người mua chủ động trả giá cao dần về cuối phiên. Nhưng khớp lệnh HOSE chỉ 7.550 tỷ, bằng 81% bình quân 20 phiên, nên đây là tiền nhỏ quay lại chứ chưa phải tiền mới; chúng tôi giữ 30% cổ phiếu và chưa mua đuổi.
+Kết luận: VN-Index đóng cửa 1.659,18 điểm, giảm 2,84 điểm (−0,17%), nhưng riêng VIC (−1,63% về 241.000 đồng) đã lấy đi 6,32 điểm; bỏ VIC, chỉ số tăng khoảng 3,5 điểm. Bên dưới, 65,2% số mã HOSE đóng cửa trên giá bình quân, từ 39,1% phiên 14/12 và 41,6% lúc hết phiên sáng: người mua chủ động trả giá cao dần về cuối phiên. Nhưng khớp lệnh HOSE chỉ 7.550 tỷ, bằng 81% bình quân 20 phiên, nên đây là tiền nhỏ quay lại chứ chưa phải tiền mới; chúng tôi giữ nguyên tỷ trọng và chưa mua đuổi.
 Điểm chính của phiên
 Phát biểu của Thủ tướng
 thấp hơn rất nhiều
@@ -158,7 +158,7 @@ LPB khoảng 2.607 tỷ
 Kết luận: phiên giảm điểm nhưng tốt lên về chất; nhà đầu tư giữ tỷ trọng, chưa mua đuổi nhóm vừa và nhỏ, và kết luận đổi khi khớp lệnh HOSE vượt 9.333 tỷ trong lúc tỷ lệ mã trên giá bình quân giữ trên 60%. Chuyện gì xảy ra: tỷ lệ mã đóng cửa trên giá bình quân lên 65,2%, từ 41,6% lúc hết phiên sáng và 39,1% phiên 14/12; VN30 có 18/30 mã, nhóm vốn hóa nhỏ 133/194 mã. Vì sao quan trọng: giá bình quân là mức giá trung bình mọi người đã mua trong phiên; đóng cửa trên mức đó nghĩa là người mua về cuối phiên chấp nhận trả cao hơn, giống buổi chợ mà hàng càng về chiều càng được giá. Tiền đi đâu: vào công nghệ (FPT +2,1%), ngân hàng quốc doanh BID, CTG, chứng khoán SSI và cổ phiếu nhỏ có câu chuyện riêng như PNJ, cá tra, dệt may; rút khỏi VIC, MSB, hóa chất và xây dựng. Diễn biến này giữ nguyên vùng tích lũy 1.640-1.680 điểm của bảy phiên gần đây chứ chưa phá vỡ nó, vì khớp lệnh vẫn thấp. Điều dễ hiểu sai: mức giảm 0,17% che một phiên mà phần lớn cổ phiếu được mua lên; nhưng tiền nhỏ có thể quay đầu nhanh. Theo dõi phiên 16/12: khớp lệnh có vượt 9.333 tỷ và VIC có giữ 241.000 đồng.
 Giá khớp so với giá bình quân
 phiên 15/12
-Kết luận: độ rộng cải thiện mạnh nhất trong nhiều phiên, tốt cho tâm lý nhưng chưa đủ để mua đuổi vì khớp lệnh chỉ bằng 81% bình quân 20 phiên; kết luận đổi khi tỷ lệ này giữ trên 60% kèm khớp lệnh vượt 9.333 tỷ. 245/376 mã HOSE (65,2%) đóng cửa trên giá bình quân, 93 mã dưới, 38 mã bằng. So với phiên sáng 15/12, tỷ lệ mã đóng cửa trên giá bình quân 65,2% so với 41,6%, tốt hơn (+23,5 điểm %); tính theo giá trị 65,2% so với 33,4%. So với phiên 14/12, tỷ lệ mã đóng cửa trên giá bình quân 65,2% so với 39,1%, tốt hơn (+26,1 điểm %); tính theo giá trị 65,2% so với 34,7%. So với phiên sáng tốt hơn nghĩa là lực mua mạnh dần trong phiên chiều; so với phiên 14/12 là độ rộng thực của dòng tiền đã cải thiện rõ, ngân hàng lên 14/23 mã từ 7/23. Theo nhóm vốn hóa: VN30 18/30 (60%), VNMidcap 45/70 (64%), VNSmallcap 133/194 (69%), Ngoài chỉ số 49/82 (60%). Nhóm vốn hóa nhỏ kéo tỷ lệ chung lên mạnh nhất (69%), VN30 thấp nhất (60%) vì VIC, VCB bị bán. Thẻ đáy, hồi phục hay đỉnh: chưa có dấu hiệu tạo đáy hay tạo đỉnh, VN-Index ở 16% biên độ 60 phiên; ba dấu hiệu đáy bật phiên 14/12 đã tắt khi độ rộng hồi lên 65,2%. Thẻ chu kỳ không báo đáy hay đỉnh và các hàm ý chính sách chưa đo được bằng thanh khoản, nên giữ 30% cổ phiếu, chờ khớp lệnh vượt 9.333 tỷ.
+Kết luận: độ rộng cải thiện mạnh nhất trong nhiều phiên, tốt cho tâm lý nhưng chưa đủ để mua đuổi vì khớp lệnh chỉ bằng 81% bình quân 20 phiên; kết luận đổi khi tỷ lệ này giữ trên 60% kèm khớp lệnh vượt 9.333 tỷ. 245/376 mã HOSE (65,2%) đóng cửa trên giá bình quân, 93 mã dưới, 38 mã bằng. So với phiên sáng 15/12, tỷ lệ mã đóng cửa trên giá bình quân 65,2% so với 41,6%, tốt hơn (+23,5 điểm %); tính theo giá trị 65,2% so với 33,4%. So với phiên 14/12, tỷ lệ mã đóng cửa trên giá bình quân 65,2% so với 39,1%, tốt hơn (+26,1 điểm %); tính theo giá trị 65,2% so với 34,7%. So với phiên sáng tốt hơn nghĩa là lực mua mạnh dần trong phiên chiều; so với phiên 14/12 là độ rộng thực của dòng tiền đã cải thiện rõ, ngân hàng lên 14/23 mã từ 7/23. Theo nhóm vốn hóa: VN30 18/30 (60%), VNMidcap 45/70 (64%), VNSmallcap 133/194 (69%), Ngoài chỉ số 49/82 (60%). Nhóm vốn hóa nhỏ kéo tỷ lệ chung lên mạnh nhất (69%), VN30 thấp nhất (60%) vì VIC, VCB bị bán. Thẻ đáy, hồi phục hay đỉnh: chưa có dấu hiệu tạo đáy hay tạo đỉnh, VN-Index ở 16% biên độ 60 phiên; ba dấu hiệu đáy bật phiên 14/12 đã tắt khi độ rộng hồi lên 65,2%. Thẻ chu kỳ không báo đáy hay đỉnh và các hàm ý chính sách chưa đo được bằng thanh khoản, nên giữ nguyên tỷ trọng, chờ khớp lệnh vượt 9.333 tỷ.
 La bàn chu kỳ TVN
 tạm tính 15/12
 Kết luận: La bàn chưa có tín hiệu đáy hay đỉnh, nhà đầu tư giữ tỷ trọng; điều kiện tín hiệu đáy cần VN-Index đóng cửa tuần trên 1.700,35 điểm. La bàn (tạm tính) đà −90, trạng thái Đà xuống; Tâm lý La bàn −42 (tạm tính), mức Sợ hãi, nhích lên từ −50 (Sợ hãi mạnh) của bản chính thức 11/12, đọc ngược chiều là đám đông bớt sợ một chút. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -174,7 +174,7 @@ Tiêu cực
 1.630 - 1.650 điểm
 PPI Mỹ nóng làm đô la vượt 106 điểm, tiền nhỏ chốt lời nhóm vừa tăng trần; độ rộng rơi lại dưới 40% mã trên giá bình quân, VIC, bất động sản Vingroup tiếp tục bị bán. Kéo lùi: VIC, bất động sản, cổ phiếu nhỏ vừa tăng nóng.
 Mốc xác nhận: đóng cửa trên 1.672 điểm kèm trên 60% mã trên giá bình quân là kịch bản Tích cực; dưới 1.650 điểm kèm dưới 40% mã trên giá bình quân là kịch bản Tiêu cực; còn lại là Cơ sở.
-Giữ 30% cổ phiếu, chưa mua đuổi cổ phiếu vừa và nhỏ vừa tăng trần. Độ rộng đã cải thiện mạnh (65,2% mã trên giá bình quân) nhưng khớp lệnh mới bằng 81% bình quân 20 phiên, nên đây là tín hiệu theo dõi chứ chưa phải tín hiệu giải ngân. Ưu tiên giữ các vị thế công nghệ, ngân hàng đang được khối ngoại mua; lập danh sách nhóm xuất khẩu có lợi từ thỏa thuận Việt - Mỹ và chỉ giải ngân thêm khi có một trong hai mốc: VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên 9.333 tỷ, hoặc văn bản Hiệp định công bố mức thuế cụ thể. PPI Mỹ tối nay và bữa tối Trump - Tập Cận Bình là hai biến số trước giờ mở cửa 16/12.
+Giữ nguyên tỷ trọng, chưa mua đuổi cổ phiếu vừa và nhỏ vừa tăng trần. Độ rộng đã cải thiện mạnh (65,2% mã trên giá bình quân) nhưng khớp lệnh mới bằng 81% bình quân 20 phiên, nên đây là tín hiệu theo dõi chứ chưa phải tín hiệu giải ngân. Ưu tiên giữ các vị thế công nghệ, ngân hàng đang được khối ngoại mua; lập danh sách nhóm xuất khẩu có lợi từ thỏa thuận Việt - Mỹ và chỉ giải ngân thêm khi có một trong hai mốc: VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên 9.333 tỷ, hoặc văn bản Hiệp định công bố mức thuế cụ thể. PPI Mỹ tối nay và bữa tối Trump - Tập Cận Bình là hai biến số trước giờ mở cửa 16/12.
 Chiến lược
 Mã
 Hành động
@@ -289,11 +289,11 @@ Thôi quan điểm khi MSN đóng cửa trên 68.800 đồng.
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 16/12/2026, giá đóng cửa phiên 15/12 làm mốc. Tuần này chưa mở lệnh Mua mới nào. Tiếp tục giữ: MCH, CTG, NLG, VPB, MSN theo quan điểm cũ.
-Nhà đầu tư cá nhân: Giữ 30% cổ phiếu, không mua đuổi cổ phiếu nhỏ vừa tăng trần; chỉ giải ngân thêm khi khớp lệnh HOSE vượt 9.333 tỷ hoặc Hiệp định công bố mức thuế cụ thể.
+Nhà đầu tư cá nhân: Giữ nguyên tỷ trọng, không mua đuổi cổ phiếu nhỏ vừa tăng trần; chỉ giải ngân thêm khi khớp lệnh HOSE vượt 9.333 tỷ hoặc Hiệp định công bố mức thuế cụ thể.
 Doanh nghiệp xuất khẩu sang Mỹ: Chuẩn bị bảng giá năm 2027 theo hai phương án thuế, vì Thủ tướng nói mức thuế sẽ thấp hơn rất nhiều nhưng con số chưa công bố; rà hồ sơ xuất xứ ngay từ bây giờ.
 Doanh nghiệp phân phối xăng dầu: Chuẩn bị số liệu số dư Quỹ bình ổn và kế hoạch kiểm toán đặc biệt trong 9 tháng theo dự thảo nghị định của Bộ Công Thương.
 Công ty chứng khoán: Nhắc khách hàng liên kết tài khoản với VNeID trước 31/12/2026, còn 16 ngày, và rà khách có mã trên HNX chuyển sang HOSE từ 28/12.
-Kết luận: phiên 15/12 là phiên chỉ số giảm nhưng độ rộng tốt lên rõ; giữ 30% cổ phiếu, chưa mua đuổi, nâng tỷ trọng khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, hạ về 25% nếu dưới 1.640 điểm. Ba điều cần nhớ: VIC lấy đi 6,32 điểm nhưng 65,2% số mã đóng cửa trên giá bình quân; Thủ tướng nói mức thuế Mỹ dành cho Việt Nam sẽ thấp hơn rất nhiều, con số còn chờ; khối ngoại mua ròng 121 tỷ sau ba phiên bán, tiền vẫn chỉ bằng 81% bình quân.
+Kết luận: phiên 15/12 là phiên chỉ số giảm nhưng độ rộng tốt lên rõ; hai mốc VN-Index cần theo dõi là 1.700 điểm và 1.640 điểm. Ba điều cần nhớ: VIC lấy đi 6,32 điểm nhưng 65,2% số mã đóng cửa trên giá bình quân; Thủ tướng nói mức thuế Mỹ dành cho Việt Nam sẽ thấp hơn rất nhiều, con số còn chờ; khối ngoại mua ròng 121 tỷ sau ba phiên bán, tiền vẫn chỉ bằng 81% bình quân.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 15/12 – 28/12/2026

@@ -1,7 +1,7 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Sáu 25/12/2026
 66% mã trên giá bình quân, ngang phiên 22/12: lần đó VN-Index mất 48,48 điểm sau hai phiên
-Kết luận: VN-Index hồi lên 1.573,14 nhưng còn dưới 1.600, khối ngoại bán ròng 499,03 tỷ: giữ 20%, chưa thêm tiền. Giữ 20% cổ phiếu; lên 25% khi VN-Index đóng cửa trên 1.600 điểm hai phiên liền, về 15% nếu đóng cửa dưới 1.540 điểm.
+Kết luận: VN-Index hồi lên 1.573,14 nhưng còn dưới 1.600, khối ngoại bán ròng 499,03 tỷ: giữ nguyên tỷ trọng, chưa thêm tiền. Hai mốc VN-Index cần theo dõi: 1.600 điểm và 1.540 điểm.
 VN-Index 25/12
 1.573,14
 +0,13%, hồi 16,70 điểm từ đáy
@@ -27,7 +27,7 @@ Hồi từ đáy, vẫn dưới 1.600
 Khối ngoại bán ròng 499,03 tỷ
 Riêng VIC 465,4 tỷ, khoảng 93% tổng; FPT được mua ròng 91,8 tỷ.
 Tóm tắt
-Kết luận: phiên 25/12 là một nhịp hồi có độ rộng tốt nhưng thiếu tiền và thiếu khối ngoại, nên chúng tôi giữ 20% cổ phiếu, chưa thêm tiền. VN-Index đóng cửa 1.573,14 điểm, tăng 2,03 điểm (+0,13%), hồi 16,70 điểm từ đáy trong phiên 1.556,44, nhưng vẫn cách mốc 1.600 điểm 26,86 điểm; mốc 1.540 điểm cũng chưa bị chạm.
+Kết luận: phiên 25/12 là một nhịp hồi có độ rộng tốt nhưng thiếu tiền và thiếu khối ngoại, nên chúng tôi giữ nguyên tỷ trọng, chưa thêm tiền. VN-Index đóng cửa 1.573,14 điểm, tăng 2,03 điểm (+0,13%), hồi 16,70 điểm từ đáy trong phiên 1.556,44, nhưng vẫn cách mốc 1.600 điểm 26,86 điểm; mốc 1.540 điểm cũng chưa bị chạm.
 Điểm chính của phiên
 Độ rộng
 66,0%
@@ -165,10 +165,10 @@ Qua khớp lệnh
 mua ròng 146,61 tỷ
 Lớn nhất
 bán HCM 412,1 tỷ; mua EIB 130,0 tỷ, STB 81,2 tỷ
-Kết luận: phiên 25/12 trung tính, nghiêng tốt nhẹ cho người đang giữ cổ phiếu vì lực bắt đáy lan rộng, nhưng chưa đủ để thêm tiền; giữ 20%, kết luận chỉ đổi khi VN-Index đóng cửa trên 1.600 điểm hai phiên liền hoặc dưới 1.540 điểm. Vì sao chưa đủ: 66,0% số mã và 70,7% giá trị khớp đóng cửa trên giá bình quân, nhưng khớp lệnh lại giảm 12,5% xuống 9.126,2 tỷ, tức người bán ngừng bán nhiều hơn là người mua dồn tiền vào, giống chợ cuối buổi bớt người xả hàng chứ chưa đông người mua. Tiền vào ngân hàng tư nhân và vài mã lớn có câu chuyện (CTG, STB, FPT, VHM), nhóm hạ tầng, tiêu dùng; tiền rút khỏi công nghệ thông tin ngoài FPT, dầu khí, chứng khoán (TCB, VPB, VPL, MCH kéo lùi 3,74 điểm). Phiên này chưa bác bỏ xu hướng giảm của bốn phiên trước: lần gần nhất độ rộng vọt tương tự là phiên 22/12 (66,1%), hai phiên sau VN-Index vẫn mất 48,48 điểm; điều dễ hiểu sai là đọc phiên hồi kèm khối ngoại bán ròng 499,03 tỷ thành tín hiệu xấu, trong khi 93% số bán đó nằm ở riêng VIC. Phiên 28/12 cần xem 299 mã mới lên HOSE có kéo khớp lệnh và độ rộng lệch đi không, khớp lệnh của các mã HOSE cũ có vượt 8.726 tỷ không, và tỷ lệ mã trên giá bình quân có giữ trên 50% không.
+Kết luận: phiên 25/12 trung tính, nghiêng tốt nhẹ cho người đang giữ cổ phiếu vì lực bắt đáy lan rộng, nhưng chưa đủ để thêm tiền; giữ nguyên tỷ trọng, kết luận chỉ đổi khi VN-Index đóng cửa trên 1.600 điểm hai phiên liền hoặc dưới 1.540 điểm. Vì sao chưa đủ: 66,0% số mã và 70,7% giá trị khớp đóng cửa trên giá bình quân, nhưng khớp lệnh lại giảm 12,5% xuống 9.126,2 tỷ, tức người bán ngừng bán nhiều hơn là người mua dồn tiền vào, giống chợ cuối buổi bớt người xả hàng chứ chưa đông người mua. Tiền vào ngân hàng tư nhân và vài mã lớn có câu chuyện (CTG, STB, FPT, VHM), nhóm hạ tầng, tiêu dùng; tiền rút khỏi công nghệ thông tin ngoài FPT, dầu khí, chứng khoán (TCB, VPB, VPL, MCH kéo lùi 3,74 điểm). Phiên này chưa bác bỏ xu hướng giảm của bốn phiên trước: lần gần nhất độ rộng vọt tương tự là phiên 22/12 (66,1%), hai phiên sau VN-Index vẫn mất 48,48 điểm; điều dễ hiểu sai là đọc phiên hồi kèm khối ngoại bán ròng 499,03 tỷ thành tín hiệu xấu, trong khi 93% số bán đó nằm ở riêng VIC. Phiên 28/12 cần xem 299 mã mới lên HOSE có kéo khớp lệnh và độ rộng lệch đi không, khớp lệnh của các mã HOSE cũ có vượt 8.726 tỷ không, và tỷ lệ mã trên giá bình quân có giữ trên 50% không.
 Giá khớp so với giá bình quân
 phiên 25/12
-Kết luận: phiên 25/12 có lực mua lan rộng thật, tốt cho tâm lý, nhưng cần thêm phiên xác nhận vì lần độ rộng tương tự ngày 22/12 không giữ được; giữ 20%, kết luận đổi khi tỷ lệ mã trên giá bình quân giữ trên 50% hai phiên liền kèm VN-Index trên 1.600 điểm. So với phiên sáng 25/12, tỷ lệ mã đóng cửa trên giá bình quân là 66,0% so với 27,7%, tốt hơn 38,3 điểm %, tính theo giá trị 70,7% so với 12,3%: lực mua mạnh dần trong phiên chiều, người mua chủ động kéo giá lên cuối phiên. So với phiên 24/12, tỷ lệ này là 66,0% so với 41,5%, tốt hơn 24,5 điểm %, theo giá trị 70,7% so với 23,1%: độ rộng thực của dòng tiền cải thiện mạnh, dù tổng tiền khớp ít hơn. Theo nhóm vốn hóa, VN30 18/30 mã trên giá bình quân (phiên 24/12 là 8/30), VNMidcap 53/70 (76%), VNSmallcap 128/196 (65%), ngoài chỉ số 49/80 (61%): nhóm vừa kéo tỷ lệ chung lên mạnh nhất. Ngân hàng cao nhất với 19/22 mã, dịch vụ hạ tầng 23/31, hàng tiêu dùng cá nhân 16/22; du lịch, giải trí 3/7 và bán lẻ 4/9 thấp nhất. Thẻ chu kỳ không có tín hiệu đáy hay đỉnh: VN-Index ở 1% biên độ 60 phiên, hai dấu hiệu tiền lớn bán đè và trụ bị bán đè của phiên 24/12 đã tắt. Đọc cùng các hàm ý, lực mua đã quay lại nhưng chi phí vốn cuối năm chưa giảm, nên giữ 20%, chưa thêm tiền trước khi VN-Index đóng cửa trên 1.600 điểm hai phiên liền.
+Kết luận: phiên 25/12 có lực mua lan rộng thật, tốt cho tâm lý, nhưng cần thêm phiên xác nhận vì lần độ rộng tương tự ngày 22/12 không giữ được; giữ nguyên tỷ trọng, kết luận đổi khi tỷ lệ mã trên giá bình quân giữ trên 50% hai phiên liền kèm VN-Index trên 1.600 điểm. So với phiên sáng 25/12, tỷ lệ mã đóng cửa trên giá bình quân là 66,0% so với 27,7%, tốt hơn 38,3 điểm %, tính theo giá trị 70,7% so với 12,3%: lực mua mạnh dần trong phiên chiều, người mua chủ động kéo giá lên cuối phiên. So với phiên 24/12, tỷ lệ này là 66,0% so với 41,5%, tốt hơn 24,5 điểm %, theo giá trị 70,7% so với 23,1%: độ rộng thực của dòng tiền cải thiện mạnh, dù tổng tiền khớp ít hơn. Theo nhóm vốn hóa, VN30 18/30 mã trên giá bình quân (phiên 24/12 là 8/30), VNMidcap 53/70 (76%), VNSmallcap 128/196 (65%), ngoài chỉ số 49/80 (61%): nhóm vừa kéo tỷ lệ chung lên mạnh nhất. Ngân hàng cao nhất với 19/22 mã, dịch vụ hạ tầng 23/31, hàng tiêu dùng cá nhân 16/22; du lịch, giải trí 3/7 và bán lẻ 4/9 thấp nhất. Thẻ chu kỳ không có tín hiệu đáy hay đỉnh: VN-Index ở 1% biên độ 60 phiên, hai dấu hiệu tiền lớn bán đè và trụ bị bán đè của phiên 24/12 đã tắt. Đọc cùng các hàm ý, lực mua đã quay lại nhưng chi phí vốn cuối năm chưa giảm, nên giữ nguyên tỷ trọng, chưa thêm tiền trước khi VN-Index đóng cửa trên 1.600 điểm hai phiên liền.
 La bàn chu kỳ TVN
 chính thức tuần 25/12
 Kết luận: La bàn chu kỳ tuần kết thúc 25/12 (bản chính thức) ở đà −89, trạng thái Đà xuống, chưa có tín hiệu đáy; giữ tư thế phòng thủ với cả thị trường. Tâm lý La bàn −29, mức Sợ hãi (đọc ngược chiều); tín hiệu đáy chỉ bật khi VN-Index đóng cửa tuần trên 1.685,49 điểm cùng hai điều kiện còn lại. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -179,12 +179,12 @@ Cơ sở
 Giằng co quanh 1.570-1.580 khi 299 mã lần đầu giao dịch trên HOSE với biên độ ±7% và chỉ khớp lô chẵn; thanh khoản cả sàn tăng vì rổ lớn hơn chứ chưa phải tiền mới. Ngân hàng tư nhân, hạ tầng giữ nhịp; công nghệ, dầu khí còn yếu.
 Tích cực
 1.600 - 1.620 điểm
-Lực bắt đáy của phiên 25/12 lan sang ngân hàng quốc doanh và Vingroup, VN-Index đóng cửa trên 1.600 điểm kèm khớp lệnh trên 8.726 tỷ (tính trên các mã HOSE trước 28/12); cần thêm một phiên trên 1.600 mới nâng lên 25%.
+Lực bắt đáy của phiên 25/12 lan sang ngân hàng quốc doanh và Vingroup, VN-Index đóng cửa trên 1.600 điểm kèm khớp lệnh trên 8.726 tỷ (tính trên các mã HOSE trước 28/12); mốc VN-Index cần theo dõi là 1.600 điểm.
 Tiêu cực
 1.500 - 1.540 điểm
 Nhịp hồi thất bại như sau phiên 22/12, bán giải chấp cuối năm quay lại khi lãi suất qua đêm còn trên 4%, VN-Index đóng cửa dưới 1.540 điểm; ngân hàng, chứng khoán, bất động sản dẫn chiều giảm.
-Mốc xác nhận: đóng cửa trên 1.600 điểm kèm khớp lệnh trên 8.726 tỷ (tính trên các mã HOSE trước 28/12) là kịch bản Tích cực, giữ thêm một phiên nữa thì nâng lên 25%; đóng cửa dưới 1.540 điểm là kịch bản Tiêu cực, khi đó hạ về 15% trong phiên kế tiếp; các trường hợp còn lại là Cơ sở, giữ 20%.
-Kết luận: giữ 20% cổ phiếu trong phiên 28/12 với FPT và phần thăm dò VNM, không mở lệnh mua mới, chờ VN-Index đóng cửa trên 1.600 điểm hai phiên liền. Lệnh bán POW trong phiên 25/12 đã đưa danh mục về đúng 20% như báo trước; POW đóng cửa 12.400 đồng, cao hơn giá đóng cửa làm mốc 12.000 đồng, nên lệnh bán ở giá cao hơn dự kiến. Bộ mốc giữ nguyên: lên 25% khi VN-Index đóng cửa trên 1.600 điểm hai phiên liền, về 15% nếu đóng cửa dưới 1.540 điểm. Phiên 28/12 có 299 mã mới vào rổ HOSE, mọi so sánh khớp lệnh tính trên các mã HOSE trước 28/12; đừng đọc thanh khoản cả sàn tăng thành tiền mới vào.
+Mốc xác nhận: đóng cửa trên 1.600 điểm kèm khớp lệnh trên 8.726 tỷ (tính trên các mã HOSE trước 28/12) là kịch bản Tích cực, giữ thêm một phiên nữa thì nâng tỷ trọng; đóng cửa dưới 1.540 điểm là kịch bản Tiêu cực, khi đó hạ tỷ trọng trong phiên kế tiếp; các trường hợp còn lại là Cơ sở, giữ nguyên tỷ trọng.
+Kết luận: giữ nguyên tỷ trọng trong phiên 28/12 với FPT và phần thăm dò VNM, không mở lệnh mua mới, chờ VN-Index đóng cửa trên 1.600 điểm hai phiên liền. Lệnh bán POW trong phiên 25/12 đã đưa danh mục về đúng 20% như báo trước; POW đóng cửa 12.400 đồng, cao hơn giá đóng cửa làm mốc 12.000 đồng, nên lệnh bán ở giá cao hơn dự kiến. Bộ mốc giữ nguyên: VN-Index 1.600 điểm và 1.540 điểm. Phiên 28/12 có 299 mã mới vào rổ HOSE, mọi so sánh khớp lệnh tính trên các mã HOSE trước 28/12; đừng đọc thanh khoản cả sàn tăng thành tiền mới vào.
 Chiến lược
 Mã
 Hành động
@@ -277,7 +277,7 @@ Thôi quan điểm khi VPB đóng cửa trên 21.000 đồng.
 POW
 Bỏ khỏi danh mục
 không áp dụng
-Đã bán trong phiên 25/12 theo lệnh hạ tỷ trọng về 20%; POW đóng cửa 12.400 đồng (+3,33%), khối ngoại mua ròng 20,3 tỷ, cắt chuỗi 3 phiên bán ròng.
+Đã bán trong phiên 25/12 theo lệnh hạ tỷ trọng; POW đóng cửa 12.400 đồng (+3,33%), khối ngoại mua ròng 20,3 tỷ, cắt chuỗi 3 phiên bán ròng.
 TVN đưa POW trở lại danh mục khi POW đóng cửa trên 12.700 đồng và VN-Index đóng cửa trên 1.600 điểm.
 6%
 11%
@@ -287,12 +287,12 @@ TVN đưa POW trở lại danh mục khi POW đóng cửa trên 12.700 đồng v
 8%
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
-Khuyến nghị có hiệu lực cho phiên kế tiếp 28/12/2026; giá đóng cửa phiên 25/12 làm mốc. Danh mục giữ 20% cổ phiếu sau lệnh bán POW trong phiên 25/12; không mở lệnh Mua mới.
-Nhà đầu tư cá nhân. Giữ tỷ trọng 20%, không mua đuổi phiên hồi khi khớp lệnh chưa vượt bình quân rõ rệt; với mã đang giữ, đặt sẵn lệnh cắt lỗ theo bảng khuyến nghị trước kỳ nghỉ Tết Dương lịch 01/01.
+Khuyến nghị có hiệu lực cho phiên kế tiếp 28/12/2026; giá đóng cửa phiên 25/12 làm mốc. Danh mục giữ nguyên tỷ trọng sau lệnh bán POW trong phiên 25/12; không mở lệnh Mua mới.
+Nhà đầu tư cá nhân. Giữ nguyên tỷ trọng, không mua đuổi phiên hồi khi khớp lệnh chưa vượt bình quân rõ rệt; với mã đang giữ, đặt sẵn lệnh cắt lỗ theo bảng khuyến nghị trước kỳ nghỉ Tết Dương lịch 01/01.
 Doanh nghiệp niêm yết. Doanh nghiệp trong 299 mã lên HOSE từ 28/12 nên chuẩn bị kịch bản trả lời cổ đông khi giá biến động mạnh với biên độ ±7% và chỉ khớp lô chẵn phiên đầu.
 Doanh nghiệp vay vốn ngân hàng. Lãi suất qua đêm 4,2% và kỳ một tháng 8,73% cho thấy vốn ngắn hạn cuối năm còn đắt; chốt nhu cầu vốn qua Tết sớm, không chờ lãi suất giảm theo thông điệp chính sách.
-TVN & Partners. Gửi khách hàng ghi chú về luật giữ 20% cổ phiếu, cách đọc thanh khoản HOSE sau ngày 28/12 và hạn liên kết VNeID 31/12.
-Kết luận: phiên 25/12 hồi có độ rộng 66,0% nhưng thiếu tiền (khớp lệnh −12,5%) và khối ngoại bán ròng 499,03 tỷ, nên giữ 20%, chưa thêm tiền. Điều thay đổi kết luận theo hướng tốt là VN-Index đóng cửa trên 1.600 điểm hai phiên liền (lên 25%); theo hướng xấu là đóng cửa dưới 1.540 điểm (về 15%).
+TVN & Partners. Gửi khách hàng ghi chú về luật giữ nguyên tỷ trọng, cách đọc thanh khoản HOSE sau ngày 28/12 và hạn liên kết VNeID 31/12.
+Kết luận: phiên 25/12 hồi có độ rộng 66,0% nhưng thiếu tiền (khớp lệnh −12,5%) và khối ngoại bán ròng 499,03 tỷ, nên giữ nguyên tỷ trọng, chưa thêm tiền. Điều thay đổi kết luận theo hướng tốt là VN-Index đóng cửa trên 1.600 điểm hai phiên liền; theo hướng xấu là đóng cửa dưới 1.540 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 25/12/2026 – 08/01/2027
@@ -511,7 +511,7 @@ Vài quý
 khu công nghiệp, logistics
 nhập linh kiện từ Trung Quốc
 Nguồn gốc: CME FedWatch, Reuters, AP, ICE qua bản sáng 25/12; Benzinga (bài đăng của Bộ trưởng Tài chính Mỹ); Gulf News; NBC; Bộ Thương mại Trung Quốc; KuCoin. Số trong nước đối chiếu HOSE qua FireAnt, Ngân hàng Nhà nước qua CafeF, Thanh Niên.
-Kết luận: kênh chênh lệch lãi suất vẫn gánh phần lớn tác động quốc tế, nhưng phiên 25/12 quốc tế gần như đứng yên vì Mỹ, châu Âu nghỉ lễ, nên diễn biến trong nước là cung cầu nội địa; giữ 20%, không đổi tỷ trọng vì tin quốc tế. Chỗ có thể định giá sai: khối ngoại bán ròng 499,03 tỷ dễ bị đọc là vốn ngoại rút, trong khi khoảng 93% nằm ở một mã; mốc theo dõi là biên bản Fed 02:00 ngày 31/12 và Brent trên 93 USD hay dưới 88 USD.
+Kết luận: kênh chênh lệch lãi suất vẫn gánh phần lớn tác động quốc tế, nhưng phiên 25/12 quốc tế gần như đứng yên vì Mỹ, châu Âu nghỉ lễ, nên diễn biến trong nước là cung cầu nội địa; giữ nguyên tỷ trọng, không đổi tỷ trọng vì tin quốc tế. Chỗ có thể định giá sai: khối ngoại bán ròng 499,03 tỷ dễ bị đọc là vốn ngoại rút, trong khi khoảng 93% nằm ở một mã; mốc theo dõi là biên bản Fed 02:00 ngày 31/12 và Brent trên 93 USD hay dưới 88 USD.
 Lịch theo dõi
 giờ Việt Nam
 Thời điểm

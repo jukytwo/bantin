@@ -1,6 +1,6 @@
 CHÍNH SÁCH VÀ TIỀN TỆ
 Chủ Nhật 20/12/2026
-Kết luận: cuối tuần không có văn bản nào đổi hướng điều hành; tiền đồng rẻ trong liên ngân hàng nhưng tỷ giá kỷ lục 25.725 và tin Iran báo bốn tàu cháy giữ phiên 21/12 ở thế phòng thủ, chưa nâng tỷ trọng. Giữ 30% cổ phiếu; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm.
+Kết luận: cuối tuần không có văn bản nào đổi hướng điều hành; tiền đồng rẻ trong liên ngân hàng nhưng tỷ giá kỷ lục 25.725 và giá dầu cao giữ phiên 21/12 ở thế phòng thủ, chưa nâng tỷ trọng. Hai mốc VN-Index cần theo dõi: 1.700 điểm và 1.640 điểm.
 Qua đêm liên ngân hàng
 2,16%
 phiên 17/12, −2,95 điểm %
@@ -23,10 +23,10 @@ Tiền đồng rẻ, đô la đắt
 Qua đêm 2,16%; tỷ giá trung tâm 25.725, kỷ lục.
 Dầu là rủi ro đầu tuần
 Iran báo bốn tàu cháy 19/12, chưa được xác minh.
-Giữ 30%, mốc 1.640 quyết định
-Dưới 1.640 về 25%; trên 1.700 lên 35%.
+Giữ nguyên tỷ trọng, mốc 1.640 quyết định
+Dưới 1.640; mốc VN-Index cần theo dõi là 1.700 điểm.
 Tóm tắt
-Kết luận: hai ngày cuối tuần không có văn bản nào đổi hướng điều hành tiền tệ; tiền đồng đang rẻ trong liên ngân hàng nhưng tỷ giá trung tâm ở mức kỷ lục và rủi ro dầu quay lại, nên chúng tôi giữ 30% cổ phiếu cho phiên 21/12 và chưa nâng tỷ trọng. Số liệu tổng kết tuần công bố hôm 19-20/12 cho thấy Ngân hàng Nhà nước hút ròng 15.169,83 tỷ qua thị trường mở, tuần hút ròng thứ ba liên tiếp, cộng dồn 51.527,13 tỷ, nhưng lãi suất qua đêm tiền đồng vẫn rơi xuống 2,16% phiên 17/12, giảm 2,95 điểm % trong một tuần (Thời báo Tài chính, Thời báo Ngân hàng). Cùng tuần, tỷ giá trung tâm tăng 36 đồng lên 25.725 đồng/USD. VN-Index đóng tuần ở 1.643,33 điểm, chỉ cách mốc 1.640 điểm 3,33 điểm.
+Kết luận: hai ngày cuối tuần không có văn bản nào đổi hướng điều hành tiền tệ; tiền đồng đang rẻ trong liên ngân hàng nhưng tỷ giá trung tâm ở mức kỷ lục và rủi ro dầu quay lại, nên chúng tôi giữ nguyên tỷ trọng cho phiên 21/12 và chưa nâng tỷ trọng. Số liệu tổng kết tuần công bố hôm 19-20/12 cho thấy Ngân hàng Nhà nước hút ròng 15.169,83 tỷ qua thị trường mở, tuần hút ròng thứ ba liên tiếp, cộng dồn 51.527,13 tỷ, nhưng lãi suất qua đêm tiền đồng vẫn rơi xuống 2,16% phiên 17/12, giảm 2,95 điểm % trong một tuần (Thời báo Tài chính, Thời báo Ngân hàng). Cùng tuần, tỷ giá trung tâm tăng 36 đồng lên 25.725 đồng/USD. VN-Index đóng tuần ở 1.643,33 điểm, chỉ cách mốc 1.640 điểm 3,33 điểm.
 Điểm chính của ngày
 Cầm cố giấy tờ có giá tuần
 26.627 tỷ
@@ -339,7 +339,7 @@ Cao
 16%
 40%
 11%
-Phiên 21/12: VN-Index có giữ mốc 1.640 điểm khi kỳ cơ cấu quỹ có hiệu lực; đóng cửa dưới mốc thì hạ về 25%.
+Phiên 21/12: VN-Index có giữ mốc 1.640 điểm khi kỳ cơ cấu quỹ có hiệu lực; đóng cửa dưới mốc thì hạ tỷ trọng.
 Brent phiên Á sáng 21/12 sau tin Iran báo bốn tàu cháy: trên 92 USD là tổ hợp xấu cho hàng không, vận tải và CPI.
 Tỷ giá trung tâm và lãi suất liên ngân hàng một tháng: tỷ giá vượt 25.750 đồng cùng lãi một tháng trên 7,5% là tín hiệu thanh khoản cuối năm căng lên.
 Chỉ tiêu tín dụng 2027 cuối tháng 12 và PCE Mỹ ngày 23/12.

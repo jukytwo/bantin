@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Sáu 04/12/2026
-Kết luận: VN-Index đảo chiều nhờ tổ chức mua lại trong phiên chiều, 66,8% số mã HOSE đóng cửa trên giá bình quân so với 27,0% lúc hết phiên sáng, nhưng khớp lệnh chỉ bằng 87,5% bình quân 20 phiên nên phiên 07/12 vẫn giữ 30% cổ phiếu. Giữ TCB thăm dò, FPT, POW; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm.
+Kết luận: VN-Index đảo chiều nhờ tổ chức mua lại trong phiên chiều, 66,8% số mã HOSE đóng cửa trên giá bình quân so với 27,0% lúc hết phiên sáng, nhưng khớp lệnh chỉ bằng 87,5% bình quân 20 phiên nên phiên 07/12 giữ nguyên tỷ trọng. Giữ TCB thăm dò, FPT, POW; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm.
 VN-Index 04/12
 1.659,55
 +9,81 điểm, +0,59%
@@ -23,10 +23,10 @@ Nikkei -2,7%
 Mã trên giá bình quân từ 27,0% lên 66,8%.
 Tổ chức quay lại mua
 Khối ngoại +164,8 tỷ, tự doanh +350,8 tỷ.
-Giữ 30% cổ phiếu
-Tiền chưa đủ để nâng; lên 35% trên 1.700.
+Giữ nguyên tỷ trọng
+Tiền chưa đủ để nâng; mốc VN-Index cần theo dõi là 1.700 điểm.
 Tóm tắt
-Kết luận quan trọng nhất: lực mua của tổ chức quay lại trong phiên chiều và kéo cả thị trường lên, nhưng tiền vẫn mỏng nên giữ 30% cổ phiếu trong phiên 07/12. VN-Index tăng 9,81 điểm (+0,59%) lên 1.659,55 sau khi có lúc về 1.644,07; hết phiên sáng chỉ 27,0% số mã HOSE trên giá bình quân, đóng cửa lên 66,8% (250/374 mã), cao hơn hẳn mức 51,9% phiên 03/12; tính theo giá trị khớp, tỷ lệ này là 78,7%. Khớp lệnh HOSE 9.094 tỷ đồng, giảm 6,8% và chỉ bằng 87,5% bình quân 20 phiên.
+Kết luận quan trọng nhất: lực mua của tổ chức quay lại trong phiên chiều và kéo cả thị trường lên, nhưng tiền vẫn mỏng nên giữ nguyên tỷ trọng trong phiên 07/12. VN-Index tăng 9,81 điểm (+0,59%) lên 1.659,55 sau khi có lúc về 1.644,07; hết phiên sáng chỉ 27,0% số mã HOSE trên giá bình quân, đóng cửa lên 66,8% (250/374 mã), cao hơn hẳn mức 51,9% phiên 03/12; tính theo giá trị khớp, tỷ lệ này là 78,7%. Khớp lệnh HOSE 9.094 tỷ đồng, giảm 6,8% và chỉ bằng 87,5% bình quân 20 phiên.
 Điểm chính của phiên
 Khối ngoại
 +164,8 tỷ
@@ -146,10 +146,10 @@ Trong đó khớp lệnh
 +300,0 tỷ
 Tự doanh phiên 03/12 (FireAnt)
 -59,1 tỷ
-Kết luận: phiên 04/12 tốt ở cả độ rộng lẫn dòng tiền tổ chức nhưng chưa đủ thanh khoản, nên giữ 30% cổ phiếu, chưa tăng tỷ trọng, và chỉ đổi kết luận khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên (lên 35%) hoặc dưới 1.640 điểm (về 25%). Tiền phiên này vào công nghệ, bán lẻ, ngân hàng quốc doanh và VCB, MCH; tiền rút khỏi HDB, STB, MSB ở khối ngoại và khỏi nhóm hàng cá nhân, PNJ (-3,29%). Vì sao chỉ số chỉ tăng 0,59% mà độ rộng lại tốt lên mạnh: phiên sáng gần như cả sàn bị bán dưới giá bình quân (27,0% số mã, 6,8% giá trị trên giá bình quân), rồi phiên chiều người mua chấp nhận trả giá cao dần, nên giá đóng cửa của đa số mã nằm trên mức giá họ khớp trung bình trong ngày; giống một phiên chợ ế buổi sáng, chiều khách quay lại và trả giá cao hơn. Diễn biến này bác bỏ kịch bản tiêu cực 1.610-1.635 điểm của bản 03/12 và nằm trong kịch bản cơ sở 1.635-1.665 điểm; nó xác nhận cách đọc rằng thị trường không bán tháo, nhưng chưa xác nhận xu hướng tăng vì khớp lệnh giảm 6,8%. Điều thị trường chưa thấy: khối ngoại mua ròng ở Việt Nam đúng ngày họ bán ròng 957,9 tỷ won ở Hàn Quốc, và tiền tập trung vào FPT, TCB, MBB chứ không mua dàn trải. Phiên 07/12 cần theo dõi: VN-Index giữ trên 1.645 điểm, khớp lệnh vượt 10.000 tỷ đồng và khối ngoại tiếp tục mua ròng sau số việc làm Mỹ tối nay (ngưỡng TVN).
+Kết luận: phiên 04/12 tốt ở cả độ rộng lẫn dòng tiền tổ chức nhưng chưa đủ thanh khoản, nên giữ nguyên tỷ trọng, chưa tăng tỷ trọng, và chỉ đổi kết luận khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên hoặc dưới 1.640 điểm. Tiền phiên này vào công nghệ, bán lẻ, ngân hàng quốc doanh và VCB, MCH; tiền rút khỏi HDB, STB, MSB ở khối ngoại và khỏi nhóm hàng cá nhân, PNJ (-3,29%). Vì sao chỉ số chỉ tăng 0,59% mà độ rộng lại tốt lên mạnh: phiên sáng gần như cả sàn bị bán dưới giá bình quân (27,0% số mã, 6,8% giá trị trên giá bình quân), rồi phiên chiều người mua chấp nhận trả giá cao dần, nên giá đóng cửa của đa số mã nằm trên mức giá họ khớp trung bình trong ngày; giống một phiên chợ ế buổi sáng, chiều khách quay lại và trả giá cao hơn. Diễn biến này bác bỏ kịch bản tiêu cực 1.610-1.635 điểm của bản 03/12 và nằm trong kịch bản cơ sở 1.635-1.665 điểm; nó xác nhận cách đọc rằng thị trường không bán tháo, nhưng chưa xác nhận xu hướng tăng vì khớp lệnh giảm 6,8%. Điều thị trường chưa thấy: khối ngoại mua ròng ở Việt Nam đúng ngày họ bán ròng 957,9 tỷ won ở Hàn Quốc, và tiền tập trung vào FPT, TCB, MBB chứ không mua dàn trải. Phiên 07/12 cần theo dõi: VN-Index giữ trên 1.645 điểm, khớp lệnh vượt 10.000 tỷ đồng và khối ngoại tiếp tục mua ròng sau số việc làm Mỹ tối nay (ngưỡng TVN).
 Giá khớp so với giá bình quân
 phiên 04/12
-Kết luận: độ rộng phiên 04/12 tốt nhất trong nhiều phiên, tốt cho người đang giữ cổ phiếu, nhưng thanh khoản chưa xác nhận nên giữ 30%, không mua đuổi; đổi kết luận khi tỷ lệ trên giá bình quân giữ trên 60% kèm khớp lệnh vượt bình quân 20 phiên. Giá khớp so với giá bình quân: 250/374 mã HOSE (66,8%) đóng cửa trên giá bình quân, 86 mã dưới, 38 mã bằng; tính theo giá trị khớp là 78,7%. So với hết phiên sáng 04/12, tỷ lệ này tăng từ 27,0% lên 66,8%, tốt hơn 39,9 điểm %, tính theo giá trị từ 6,8% lên 78,7%, tức lực mua mạnh dần trong phiên chiều; so với phiên 03/12 tăng từ 51,9%, tốt hơn 14,9 điểm %, độ rộng thực của dòng tiền đang cải thiện. Theo nhóm vốn hóa: VN30 22/30 (73%), VNMidcap 57/70 (81%), VNSmallcap 125/193 (65%), ngoài chỉ số 46/81 (57%); nhóm vừa kéo tỷ lệ chung lên mạnh nhất, VN30 tăng từ 11/30 phiên 03/12. Cao nhất bảo hiểm 4/5, ngân hàng 18/23, hóa chất 18/23; thấp nhất ôtô và linh kiện 3/7, công nghệ thông tin 4/8 dù FPT tăng 2,63%. Thẻ chu kỳ ở bậc theo dõi khả năng tạo đáy, chưa có pha bán tháo; lịch sử 8 đợt từ 10/2022 cho 95% số lần cao hơn sau 20 phiên nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: tổ chức mua lại trong lúc chính sách hạ đòn bẩy và giữ thanh khoản bằng hoán đổi, nên đây là hồi phục kỹ thuật có tiền đỡ chứ chưa phải đáy xác nhận.
+Kết luận: độ rộng phiên 04/12 tốt nhất trong nhiều phiên, tốt cho người đang giữ cổ phiếu, nhưng thanh khoản chưa xác nhận nên giữ nguyên tỷ trọng, không mua đuổi; đổi kết luận khi tỷ lệ trên giá bình quân giữ trên 60% kèm khớp lệnh vượt bình quân 20 phiên. Giá khớp so với giá bình quân: 250/374 mã HOSE (66,8%) đóng cửa trên giá bình quân, 86 mã dưới, 38 mã bằng; tính theo giá trị khớp là 78,7%. So với hết phiên sáng 04/12, tỷ lệ này tăng từ 27,0% lên 66,8%, tốt hơn 39,9 điểm %, tính theo giá trị từ 6,8% lên 78,7%, tức lực mua mạnh dần trong phiên chiều; so với phiên 03/12 tăng từ 51,9%, tốt hơn 14,9 điểm %, độ rộng thực của dòng tiền đang cải thiện. Theo nhóm vốn hóa: VN30 22/30 (73%), VNMidcap 57/70 (81%), VNSmallcap 125/193 (65%), ngoài chỉ số 46/81 (57%); nhóm vừa kéo tỷ lệ chung lên mạnh nhất, VN30 tăng từ 11/30 phiên 03/12. Cao nhất bảo hiểm 4/5, ngân hàng 18/23, hóa chất 18/23; thấp nhất ôtô và linh kiện 3/7, công nghệ thông tin 4/8 dù FPT tăng 2,63%. Thẻ chu kỳ ở bậc theo dõi khả năng tạo đáy, chưa có pha bán tháo; lịch sử 8 đợt từ 10/2022 cho 95% số lần cao hơn sau 20 phiên nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: tổ chức mua lại trong lúc chính sách hạ đòn bẩy và giữ thanh khoản bằng hoán đổi, nên đây là hồi phục kỹ thuật có tiền đỡ chứ chưa phải đáy xác nhận.
 La bàn chu kỳ TVN
 chính thức tuần 04/12
 La bàn chu kỳ TVN (bản chính thức tuần kết thúc 04/12): đà −87, trạng thái Đà xuống; tâm lý −58, mức Sợ hãi mạnh, vượt ngưỡng −50 từ −43 tuần trước. Chưa có tín hiệu hiện hành; VN-Index cần đóng cửa tuần trên 1.715,7 điểm (trung bình 10 tuần), cao hơn mức đóng cửa 1.659,55 khoảng 3,4%, kèm điểm đà cao hơn 4 tuần trước. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -179,7 +179,7 @@ Tiêu cực
 1.620 - 1.645 điểm
 Số việc làm Mỹ mạnh đẩy đô la và lợi suất lên, châu Á giảm tiếp; VN-Index thủng 1.644,07 điểm, đáy phiên 04/12.
 Mốc phân định: VN30 trên 1.774 điểm kèm khớp lệnh trên 10.388 tỷ đồng xác nhận kịch bản tích cực; VN-Index đóng cửa dưới 1.645 điểm xác nhận kịch bản tiêu cực; giữa hai mốc là kịch bản cơ sở.
-Giữ tỷ trọng cổ phiếu 30% trong phiên 07/12, không mua đuổi phiên tăng có thanh khoản thấp, ưu tiên giữ TCB, FPT, POW. Lý do: 66,8% số mã trên giá bình quân và hai khối tổ chức cùng mua ròng là tín hiệu tốt, nhưng khớp lệnh 87,5% bình quân 20 phiên và thẻ chu kỳ vẫn ở bậc theo dõi; lịch sử 8 đợt tương tự từ 10/2022 cho 95% số lần cao hơn sau 20 phiên nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên; về 25% nếu đóng cửa dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm, các ngưỡng giữ nguyên như bản 03/12. Chỉ giải ngân thêm khi có một phiên dưới 25% số mã trên giá bình quân trong lúc VN-Index dưới 1.680 điểm.
+Giữ nguyên tỷ trọng trong phiên 07/12, không mua đuổi phiên tăng có thanh khoản thấp, ưu tiên giữ TCB, FPT, POW. Lý do: 66,8% số mã trên giá bình quân và hai khối tổ chức cùng mua ròng là tín hiệu tốt, nhưng khớp lệnh 87,5% bình quân 20 phiên và thẻ chu kỳ vẫn ở bậc theo dõi; lịch sử 8 đợt tương tự từ 10/2022 cho 95% số lần cao hơn sau 20 phiên nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Các mốc VN-Index cần theo dõi: 1.700 điểm, 1.640 điểm và 1.580 điểm. Chỉ giải ngân thêm khi có một phiên dưới 25% số mã trên giá bình quân trong lúc VN-Index dưới 1.680 điểm.
 Chiến lược
 Mã
 Hành động
@@ -302,11 +302,11 @@ Thôi quan điểm khi giá đóng cửa trên 20.500 đồng kèm khối ngoạ
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán; nhà đầu tư tự chịu trách nhiệm quyết định. Tiếp tục giữ quan điểm: VIC, PNJ, NLG, CTG, VPB, HPG.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 07/12/2026, giá đóng cửa phiên 04/12 làm mốc; các mã Đứng ngoài để trống mục tiêu, cắt lỗ, cột cuối là điều kiện thôi quan điểm.
-Nhà đầu tư cá nhân: giữ 30% cổ phiếu, không mua đuổi phiên tăng thanh khoản thấp; liên kết tài khoản chứng khoán với VNeID trước hạn 31/12.
+Nhà đầu tư cá nhân: giữ nguyên tỷ trọng, không mua đuổi phiên tăng thanh khoản thấp; liên kết tài khoản chứng khoán với VNeID trước hạn 31/12.
 Nhà đầu tư dùng ký quỹ: đọc kỹ dự thảo sửa Thông tư 121/2020: tỷ lệ duy trì 30%, mỗi mã tối đa 10% vốn chủ của công ty chứng khoán; giảm vay ở mã thanh khoản thấp.
 Công ty chứng khoán: rà soát dư nợ ký quỹ theo trần 200% vốn chủ và trái phiếu doanh nghiệp 70% vốn chủ trước hiệu lực dự kiến 01/03/2027.
 Doanh nghiệp có nhu cầu USD: giá bán USD Vietcombank đã về 26.350 đồng từ đỉnh 26.550; chia nhỏ lịch mua, tránh dồn vào tuần họp Fed 08-09/12.
-Kết luận: lực mua tổ chức quay lại nhưng tiền còn mỏng; giữ 30% cổ phiếu, giữ TCB, FPT, POW, không mua đuổi. Ba bằng chứng: tỷ lệ mã trên giá bình quân tăng từ 27,0% lúc hết phiên sáng lên 66,8%; khối ngoại mua ròng 164,8 tỷ và tự doanh 350,8 tỷ; khớp lệnh chỉ 87,5% bình quân 20 phiên. Hoán đổi 2 tỷ USD và giá USD hạ từ đỉnh giảm bớt sức ép tỷ giá trước Fed, còn dự thảo siết ký quỹ là lực hãm dài hạn cho dòng tiền vay. Đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm (về 25%) hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên (lên 35%).
+Kết luận: lực mua tổ chức quay lại nhưng tiền còn mỏng; giữ nguyên tỷ trọng, giữ TCB, FPT, POW, không mua đuổi. Ba bằng chứng: tỷ lệ mã trên giá bình quân tăng từ 27,0% lúc hết phiên sáng lên 66,8%; khối ngoại mua ròng 164,8 tỷ và tự doanh 350,8 tỷ; khớp lệnh chỉ 87,5% bình quân 20 phiên. Hoán đổi 2 tỷ USD và giá USD hạ từ đỉnh giảm bớt sức ép tỷ giá trước Fed, còn dự thảo siết ký quỹ là lực hãm dài hạn cho dòng tiền vay. Đổi kết luận khi VN-Index đóng cửa dưới 1.640 điểm hoặc trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 04/12 – 17/12/2026
@@ -607,7 +607,7 @@ Cao
 40%
 11%
 Tối 04/12, 20:30: việc làm tháng 11 của Mỹ, dự báo khoảng +90.000, thất nghiệp 4,1%; số mạnh hơn dự báo làm tăng khả năng Fed tăng 0,5 điểm %.
-Phiên 07/12: VN-Index giữ trên 1.645 điểm, khớp lệnh HOSE vượt 10.000 tỷ đồng (ngưỡng TVN); đóng cửa dưới 1.640 điểm thì về 25% cổ phiếu.
+Phiên 07/12: VN-Index giữ trên 1.645 điểm, khớp lệnh HOSE vượt 10.000 tỷ đồng (ngưỡng TVN); mốc VN-Index cần theo dõi là 1.640 điểm.
 Tỷ giá: giá bán USD Vietcombank giữ dưới 26.400 đồng và qua đêm liên ngân hàng dưới 5,5% là sức ép đã dịu (ngưỡng TVN).
 La bàn chu kỳ TVN: đà −87 (Đà xuống), tâm lý −58 Sợ hãi mạnh (bản chính thức tuần 04/12); ngưỡng VN-Index cần lấy lại 1.715,7 điểm. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
 Dự thảo sửa Thông tư 121/2020/TT-BTC về cho vay ký quỹ: theo dõi hạn góp ý và phản hồi của công ty chứng khoán.

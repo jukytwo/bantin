@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Sáu 27/11/2026
-Kết luận: VN-Index hồi 24,22 điểm lên 1.653,90, khối ngoại mua ròng 562,1 tỷ đồng, nhưng khớp lệnh HOSE chỉ bằng 80,6% bình quân 20 phiên: hồi kỹ thuật, chưa xác nhận đáy. Giữ tỷ trọng cổ phiếu 25%; lên 30% khi VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân, về 20% nếu dưới 1.580 điểm.
+Kết luận: VN-Index hồi 24,22 điểm lên 1.653,90, khối ngoại mua ròng 562,1 tỷ đồng, nhưng khớp lệnh HOSE chỉ bằng 80,6% bình quân 20 phiên: hồi kỹ thuật, chưa xác nhận đáy. Hai mốc VN-Index cần theo dõi: 1.660 điểm và 1.580 điểm.
 VN-Index 27/11
 1.653,90
 +24,22 điểm, +1,49%
@@ -23,10 +23,10 @@ Hồi có độ rộng
 61,7% mã trên giá bình quân, khớp lệnh 80,6% bình quân.
 Khối ngoại mua lại
 Mua ròng 562,1 tỷ, riêng FPT 181,6 tỷ.
-Giữ 25%, chờ 1.660
+Giữ nguyên tỷ trọng, chờ 1.660
 Chạm 1.662,83 rồi đóng 1.653,90.
 Tóm tắt
-Kết luận quan trọng nhất: nhịp hồi 27/11 chưa đủ để mua lại. VN-Index tăng 24,22 điểm (+1,49%) lên 1.653,90, 61,7% số mã HOSE đóng trên giá bình quân và khối ngoại mua ròng 562,1 tỷ đồng sau 7 phiên bán, đúng ngày Thủ tướng nói Việt Nam và Mỹ cơ bản kết thúc đàm phán thuế. Nhưng khớp lệnh HOSE chỉ 9.194,6 tỷ đồng, bằng 80,6% bình quân 20 phiên, và chỉ số chạm 1.662,83 trong phiên rồi đóng dưới ngưỡng 1.660; chúng tôi giữ tỷ trọng 25%, không mua đuổi nhóm dầu khí vừa tăng 6-7%.
+Kết luận quan trọng nhất: nhịp hồi 27/11 chưa đủ để mua lại. VN-Index tăng 24,22 điểm (+1,49%) lên 1.653,90, 61,7% số mã HOSE đóng trên giá bình quân và khối ngoại mua ròng 562,1 tỷ đồng sau 7 phiên bán, đúng ngày Thủ tướng nói Việt Nam và Mỹ cơ bản kết thúc đàm phán thuế. Nhưng khớp lệnh HOSE chỉ 9.194,6 tỷ đồng, bằng 80,6% bình quân 20 phiên, và chỉ số chạm 1.662,83 trong phiên rồi đóng dưới ngưỡng 1.660; chúng tôi giữ nguyên tỷ trọng, không mua đuổi nhóm dầu khí vừa tăng 6-7%.
 Điểm chính của phiên
 Thanh khoản
 80,6%
@@ -155,13 +155,13 @@ Bán mạnh nhất
 GMD 46,1 tỷ; HDB 27,5 tỷ
 Bán FPT
 27,4 tỷ, ngược chiều khối ngoại
-Kết luận: phiên 27/11 tốt cho tâm lý nhưng chưa đủ để mua lại; giữ tỷ trọng 25%, chỉ nâng khi VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân. Chuyện gì đã xảy ra: chỉ số hồi 24,22 điểm, 217 mã tăng so với 93 mã giảm, khối ngoại mua ròng 562,1 tỷ đồng. Vì sao chưa đủ: khớp lệnh HOSE chỉ 9.194,6 tỷ, giảm 31,7% so với phiên bán tháo 26/11 và bằng 80,6% bình quân 20 phiên; giá lên khi tiền ít giống chợ chiều vắng người bán, chứ chưa phải đông người mua. Chỉ số còn chạm 1.662,83 điểm rồi bị bán về 1.653,90: ngưỡng 1.660 là nơi người kẹt hàng phiên 26/11 chờ thoát. Điều thị trường chưa thấy: VIC góp 7,93 điểm, khoảng 32,7% mức tăng, nên bỏ VIC ra chỉ số chỉ tăng khoảng 16 điểm. Theo dõi phiên 30/11: khối ngoại mua ròng phiên thứ hai và khớp lệnh vượt 11.400 tỷ đồng thì nhịp hồi có tiền; đóng dưới 1.640 điểm thì nhịp hồi thất bại.
+Kết luận: phiên 27/11 tốt cho tâm lý nhưng chưa đủ để mua lại; giữ nguyên tỷ trọng, chỉ nâng khi VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân. Chuyện gì đã xảy ra: chỉ số hồi 24,22 điểm, 217 mã tăng so với 93 mã giảm, khối ngoại mua ròng 562,1 tỷ đồng. Vì sao chưa đủ: khớp lệnh HOSE chỉ 9.194,6 tỷ, giảm 31,7% so với phiên bán tháo 26/11 và bằng 80,6% bình quân 20 phiên; giá lên khi tiền ít giống chợ chiều vắng người bán, chứ chưa phải đông người mua. Chỉ số còn chạm 1.662,83 điểm rồi bị bán về 1.653,90: ngưỡng 1.660 là nơi người kẹt hàng phiên 26/11 chờ thoát. Điều thị trường chưa thấy: VIC góp 7,93 điểm, khoảng 32,7% mức tăng, nên bỏ VIC ra chỉ số chỉ tăng khoảng 16 điểm. Theo dõi phiên 30/11: khối ngoại mua ròng phiên thứ hai và khớp lệnh vượt 11.400 tỷ đồng thì nhịp hồi có tiền; đóng dưới 1.640 điểm thì nhịp hồi thất bại.
 Giá khớp so với giá bình quân
 phiên 27/11
-Kết luận: độ rộng cải thiện mạnh, đủ một nửa điều kiện nâng tỷ trọng; giữ 25% cho tới khi VN-Index đóng cửa trên 1.660 điểm. 229/371 mã, 61,7%, đóng trên giá bình quân, tốt hơn phiên sáng (26,8%, +34,9 điểm %) và phiên 26/11 (34,9%, +26,9 điểm %); tính theo giá trị là 69,0% so với 13,7% phiên trước, nghĩa là bên mua chủ động nâng giá về cuối phiên, ngược hẳn phiên bán đè 26/11. Theo nhóm vốn hóa: VN30 20/30 (67%), VNMidcap 53/70 (76%), VNSmallcap 122/195 (63%), ngoài chỉ số 34/76 (45%); nhóm vốn hóa vừa kéo tỷ lệ chung lên. Cao nhất là truyền thông (1/1) và bán lẻ (8/10), thấp nhất y tế (2/10). Thẻ chu kỳ: chưa phải đáy, mới là vùng cần theo dõi, vì chưa có phiên bán tháo dưới 25% mã trên giá bình quân; 8 đợt tương tự từ 10/2022 có 95% số lần cao hơn sau 20 phiên nhưng 55% còn một đáy thấp hơn trong 10 phiên. Đọc chéo: nhịp hồi có độ rộng nhưng thiếu tiền và chính sách chỉ hỗ trợ dài hạn, nên giữ 25%, chờ đóng cửa trên 1.660 điểm trước khi giải ngân.
+Kết luận: độ rộng cải thiện mạnh, đủ một nửa điều kiện nâng tỷ trọng; giữ nguyên tỷ trọng cho tới khi VN-Index đóng cửa trên 1.660 điểm. 229/371 mã, 61,7%, đóng trên giá bình quân, tốt hơn phiên sáng (26,8%, +34,9 điểm %) và phiên 26/11 (34,9%, +26,9 điểm %); tính theo giá trị là 69,0% so với 13,7% phiên trước, nghĩa là bên mua chủ động nâng giá về cuối phiên, ngược hẳn phiên bán đè 26/11. Theo nhóm vốn hóa: VN30 20/30 (67%), VNMidcap 53/70 (76%), VNSmallcap 122/195 (63%), ngoài chỉ số 34/76 (45%); nhóm vốn hóa vừa kéo tỷ lệ chung lên. Cao nhất là truyền thông (1/1) và bán lẻ (8/10), thấp nhất y tế (2/10). Thẻ chu kỳ: chưa phải đáy, mới là vùng cần theo dõi, vì chưa có phiên bán tháo dưới 25% mã trên giá bình quân; 8 đợt tương tự từ 10/2022 có 95% số lần cao hơn sau 20 phiên nhưng 55% còn một đáy thấp hơn trong 10 phiên. Đọc chéo: nhịp hồi có độ rộng nhưng thiếu tiền và chính sách chỉ hỗ trợ dài hạn, nên giữ nguyên tỷ trọng, chờ đóng cửa trên 1.660 điểm trước khi giải ngân.
 La bàn chu kỳ TVN
 chính thức tuần 27/11
-Kết luận: La bàn tuần kết thúc 27/11 (bản chính thức) vẫn ở Đà xuống, −89 điểm, nên nhịp hồi trong ngày chưa đổi xu hướng tuần; giữ 25%, chưa coi là tín hiệu mua. Tâm lý tuần −32, mức Sợ hãi, đọc ngược chiều là vùng thường gặp gần đáy; chưa có tín hiệu, điều kiện tín hiệu đáy cần VN-Index đóng cửa tuần trên 1.728,26 điểm. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
+Kết luận: La bàn tuần kết thúc 27/11 (bản chính thức) vẫn ở Đà xuống, −89 điểm, nên nhịp hồi trong ngày chưa đổi xu hướng tuần; giữ nguyên tỷ trọng, chưa coi là tín hiệu mua. Tâm lý tuần −32, mức Sợ hãi, đọc ngược chiều là vùng thường gặp gần đáy; chưa có tín hiệu, điều kiện tín hiệu đáy cần VN-Index đóng cửa tuần trên 1.728,26 điểm. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 30/11
 Cơ sở
@@ -169,12 +169,12 @@ Cơ sở
 Chỉ số giằng co quanh 1.660 sau nhịp hồi thiếu tiền; khớp lệnh HOSE 8.500-10.500 tỷ đồng. Dẫn dắt là ngân hàng (TCB, MBB) và dầu khí nếu Brent giữ trên 95 USD sau họp OPEC+ 29/11; NLG, PNJ có giao dịch đổi rổ MSCI Frontier cuối phiên.
 Tích cực
 1.665 - 1.690 điểm
-Khối ngoại mua ròng phiên thứ hai, khớp lệnh vượt 11.400 tỷ đồng (bình quân 20 phiên), VN-Index đóng trên 1.660 với hơn 50% số mã trên giá bình quân, đủ điều kiện nâng tỷ trọng lên 30%. Dẫn dắt là công nghệ (FPT), ngân hàng, dầu khí.
+Khối ngoại mua ròng phiên thứ hai, khớp lệnh vượt 11.400 tỷ đồng (bình quân 20 phiên), VN-Index đóng trên 1.660 với hơn 50% số mã trên giá bình quân, đủ điều kiện nâng tỷ trọng. Dẫn dắt là công nghệ (FPT), ngân hàng, dầu khí.
 Tiêu cực
 1.615 - 1.640 điểm
 Nhịp hồi bị bán lại khi Brent quay đầu sau OPEC+ hoặc tin thuế xấu đi; tỷ lệ mã trên giá bình quân về dưới 40%, dầu khí chốt lời, chứng khoán và bất động sản dẫn giảm.
 Mốc xác nhận: đóng cửa trên 1.665 điểm với hơn 50% số mã trên giá bình quân và khớp lệnh trên 11.400 tỷ đồng là tích cực; dưới 1.640 điểm là tiêu cực; giữa hai mốc với khớp lệnh dưới 10.500 tỷ đồng là cơ sở.
-Giữ tỷ trọng cổ phiếu 25%, không mua đuổi: VN-Index đóng 1.653,90 điểm, dưới ngưỡng 1.660 dù 61,7% số mã đóng trên giá bình quân, và khớp lệnh HOSE chỉ bằng 80,6% bình quân 20 phiên. Giữ POW phần thăm dò với cắt lỗ 11.900 đồng. Đưa GAS vào danh sách chờ ở 68.000-69.500 đồng thay vì mua sau phiên tăng 6,62%, vì giá trị giao dịch ngành dầu khí 5 phiên chỉ 83,4% bình quân. Nâng lên 30% khi VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân; hạ về 20% nếu đóng dưới 1.580 điểm.
+Giữ nguyên tỷ trọng, không mua đuổi: VN-Index đóng 1.653,90 điểm, dưới ngưỡng 1.660 dù 61,7% số mã đóng trên giá bình quân, và khớp lệnh HOSE chỉ bằng 80,6% bình quân 20 phiên. Giữ POW phần thăm dò với cắt lỗ 11.900 đồng. Đưa GAS vào danh sách chờ ở 68.000-69.500 đồng thay vì mua sau phiên tăng 6,62%, vì giá trị giao dịch ngành dầu khí 5 phiên chỉ 83,4% bình quân. Hai mốc VN-Index cần theo dõi: 1.660 điểm và 1.580 điểm.
 Chiến lược
 Mã
 Hành động
@@ -289,12 +289,12 @@ Thôi quan điểm khi MSN đóng cửa trên 68.800 đồng hai phiên liên ti
 21%
 Thông tin tham khảo, là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán chứng khoán; nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 30/11/2026, giá đóng cửa phiên 27/11 làm mốc; NLG, PNJ vào rổ MSCI Frontier sau phiên 30/11, hiệu lực 01/12.
-Nhà đầu tư cá nhân. Không mua đuổi cổ phiếu dầu khí vừa tăng 6-7%; giữ 25% cổ phiếu, chỉ giải ngân thêm khi VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân.
+Nhà đầu tư cá nhân. Không mua đuổi cổ phiếu dầu khí vừa tăng 6-7%; giữ nguyên tỷ trọng, chỉ giải ngân thêm khi VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân.
 Nhà đầu tư tổ chức. Theo dõi khối ngoại phiên 30/11: mua ròng phiên thứ hai ở FPT, ngân hàng mới là tín hiệu vốn ngoại quay lại; chuẩn bị thanh khoản cho đợt đổi rổ MSCI Frontier (NLG, PNJ vào; DIG, PC1 ra).
 Doanh nghiệp niêm yết. Rà soát hàng xuất khẩu trong danh mục đề xuất miễn trừ thuế Mục 301 và gửi ý kiến trước hạn 05/01/2027; chuẩn bị tài liệu quản trị công ty theo hướng Thủ tướng giao rà soát sở hữu nước ngoài.
 Công ty chứng khoán. Lãi suất qua đêm 6,10% làm chi phí vốn ký quỹ tăng; cân đối nguồn vốn trước tuần chuyển sàn HNX sang HOSE 24-28/12 và hạn liên kết VNeID 31/12.
 Với tư vấn TVN. Ưu tiên tư vấn khách hàng xuất khẩu về hồ sơ điều trần Mục 301 và doanh nghiệp có kế hoạch nới room ngoại; không đổi khuyến nghị tỷ trọng.
-Kết luận: nhịp hồi 27/11 có độ rộng nhưng thiếu tiền; giữ tỷ trọng 25%, không mua đuổi, chờ VN-Index đóng cửa trên 1.660 điểm. Nhắc lại ngắn gọn: VN-Index +24,22 điểm, 61,7% số mã trên giá bình quân, khối ngoại mua ròng 562,1 tỷ sau 7 phiên bán, nhưng khớp lệnh chỉ 80,6% bình quân 20 phiên và qua đêm lên 6,10%; phép thử kế tiếp là phiên 30/11 với đợt đổi rổ MSCI Frontier.
+Kết luận: nhịp hồi 27/11 có độ rộng nhưng thiếu tiền; giữ nguyên tỷ trọng, không mua đuổi, chờ VN-Index đóng cửa trên 1.660 điểm. Nhắc lại ngắn gọn: VN-Index +24,22 điểm, 61,7% số mã trên giá bình quân, khối ngoại mua ròng 562,1 tỷ sau 7 phiên bán, nhưng khớp lệnh chỉ 80,6% bình quân 20 phiên và qua đêm lên 6,10%; phép thử kế tiếp là phiên 30/11 với đợt đổi rổ MSCI Frontier.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 30/11 – 10/12/2026
@@ -405,7 +405,7 @@ Lợi suất trái phiếu 10 năm
 phiên 26/11, giảm nhẹ
 30%
 38%
-Kết luận: tiền tệ đang xấu đi với cổ phiếu, là lý do nhóm chứng khoán đứng ngoài nhịp hồi; giữ 25%, đổi kết luận khi lãi suất qua đêm về dưới 5% hoặc tỷ giá trung tâm vượt 25.720 đồng (ngưỡng TVN). Chuyện gì đã xảy ra: Ngân hàng Nhà nước bơm ròng 20.667 tỷ đồng nhưng lãi suất qua đêm vẫn lên 6,10%. Vì sao: lãi suất qua đêm là giá ngân hàng vay nhau một ngày; khi giá này tăng dù đã được bơm tiền, nghĩa là nhu cầu tiền cuối tháng, cuối năm lớn hơn lượng bơm, giống cửa hàng nhập thêm hàng mà giá vẫn lên vì khách đông hơn. Kênh truyền tới chứng khoán: vốn vay ký quỹ đắt lên, nên dịch vụ tài chính chỉ 40,9% mã trên giá bình quân dù thị trường có 61,7%. Điều thị trường chưa thấy: tỷ giá trung tâm 25.687 vượt đỉnh cũ ngay ngày có tin đàm phán thuế, tức áp lực tỷ giá không đến từ tin thuế mà từ chênh lệch lãi suất với Mỹ trước cuộc họp Fed 09/12. Theo dõi: kết quả thị trường mở 27/11, 30/11 và lãi suất qua đêm tuần tới.
+Kết luận: tiền tệ đang xấu đi với cổ phiếu, là lý do nhóm chứng khoán đứng ngoài nhịp hồi; giữ nguyên tỷ trọng, đổi kết luận khi lãi suất qua đêm về dưới 5% hoặc tỷ giá trung tâm vượt 25.720 đồng (ngưỡng TVN). Chuyện gì đã xảy ra: Ngân hàng Nhà nước bơm ròng 20.667 tỷ đồng nhưng lãi suất qua đêm vẫn lên 6,10%. Vì sao: lãi suất qua đêm là giá ngân hàng vay nhau một ngày; khi giá này tăng dù đã được bơm tiền, nghĩa là nhu cầu tiền cuối tháng, cuối năm lớn hơn lượng bơm, giống cửa hàng nhập thêm hàng mà giá vẫn lên vì khách đông hơn. Kênh truyền tới chứng khoán: vốn vay ký quỹ đắt lên, nên dịch vụ tài chính chỉ 40,9% mã trên giá bình quân dù thị trường có 61,7%. Điều thị trường chưa thấy: tỷ giá trung tâm 25.687 vượt đỉnh cũ ngay ngày có tin đàm phán thuế, tức áp lực tỷ giá không đến từ tin thuế mà từ chênh lệch lãi suất với Mỹ trước cuộc họp Fed 09/12. Theo dõi: kết quả thị trường mở 27/11, 30/11 và lãi suất qua đêm tuần tới.
 Chính sách trong 72 giờ
 văn bản, dự thảo và phát ngôn
 Thủ tướng: Việt Nam và Mỹ cơ bản kết thúc đàm phán; vốn hóa 120% GDP năm 2030
@@ -430,7 +430,7 @@ Hạn liên kết trùng tuần chuyển sàn HNX sang HOSE 24-28/12, dồn tả
 Nhà đầu tư lớn tuổi, ở nước ngoài khó hoàn tất định danh mức 2.
 Nguồn: Nghị định 320/2026/NĐ-CP; Soha 22/11/2026, Tuổi Trẻ 23/11/2026.
 Kết luận: trung tính với giá, rủi ro nằm ở vận hành; nhà đầu tư nên liên kết ngay đầu tháng 12, không chờ sát hạn. Hạn 31/12 còn 34 ngày và rơi đúng tuần chuyển sàn HNX sang HOSE 24-28/12, nên công ty chứng khoán phải xử lý hai việc lớn cùng lúc. Mốc theo dõi: thông báo của từng công ty chứng khoán về tỷ lệ tài khoản đã liên kết trong tuần đầu tháng 12.
-Kết luận: tin chính sách hôm nay tốt cho tâm lý nhưng chưa phải lý do mua; giữ 25%, đổi kết luận khi có văn bản thỏa thuận đối ứng với mức thuế từ 20% trở xuống. Chuyện gì đã xảy ra: Thủ tướng nói Việt Nam và Mỹ cơ bản kết thúc đàm phán, đặt mục tiêu vốn hóa 120% GDP năm 2030 và giao rà soát sở hữu nước ngoài. Vì sao chưa đủ: "cơ bản kết thúc" là lời phát biểu, chưa phải văn bản; phía Mỹ vẫn giữ 35% là mức đề xuất tối đa, quyết định cuối chậm nhất 11/03/2027. Kênh tới thị trường: tâm lý trước, dòng tiền sau; khối ngoại mua ròng 562,1 tỷ ngay trong ngày. Điều thị trường chưa thấy: mục tiêu 120% GDP nghĩa là vốn hóa phải tăng khoảng 46% so với mức 82% GDP hiện nay trong 4 năm, chủ yếu bằng cổ phiếu mới niêm yết, tức nguồn cung sẽ tăng chứ không chỉ giá. Hàm ý số trước về tỷ giá chưa bị bác bỏ: tỷ giá trung tâm 25.687 đồng, còn cách ngưỡng 25.720 đồng 33 đồng; hàm ý về thanh khoản có chọn lọc nay được củng cố khi qua đêm lên 6,10%. Theo dõi: văn bản thỏa thuận thuế và dự thảo nới sở hữu nước ngoài trước 31/12.
+Kết luận: tin chính sách hôm nay tốt cho tâm lý nhưng chưa phải lý do mua; giữ nguyên tỷ trọng, đổi kết luận khi có văn bản thỏa thuận đối ứng với mức thuế từ 20% trở xuống. Chuyện gì đã xảy ra: Thủ tướng nói Việt Nam và Mỹ cơ bản kết thúc đàm phán, đặt mục tiêu vốn hóa 120% GDP năm 2030 và giao rà soát sở hữu nước ngoài. Vì sao chưa đủ: "cơ bản kết thúc" là lời phát biểu, chưa phải văn bản; phía Mỹ vẫn giữ 35% là mức đề xuất tối đa, quyết định cuối chậm nhất 11/03/2027. Kênh tới thị trường: tâm lý trước, dòng tiền sau; khối ngoại mua ròng 562,1 tỷ ngay trong ngày. Điều thị trường chưa thấy: mục tiêu 120% GDP nghĩa là vốn hóa phải tăng khoảng 46% so với mức 82% GDP hiện nay trong 4 năm, chủ yếu bằng cổ phiếu mới niêm yết, tức nguồn cung sẽ tăng chứ không chỉ giá. Hàm ý số trước về tỷ giá chưa bị bác bỏ: tỷ giá trung tâm 25.687 đồng, còn cách ngưỡng 25.720 đồng 33 đồng; hàm ý về thanh khoản có chọn lọc nay được củng cố khi qua đêm lên 6,10%. Theo dõi: văn bản thỏa thuận thuế và dự thảo nới sở hữu nước ngoài trước 31/12.
 Tài sản số và kim loại quý
 Theo mốc thống nhất là giờ đóng cửa phiên Mỹ gần nhất, Bitcoin 60.139,47 USD lúc 16:17 giờ New York 25/11 (+0,66% trong 24 giờ, CoinGecko); phiên Mỹ 26/11 nghỉ Lễ Tạ ơn. Sáng 27/11 theo giờ Mỹ, Bitcoin khoảng 61.431 USD lúc 05:42 UTC, tăng 0,9% (crypto.news), trước đợt đáo hạn quyền chọn khoảng 6,8 tỷ USD trên Deribit lúc 08:00 UTC; biên độ 24 giờ 55.298-62.087 USD. Cùng mốc 25/11, Ethereum 1.685,21 USD (+0,5%), Solana 70,47 USD (+1,2%), XRP 0,9439 USD (+2,7%), BNB 553,31 USD (+1,0%). Tổng vốn hóa tiền số ngày 27/11 chưa tra được số mới.
 Pháp lý thế giới
@@ -575,7 +575,7 @@ Cao
 16%
 40%
 11%
-Phiên 30/11: VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân thì nâng tỷ trọng lên 30%; dưới 1.640 điểm thì nhịp hồi thất bại.
+Phiên 30/11: VN-Index đóng cửa trên 1.660 điểm với hơn 50% số mã trên giá bình quân thì nâng tỷ trọng; dưới 1.640 điểm thì nhịp hồi thất bại.
 Khối ngoại: mua ròng phiên thứ hai ở FPT, ngân hàng hay quay lại bán; đợt đổi rổ MSCI Frontier cuối phiên 30/11 (NLG, PNJ vào).
 Lãi suất qua đêm liên ngân hàng: về dưới 5% thì áp lực lên nhóm chứng khoán giảm; kết quả thị trường mở 27/11, 30/11.
 OPEC+ họp 29/11: Brent giữ trên 95 USD hay quay đầu, quyết định nhóm dầu khí.
@@ -583,7 +583,7 @@ Văn bản thỏa thuận thương mại đối ứng Việt Nam - Mỹ sau phá
 Nguồn: FireAnt (giá, giá trị giao dịch, khối ngoại, tự doanh, TVN tự tính giá bình quân và ngành); Tin nhanh chứng khoán, index.vn, Đầu tư Tài chính, VnExpress, Người Quan Sát, Công Luận, Dân trí 27/11 (chốt phiên); Thời báo Ngân hàng, Người Quan Sát, Thị trường Tài chính Tiền tệ, Báo Chính phủ, Công Thương, Đại biểu Nhân dân, Thời báo Tài chính, VTV, Vietstock, VietnamFinance 21-27/11 (tiền tệ, chính sách); TIME, USTR, Bloomberg, Reuters, Xinhua, NBS, The National, Rigzone, Kpler, CME FedWatch, FXStreet, ActionForex, AP, Longbridge, Seoul Economic Daily, crypto.news, StoneX (quốc tế).
 Chính sách đang nói gì
 21/11–27/11
-Kết luận: tin chính sách hôm nay tốt cho tâm lý nhưng chưa phải lý do mua: Thủ tướng nói đàm phán thuế với Mỹ cơ bản xong, còn công cụ là thể chế dài hạn; giữ 25%, đổi kết luận khi có văn bản thỏa thuận đối ứng. Hàm ý quan trọng nhất: thuế Mục 301 được xử lý bằng đàm phán, không bằng tỷ giá (Suy luận, tin cậy trung bình). Hàm ý số trước về tỷ giá chưa bị bác bỏ: tỷ giá trung tâm 25.687 đồng, còn cách ngưỡng 25.720 đồng 33 đồng; hàm ý về thanh khoản có chọn lọc nay được củng cố khi qua đêm lên 6,10%.
+Kết luận: tin chính sách hôm nay tốt cho tâm lý nhưng chưa phải lý do mua: Thủ tướng nói đàm phán thuế với Mỹ cơ bản xong, còn công cụ là thể chế dài hạn; giữ nguyên tỷ trọng, đổi kết luận khi có văn bản thỏa thuận đối ứng. Hàm ý quan trọng nhất: thuế Mục 301 được xử lý bằng đàm phán, không bằng tỷ giá (Suy luận, tin cậy trung bình). Hàm ý số trước về tỷ giá chưa bị bác bỏ: tỷ giá trung tâm 25.687 đồng, còn cách ngưỡng 25.720 đồng 33 đồng; hàm ý về thanh khoản có chọn lọc nay được củng cố khi qua đêm lên 6,10%.
 Thị trường đang quan tâm gì
 phiên 27/11
 Cứ 48 tin mang giọng lo lắng, tiêu cực thì 27 tin cùng quy về thuế Mục 301 và đàm phán với Mỹ: đó là mối lo chính của thị trường lúc này. Kết luận: báo chí vẫn dồn vào bất động sản (75 tin so với khoảng 26 tin bình thường) chứ chưa chuyển sang câu chuyện hồi phục, nên chưa có hưng phấn để chốt lời hay mua đuổi; chủ đề có giá đi cùng là dầu khí, ngành tăng 6,7%. Lễ 30 năm ngành nổi lên với 29 tin, còn khối ngoại mua ròng chỉ 5 tin dù là điểm mới nhất của phiên; diễn đàn bớt hoảng, bàn chuyện đáy và Luật Điện lực sửa đổi, tâm lý đồng pha với hàm ý thuế được xử lý bằng đàm phán.

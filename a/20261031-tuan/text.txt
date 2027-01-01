@@ -1,13 +1,13 @@
 CHỐT TUẦN
 Thứ Bảy 31/10/2026
 Ngân hàng Nhà nước bơm ròng 28.161,7 tỷ đồng trong tuần, sao VN-Index vẫn mất 1,83% và khối ngoại rút gần 2.700 tỷ đồng?
-Kết luận: tuần 26-30/10 xấu cho nhà đầu tư vì tiền rẻ trong nước không thắng được dòng rút của khối ngoại; giữ tỷ trọng cổ phiếu 40-50%, chưa bắt đáy ngân hàng, chỉ nâng lên 50-60% khi VN-Index đóng cửa trên 1.777,57 điểm với khớp lệnh HOSE trên 12.400 tỷ đồng, hạ về 30-40% nếu đóng cửa dưới 1.727 điểm. VN-Index mất 32,53 điểm (-1,83%) còn 1.741,62 điểm, rơi đúng vào kịch bản Tiêu cực của tuần trước, trong khi khối ngoại bán ròng khoảng 2.687 tỷ đồng trên HOSE, gấp 2,8 lần tuần trước, và giá trị giao dịch bình quân giảm 9,1%. Tiền Ngân hàng Nhà nước bơm qua thị trường mở kéo lãi suất qua đêm về 3,74% nhưng không chảy vào cổ phiếu. Đêm thứ Sáu, Nasdaq mất 2,86% và Brent lên 113-118 USD sau vụ mìn dính tàu ở Hormuz, nên phiên 02/11 khó có lực đỡ từ bên ngoài.
+Kết luận: tuần 26-30/10 xấu cho nhà đầu tư vì tiền rẻ trong nước không thắng được dòng rút của khối ngoại; hai mốc VN-Index cần theo dõi là 1.777,57 điểm và 1.727 điểm. VN-Index mất 32,53 điểm (-1,83%) còn 1.741,62 điểm, rơi đúng vào kịch bản Tiêu cực của tuần trước, trong khi khối ngoại bán ròng khoảng 2.687 tỷ đồng trên HOSE, gấp 2,8 lần tuần trước, và giá trị giao dịch bình quân giảm 9,1%. Tiền Ngân hàng Nhà nước bơm qua thị trường mở kéo lãi suất qua đêm về 3,74% nhưng không chảy vào cổ phiếu. Đêm thứ Sáu, Nasdaq mất 2,86% và Brent lên 113-118 USD sau vụ mìn dính tàu ở Hormuz, nên phiên 02/11 khó có lực đỡ từ bên ngoài.
 Tiền rẻ chưa vào cổ phiếu
 NHNN bơm ròng 28.161,7 tỷ đồng nhưng giá trị giao dịch HOSE bình quân giảm 9,1% và VN-Index mất 1,83%.
 Khối ngoại là bên bán chính
 Bán ròng khoảng 2.687 tỷ đồng trên HOSE trong tuần, FPT bị bán 782 tỷ, VIC 287 tỷ.
 1.727 và 1.777 là hai ngưỡng
-Dưới 1.727 điểm hạ tỷ trọng về 30-40%; trên 1.777,57 điểm kèm khớp lệnh trên 12.400 tỷ mới nâng lên 50-60%.
+Dưới 1.727 điểm; mốc VN-Index cần theo dõi là 1.777,57 điểm.
 Số liệu chính
 phiên Mỹ 30/10 và tuần 26-30/10
 Thị trường thế giới, chốt phiên 30/10 giờ Mỹ
@@ -135,7 +135,7 @@ margin-top:12px
 Kết luận: số liệu Mỹ trong tuần giữ nguyên áp lực tăng lãi suất tháng 12, bất lợi cho tỷ giá và dòng vốn ngoại; điều đổi kết luận là bảng lương 06/11 dưới 29.000 việc làm. PMI Chicago thấp hơn dự báo 0,8 điểm, lợi suất 2 năm giảm 5 điểm cơ bản, nhưng ông Alberto Musalem (Fed St. Louis) và bà Lorie Logan (Fed Dallas) cùng nói cần tăng thêm; CME FedWatch sau phiên 30/10 cho khoảng 76% khả năng tăng 0,25 điểm % ngày 10/12, thấp hơn 84,6% sáng 30/10.
 margin-top:18px
 Tóm tắt
-Kết luận: tuần 26-30/10 xấu cho nhà đầu tư vì tiền rẻ trong nước không thắng được dòng rút của khối ngoại; giữ tỷ trọng cổ phiếu 40-50%, chưa bắt đáy ngân hàng, chỉ nâng lên 50-60% khi VN-Index đóng cửa trên 1.777,57 điểm với khớp lệnh HOSE trên 12.400 tỷ đồng, hạ về 30-40% nếu đóng cửa dưới 1.727 điểm. VN-Index mất 32,53 điểm (-1,83%) còn 1.741,62 điểm, rơi đúng vào kịch bản Tiêu cực của tuần trước, trong khi khối ngoại bán ròng khoảng 2.687 tỷ đồng trên HOSE, gấp 2,8 lần tuần trước, và giá trị giao dịch bình quân giảm 9,1%. Tiền Ngân hàng Nhà nước bơm qua thị trường mở kéo lãi suất qua đêm về 3,74% nhưng không chảy vào cổ phiếu. Đêm thứ Sáu, Nasdaq mất 2,86% và Brent lên 113-118 USD sau vụ mìn dính tàu ở Hormuz, nên phiên 02/11 khó có lực đỡ từ bên ngoài.
+Kết luận: tuần 26-30/10 xấu cho nhà đầu tư vì tiền rẻ trong nước không thắng được dòng rút của khối ngoại; hai mốc VN-Index cần theo dõi là 1.777,57 điểm và 1.727 điểm. VN-Index mất 32,53 điểm (-1,83%) còn 1.741,62 điểm, rơi đúng vào kịch bản Tiêu cực của tuần trước, trong khi khối ngoại bán ròng khoảng 2.687 tỷ đồng trên HOSE, gấp 2,8 lần tuần trước, và giá trị giao dịch bình quân giảm 9,1%. Tiền Ngân hàng Nhà nước bơm qua thị trường mở kéo lãi suất qua đêm về 3,74% nhưng không chảy vào cổ phiếu. Đêm thứ Sáu, Nasdaq mất 2,86% và Brent lên 113-118 USD sau vụ mìn dính tàu ở Hormuz, nên phiên 02/11 khó có lực đỡ từ bên ngoài.
 Kết luận quan trọng nhất của tuần
 Thị trường
 -1,83%
@@ -189,7 +189,7 @@ FPT
 PVP
 -14,15%
 Sự kiện trong nước: mùa báo cáo quý 3 cho nhiều số tốt nhưng tiền không đuổi theo. Vingroup lãi sau thuế 9 tháng 43,7 nghìn tỷ đồng, đạt 125% kế hoạch năm; Vinhomes lãi 9 tháng hơn 75.000 tỷ đồng, vượt 25% kế hoạch năm (CafeF 30/10). Đêm 30/10 và sáng 31/10: BSR báo lãi trước thuế quý 3 là 10.072 tỷ đồng (+858%), GAS 5.773 tỷ (+80%), SHB 5.166 tỷ (+57%), GVR 4.423 tỷ (+69%), VNM 3.694 tỷ (+18%); chiều ngược lại Vietnam Airlines 470 tỷ (-46%), Eximbank 186 tỷ (-67%). TCB giao dịch không hưởng quyền cổ tức bằng cổ phiếu 100:50 ngày 29/10. Về nâng hạng: ngày 30/10, Chủ tịch Ủy ban Chứng khoán Nhà nước Vũ Thị Chân Phương nêu năm nhiệm vụ sau nâng hạng, trong đó có đối tác bù trừ trung tâm cho cổ phiếu và hướng tới tiêu chí MSCI; giai đoạn hai của FTSE (tỷ trọng 30%) dự kiến tháng 3/2027.
-Kết luận: tuần này xấu, không phải bán tháo nhưng là rút tiền có hệ thống khỏi nhóm vốn hóa lớn; giữ tỷ trọng 40-50%, chưa mua ngân hàng cho tới khi quá nửa số mã ngân hàng đóng cửa trên giá bình quân (phiên 30/10 mới 7/23). Vì sao giảm dù lãi suất hạ: khối ngoại bán ròng khoảng 2.687 tỷ đồng, gấp 2,8 lần tuần trước, đúng lúc nhà đầu tư trong nước rút bớt, giá trị giao dịch bình quân giảm 9,1%. Nói nôm na, người bán vẫn ngồi đó còn người mua thì về bớt, nên giá phải lùi để tìm người mua mới. Điểm thị trường chưa thấy: số tốt của quý 3 không kéo được thị trường mà chỉ giữ giá vài mã, VIC đứng 241.000 đồng dù bị khối ngoại bán 353,7 tỷ trong phiên 30/10, GAS tăng 2,63% ngay trước khi báo lãi quý 3 tăng 80% vào tối 30/10. Tiền đang chọn mã có lãi thật, không mua cả rổ, nên chỉ số đi xuống trong khi vài cổ phiếu đi lên. Tuần tới cần theo dõi hai ngưỡng: đóng cửa dưới 1.727 điểm (đáy phiên 30/10) thì hạ tỷ trọng về 30-40%; đóng cửa trên 1.777,57 điểm (trung bình 10 tuần 1.777,57) kèm khớp lệnh trên 12.400 tỷ đồng mới nâng lên 50-60%.
+Kết luận: tuần này xấu, không phải bán tháo nhưng là rút tiền có hệ thống khỏi nhóm vốn hóa lớn; giữ nguyên tỷ trọng, chưa mua ngân hàng cho tới khi quá nửa số mã ngân hàng đóng cửa trên giá bình quân (phiên 30/10 mới 7/23). Vì sao giảm dù lãi suất hạ: khối ngoại bán ròng khoảng 2.687 tỷ đồng, gấp 2,8 lần tuần trước, đúng lúc nhà đầu tư trong nước rút bớt, giá trị giao dịch bình quân giảm 9,1%. Nói nôm na, người bán vẫn ngồi đó còn người mua thì về bớt, nên giá phải lùi để tìm người mua mới. Điểm thị trường chưa thấy: số tốt của quý 3 không kéo được thị trường mà chỉ giữ giá vài mã, VIC đứng 241.000 đồng dù bị khối ngoại bán 353,7 tỷ trong phiên 30/10, GAS tăng 2,63% ngay trước khi báo lãi quý 3 tăng 80% vào tối 30/10. Tiền đang chọn mã có lãi thật, không mua cả rổ, nên chỉ số đi xuống trong khi vài cổ phiếu đi lên. Tuần tới cần theo dõi hai ngưỡng: đóng cửa dưới 1.727 điểm (đáy phiên 30/10) thì hạ tỷ trọng; đóng cửa trên 1.777,57 điểm (trung bình 10 tuần 1.777,57) kèm khớp lệnh trên 12.400 tỷ đồng mới nâng tỷ trọng.
 La bàn chu kỳ TVN
 chính thức tuần 30/10
 Kết luận: la bàn tuần kết thúc 30/10 ở trạng thái Đà xuống, chưa bật tín hiệu đáy, nên chưa có căn cứ lịch sử để nâng tỷ trọng. Điểm đà -50 (tuần trước -45), điểm tâm lý -47 ở mức Sợ hãi (tuần trước -38); muốn bật tín hiệu đáy cần VN-Index đóng cửa tuần trên 1.777,57 điểm và tâm lý xuống từ -50 trở xuống. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -299,7 +299,7 @@ Binance mất 6,3 tỷ USD, Bitcoin về 76.758 USD
 Thị trường thế giới phiên 30/10, %
 CME FedWatch, khả năng tăng 10/12, %
 margin-top:16px
-Kết luận: bối cảnh quốc tế tuần qua xấu hơn tuần trước ở cả ba kênh dầu, lãi suất và tâm lý rủi ro; ưu tiên giữ tiền mặt 50-60% đầu tuần 02-06/11. Điều mới là Phố Wall bị bán vì lo hiệu quả đầu tư trí tuệ nhân tạo chứ không vì lãi suất, nên lợi suất giảm mà cổ phiếu vẫn giảm. Nếu Nasdaq lấy lại 26.000 điểm và Brent dưới 110 USD trong tuần, áp lực lên Việt Nam giảm rõ.
+Kết luận: bối cảnh quốc tế tuần qua xấu hơn tuần trước ở cả ba kênh dầu, lãi suất và tâm lý rủi ro; ưu tiên giữ tiền mặt đầu tuần 02-06/11. Điều mới là Phố Wall bị bán vì lo hiệu quả đầu tư trí tuệ nhân tạo chứ không vì lãi suất, nên lợi suất giảm mà cổ phiếu vẫn giảm. Nếu Nasdaq lấy lại 26.000 điểm và Brent dưới 110 USD trong tuần, áp lực lên Việt Nam giảm rõ.
 Lịch tuần tới
 giờ Việt Nam
 Mốc vĩ mô và chính sách
@@ -541,7 +541,7 @@ Khuyến nghị có hiệu lực cho tuần 02-06/11/2026, lấy giá đóng c�
 Doanh nghiệp vay USD: Rà soát phòng ngừa tỷ giá khi khoảng cách giá tự do và Vietcombank lên khoảng 220 đồng.
 Doanh nghiệp niêm yết: Cập nhật kế hoạch vốn cho mặt bằng lãi suất thấp hơn sau Công văn 9736/NHNN-CSTT; ưu tiên công bố kết quả quý 3 rõ ràng, tách lợi nhuận bất thường.
 Công ty chứng khoán: Đẩy nhanh xác thực VNeID mức 2 cho khách hàng trước 31/12/2026; giữ tỷ lệ ký quỹ thận trọng khi VN-Index gần 1.727 điểm.
-Nhắc lại: tuần qua tiền rẻ trong nước không thắng được dòng rút của khối ngoại, VN-Index mất 1,83%; giữ 40-50% cổ phiếu, tập trung GAS, VHM, HPG, giảm TCB, VIC, chỉ nâng tỷ trọng khi chỉ số đóng cửa trên 1.777,57 điểm có thanh khoản.
+Nhắc lại: tuần qua tiền rẻ trong nước không thắng được dòng rút của khối ngoại, VN-Index mất 1,83%; giữ nguyên tỷ trọng, tập trung GAS, VHM, HPG, giảm TCB, VIC, chỉ nâng tỷ trọng khi chỉ số đóng cửa trên 1.777,57 điểm có thanh khoản.
 Tổng hợp
 Tài sản số và kim loại quý
 Pháp lý thế giới
@@ -693,8 +693,8 @@ Có văn bản giảm thuế xăng, giá điện, Brent dưới 110 USD, bảng 
 Tiêu cực
 1.677 - 1.727 điểm
 Bầu cử Mỹ 03/11 kéo theo leo thang với Iran, Brent trở lại trên 117 USD; VN-Index thủng 1.727 điểm, thử đáy 20 phiên 1.677,19 điểm của 20/10.
-Giữ tỷ trọng cổ phiếu 40-50%, không vay ký quỹ, chưa bắt đáy ngân hàng và công nghệ; ngoài các điểm mua chọn lọc trong bảng khuyến nghị, chỉ giải ngân thêm khi VN-Index đóng cửa trên 1.777,57 điểm. Kênh gánh tác động lớn nhất là khối ngoại: tuần qua họ bán khoảng 2.687 tỷ đồng, trong khi tiền bơm của Ngân hàng Nhà nước chưa vào cổ phiếu. Phần đang giữ nên tập trung vào mã có lãi quý 3 tăng và được khối ngoại mua hoặc giữ giá trên giá bình quân, như GAS, VHM, HPG. Nâng lên 50-60% chỉ khi VN-Index đóng cửa trên 1.777,57 điểm kèm khớp lệnh HOSE trên 12.400 tỷ đồng; hạ về 30-40% nếu đóng cửa dưới 1.727 điểm.
+Giữ nguyên tỷ trọng, không vay ký quỹ, chưa bắt đáy ngân hàng và công nghệ; ngoài các điểm mua chọn lọc trong bảng khuyến nghị, chỉ giải ngân thêm khi VN-Index đóng cửa trên 1.777,57 điểm. Kênh gánh tác động lớn nhất là khối ngoại: tuần qua họ bán khoảng 2.687 tỷ đồng, trong khi tiền bơm của Ngân hàng Nhà nước chưa vào cổ phiếu. Phần đang giữ nên tập trung vào mã có lãi quý 3 tăng và được khối ngoại mua hoặc giữ giá trên giá bình quân, như GAS, VHM, HPG. Hai mốc VN-Index cần theo dõi: 1.777,57 điểm và 1.727 điểm.
 Chiến lược
-thứ tự ưu tiên tuần tới là giữ tiền trước, chọn mã sau; ngoài các điểm mua chọn lọc trong bảng khuyến nghị (MWG, VHM, HPG, trong hạn mức 40-50%), chỉ giải ngân thêm khi VN-Index đóng cửa trên 1.777,57 điểm có thanh khoản, còn thủng 1.727 điểm thì hạ tỷ trọng về 30-40%.
+thứ tự ưu tiên tuần tới là giữ tiền trước, chọn mã sau; ngoài các điểm mua chọn lọc trong bảng khuyến nghị (MWG, VHM, HPG, trong hạn mức 40-50%), chỉ giải ngân thêm khi VN-Index đóng cửa trên 1.777,57 điểm có thanh khoản; mốc VN-Index cần theo dõi là 1.727 điểm.
 Chiến lược
 Nguồn: HOSE, HNX qua CafeF, Vietstock, Báo Nhân Dân, Index.vn; FireAnt và DNSE (giá đóng cửa đã điều chỉnh, TVN tự tính); Thời báo Tài chính Việt Nam; VnEconomy; Vietnam+; Thanh Niên; cotuc.vn; Cục Dự trữ Liên bang Mỹ; CME FedWatch; Reuters; Bloomberg; CNBC; TheStreet; Capp Notes; Yahoo Finance; UKMTO; CoinDesk; TRM Labs; Elliptic; Newsquawk.

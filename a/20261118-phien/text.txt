@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Tư 18/11/2026
-Kết luận: VN-Index đóng cửa 1.703,01 điểm, thủng ngưỡng 1.705, nên hạ tỷ trọng về 40% bằng cách cắt VPB, không bán tháo vì thẻ đáy đã xác nhận. Giữ 40%; hạ về 35% nếu đóng cửa dưới 1.690 điểm, trở lại 45% khi đóng cửa trên 1.727 điểm với khớp lệnh trên 13.000 tỷ.
+Kết luận: VN-Index đóng cửa 1.703,01 điểm, thủng ngưỡng 1.705, nên hạ tỷ trọng bằng cách cắt VPB, không bán tháo vì thẻ đáy đã xác nhận. Hai mốc VN-Index cần theo dõi: 1.727 điểm và 1.690 điểm.
 VN-Index 18/11
 1.703,01
 -23,71 điểm, -1,37%
@@ -23,10 +23,10 @@ Tiền lớn bán, thẻ đáy bật
 Chỉ 24,8% giá trị khớp ở mã trên giá bình quân; thẻ đáy lên Xác nhận đáy.
 Khối ngoại bán 1.113,55 tỷ
 FPT 224,8 tỷ, VIC 186,0 tỷ; LPB thỏa thuận 2.736 tỷ.
-Hạ về 40%, không bán tháo
-Cắt VPB; dưới 1.690 hạ về 35%, trên 1.727 trở lại 45%.
+Hạ tỷ trọng, không bán tháo
+Cắt VPB; hai mốc VN-Index cần theo dõi là 1.727 điểm và 1.690 điểm.
 Tóm tắt
-Kết luận: chưa mua vì đáy theo độ rộng đã có nhưng tiền đồng vẫn đắt và khối ngoại còn bán, tức là chưa có xúc tác; VN-Index đóng cửa 1.703,01 điểm, thủng ngưỡng 1.705, nên hạ tỷ trọng về 40% bằng cách cắt VPB, nhưng không bán tháo thêm vì thẻ đáy đã lên mức xác nhận và 85% số lần tương tự từ 10/2022 chỉ số cao hơn sau 20 phiên.
+Kết luận: chưa mua vì đáy theo độ rộng đã có nhưng tiền đồng vẫn đắt và khối ngoại còn bán, tức là chưa có xúc tác; VN-Index đóng cửa 1.703,01 điểm, thủng ngưỡng 1.705, nên hạ tỷ trọng bằng cách cắt VPB, nhưng không bán tháo thêm vì thẻ đáy đã lên mức xác nhận và 85% số lần tương tự từ 10/2022 chỉ số cao hơn sau 20 phiên.
 Điểm chính của phiên
 VN-Index
 -1,37%
@@ -142,10 +142,10 @@ Thỏa thuận lớn nhất
 LPB 2.736 tỷ, phiên thứ ba liên tiếp
 Tổng thỏa thuận HOSE
 6.297 tỷ
-Kết luận: phiên 18/11 xấu về chất vì tiền lớn bán đè, nên thực hiện ngưỡng đã đặt và hạ về 40%; nhưng đây cũng là kiểu phiên lịch sử hay gặp ở đáy ngắn hạn, nên không bán tháo thêm, chỉ hạ tiếp về 35% nếu đóng cửa dưới 1.690 điểm. Vì sao xấu về chất: chỉ 24,8% giá trị khớp nằm ở mã đóng cửa trên giá bình quân, phiên 17/11 là 49,6%; nói đơn giản, người cầm nhiều tiền chấp nhận bán thấp hơn giá trung bình họ đã giao dịch trong ngày, như người bán hàng hạ giá cuối chợ để về sớm. Dòng tiền đang vào đâu: rất hẹp, chủ yếu điện (POW +1,13%, tự doanh mua 133,6 tỷ), bất động sản vừa (KDH +3,19%, khối ngoại mua 41,4 tỷ), bán lẻ, du lịch đứng giá. Rút khỏi đâu: nhóm trụ VIC, VCB, VHM, VPB, công nghệ (FPT -3,2%), ngân hàng (-1,85%), bảo hiểm (-3,16%). Diễn biến này xác nhận xu hướng giảm của năm phiên: VN-Index đã mất 2,5% từ phiên 11/11 và lần đầu đóng cửa dưới 1.705 điểm kể từ phiên 03/11. Theo dõi phiên 19/11: VN-Index có giữ 1.690 điểm, đáy đóng cửa ngày 19/10, không; ngày đáo hạn hợp đồng tương lai VN30 tháng 11 thường biến động mạnh ở các mã trụ.
+Kết luận: phiên 18/11 xấu về chất vì tiền lớn bán đè, nên thực hiện ngưỡng đã đặt và hạ tỷ trọng; nhưng đây cũng là kiểu phiên lịch sử hay gặp ở đáy ngắn hạn, nên không bán tháo thêm; mốc VN-Index cần theo dõi là 1.690 điểm. Vì sao xấu về chất: chỉ 24,8% giá trị khớp nằm ở mã đóng cửa trên giá bình quân, phiên 17/11 là 49,6%; nói đơn giản, người cầm nhiều tiền chấp nhận bán thấp hơn giá trung bình họ đã giao dịch trong ngày, như người bán hàng hạ giá cuối chợ để về sớm. Dòng tiền đang vào đâu: rất hẹp, chủ yếu điện (POW +1,13%, tự doanh mua 133,6 tỷ), bất động sản vừa (KDH +3,19%, khối ngoại mua 41,4 tỷ), bán lẻ, du lịch đứng giá. Rút khỏi đâu: nhóm trụ VIC, VCB, VHM, VPB, công nghệ (FPT -3,2%), ngân hàng (-1,85%), bảo hiểm (-3,16%). Diễn biến này xác nhận xu hướng giảm của năm phiên: VN-Index đã mất 2,5% từ phiên 11/11 và lần đầu đóng cửa dưới 1.705 điểm kể từ phiên 03/11. Theo dõi phiên 19/11: VN-Index có giữ 1.690 điểm, đáy đóng cửa ngày 19/10, không; ngày đáo hạn hợp đồng tương lai VN30 tháng 11 thường biến động mạnh ở các mã trụ.
 Giá khớp so với giá bình quân
 phiên 18/11
-Kết luận: độ rộng xấu đi rõ về cuối phiên và tiền lớn bán đè, nhưng chính pha bán này đưa thẻ đáy lên mức xác nhận, nên giữ 40% và chờ mua từng phần chứ không bán tháo. Giá khớp so với giá bình quân (384 mã HOSE có khớp lệnh): 165 mã trên, 184 mã dưới, 35 mã bằng, tức 43,0%; tính theo giá trị chỉ 24,8%. So với phiên sáng 18/11, tỷ lệ mã đóng cửa trên giá bình quân 43,0% so với 45,5%, xấu hơn 2,5 điểm %, còn tính theo giá trị là 24,8% so với 43,1%: lực bán dồn vào cuối phiên chiều, đúng lúc chỉ số đóng cửa ở mức thấp nhất ngày. So với phiên 17/11, tỷ lệ này 43,0% so với 48,8%, xấu hơn 5,8 điểm %, theo giá trị 24,8% so với 49,6%, nên độ rộng thực của dòng tiền đang suy yếu. Theo nhóm vốn hóa: VN30 8/30 (27%), VNMidcap 26/70 (37%), VNSmallcap 94/201 (47%), Ngoài chỉ số 37/83 (45%); trụ VN30 bị bán đè, nhóm nhỏ còn giữ được giá. Ngành cao nhất là thực phẩm, đồ uống 18/29 mã, tài nguyên cơ bản 14/23, xây dựng, vật liệu 27/49; thấp nhất hóa chất 6/26, ngân hàng 8/23. Thẻ đáy: Xác nhận đáy, 3/6 dấu hiệu bật gồm tiền lớn bán đè (dưới 35% giá trị khớp trên giá bình quân), VN30 dưới 35% mã trên giá bình quân và tâm lý trượt về sợ hãi; 9 đợt tương tự từ 10/2022, 20 phiên sau VN-Index bình quân +5,8%, 85% số lần cao hơn. Đọc chéo: Đáy ngắn hạn theo độ rộng đã xác nhận, nhưng chính sách chưa nới tiền đồng nên đây là đáy chờ xúc tác: giữ 40% cổ phiếu, chỉ mua thăm dò từng phần ở nhóm có tiền vào.
+Kết luận: độ rộng xấu đi rõ về cuối phiên và tiền lớn bán đè, nhưng chính pha bán này đưa thẻ đáy lên mức xác nhận, nên giữ nguyên tỷ trọng và chờ mua từng phần chứ không bán tháo. Giá khớp so với giá bình quân (384 mã HOSE có khớp lệnh): 165 mã trên, 184 mã dưới, 35 mã bằng, tức 43,0%; tính theo giá trị chỉ 24,8%. So với phiên sáng 18/11, tỷ lệ mã đóng cửa trên giá bình quân 43,0% so với 45,5%, xấu hơn 2,5 điểm %, còn tính theo giá trị là 24,8% so với 43,1%: lực bán dồn vào cuối phiên chiều, đúng lúc chỉ số đóng cửa ở mức thấp nhất ngày. So với phiên 17/11, tỷ lệ này 43,0% so với 48,8%, xấu hơn 5,8 điểm %, theo giá trị 24,8% so với 49,6%, nên độ rộng thực của dòng tiền đang suy yếu. Theo nhóm vốn hóa: VN30 8/30 (27%), VNMidcap 26/70 (37%), VNSmallcap 94/201 (47%), Ngoài chỉ số 37/83 (45%); trụ VN30 bị bán đè, nhóm nhỏ còn giữ được giá. Ngành cao nhất là thực phẩm, đồ uống 18/29 mã, tài nguyên cơ bản 14/23, xây dựng, vật liệu 27/49; thấp nhất hóa chất 6/26, ngân hàng 8/23. Thẻ đáy: Xác nhận đáy, 3/6 dấu hiệu bật gồm tiền lớn bán đè (dưới 35% giá trị khớp trên giá bình quân), VN30 dưới 35% mã trên giá bình quân và tâm lý trượt về sợ hãi; 9 đợt tương tự từ 10/2022, 20 phiên sau VN-Index bình quân +5,8%, 85% số lần cao hơn. Đọc chéo: Đáy ngắn hạn theo độ rộng đã xác nhận, nhưng chính sách chưa nới tiền đồng nên đây là đáy chờ xúc tác: giữ nguyên tỷ trọng, chỉ mua thăm dò từng phần ở nhóm có tiền vào.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 19/11
 Cơ sở
@@ -157,8 +157,8 @@ Biên bản Fed không cứng hơn kỳ vọng và cuộc gặp Thâm Quyến 19
 Tiêu cực
 1.675 - 1.690 điểm
 Khối ngoại bán ròng trên 1.000 tỷ phiên thứ hai, ngân hàng tiếp tục bị bán theo thanh tra lãi suất; VN-Index thủng đáy 1.690 điểm ngày 19/10.
-Mốc xác nhận: đóng cửa dưới 1.690 điểm là kịch bản Tiêu cực và là ngưỡng hạ tiếp về 35%; đóng cửa trên 1.715 điểm với khớp lệnh trên 12.000 tỷ là kịch bản Tích cực, trên 1.727 điểm thì trở lại 45%. Tín hiệu sớm: hết phiên sáng tỷ lệ mã trên giá bình quân dưới 35% nghiêng về Tiêu cực, trên 55% nghiêng về Tích cực (ngưỡng TVN).
-Kết luận: hạ tỷ trọng cổ phiếu về 40% trong phiên 19/11 bằng cách bán VPB theo kỷ luật cắt lỗ, giữ nguyên các vị thế còn lại; không bán tháo và chưa mua mới. Hạ tiếp về 35% nếu VN-Index đóng cửa dưới 1.690 điểm; trở lại 45% khi đóng cửa trên 1.727 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng (ngưỡng cũ là trở lại 50% trên 1.740 điểm; đổi vì tỷ trọng nền đã về 40%, bậc kế tiếp là 45% tại mức đóng cửa phiên 17/11). Thẻ đáy đã lên Xác nhận đáy, lịch sử 85% số lần cao hơn sau 20 phiên nhưng 69% số lần còn một đáy thấp hơn trong 10 phiên, nên chỉ mua thăm dò một phần ba khi tỷ lệ mã trên giá bình quân trở lại trên 50% hai phiên; không dùng ký quỹ khi tỷ giá còn lập đỉnh và qua đêm tiền đồng còn quanh 5%.
+Mốc xác nhận: đóng cửa dưới 1.690 điểm là kịch bản Tiêu cực và là ngưỡng hạ tiếp về 35%; đóng cửa trên 1.715 điểm với khớp lệnh trên 12.000 tỷ là kịch bản Tích cực, trên 1.727 điểm thì nâng tỷ trọng. Tín hiệu sớm: hết phiên sáng tỷ lệ mã trên giá bình quân dưới 35% nghiêng về Tiêu cực, trên 55% nghiêng về Tích cực (ngưỡng TVN).
+Kết luận: hạ tỷ trọng trong phiên 19/11 bằng cách bán VPB theo kỷ luật cắt lỗ, giữ nguyên các vị thế còn lại; không bán tháo và chưa mua mới. Các mốc VN-Index cần theo dõi: 1.740 điểm, 1.727 điểm và 1.690 điểm. Thẻ đáy đã lên Xác nhận đáy, lịch sử 85% số lần cao hơn sau 20 phiên nhưng 69% số lần còn một đáy thấp hơn trong 10 phiên, nên chỉ mua thăm dò một phần ba khi tỷ lệ mã trên giá bình quân trở lại trên 50% hai phiên; không dùng ký quỹ khi tỷ giá còn lập đỉnh và qua đêm tiền đồng còn quanh 5%.
 Chiến lược
 Mã
 Hành động
@@ -174,7 +174,7 @@ bán khi mở cửa 19/11, cắt lỗ (đóng 21.000)
 không áp dụng
 không áp dụng
 ngay phiên 19/11
-Đóng cửa 21.000 đồng, dưới mức cắt lỗ 21.200 đã đặt; VPB lấy đi khoảng 1,26 điểm, khối ngoại bán ròng 20,0 tỷ, ngân hàng chỉ 8/23 mã trên giá bình quân. Bán là thực hiện kỷ luật, tiền về tiền mặt trong tỷ trọng 40%.
+Đóng cửa 21.000 đồng, dưới mức cắt lỗ 21.200 đã đặt; VPB lấy đi khoảng 1,26 điểm, khối ngoại bán ròng 20,0 tỷ, ngân hàng chỉ 8/23 mã trên giá bình quân. Bán là thực hiện kỷ luật, tiền về tiền mặt trong tỷ trọng hiện tại.
 Ngân hàng hồi mạnh nếu Ngân hàng Nhà nước bơm ròng; không mua lại trong 10 phiên nếu không có dữ kiện mới.
 POW
 Nắm giữ
@@ -249,11 +249,11 @@ Lấy đi khoảng 1,72 điểm phiên 18/11; đóng cửa dưới 58.800 thì c
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 19/11/2026, giá đóng cửa phiên 18/11 làm mốc. VPB, CTG, FPT để trống mục tiêu, cắt lỗ vì là lệnh bán hoặc quan điểm đứng ngoài. Tiếp tục giữ: MSN, NLG, VHM.
-Nhà đầu tư cá nhân: hạ tỷ trọng cổ phiếu về 40% bằng cách bán VPB; hạ tiếp về 35% nếu VN-Index đóng cửa dưới 1.690 điểm, trở lại 45% khi đóng cửa trên 1.727 điểm với khớp lệnh trên 13.000 tỷ.
+Nhà đầu tư cá nhân: hạ tỷ trọng bằng cách bán VPB; hai mốc VN-Index cần theo dõi là 1.727 điểm và 1.690 điểm.
 Người đang giữ HPG, SSI: đặt sẵn lệnh cắt ở 20.300 và 19.200 đồng; giá chỉ cách 0,7% và 1,8%.
 Doanh nghiệp xuất khẩu thép sang EU: rà lại hợp đồng thép cán nguội giao từ 17/11 vì thuế chống bán phá giá 16%; tính lại giá bán và thị trường thay thế.
 Doanh nghiệp vay vốn ngân hàng: đối chiếu lãi suất khoản vay mới với cam kết giảm của ngân hàng; đợt thanh tra theo Văn bản 10488 báo cáo kết quả trong tháng 11.
-Tổng hợp: tiền lớn bán đè, khối ngoại bán 1.113,55 tỷ, VN-Index thủng 1.705 nên hạ về 40% bằng cách cắt VPB; thẻ đáy đã xác nhận nên không bán tháo; dưới 1.690 hạ về 35%, trên 1.727 trở lại 45%.
+Tổng hợp: tiền lớn bán đè, khối ngoại bán 1.113,55 tỷ; các mốc VN-Index cần theo dõi là 1.727 điểm, 1.705 điểm và 1.690 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 18/11 – 02/12/2026
@@ -368,7 +368,7 @@ Giảm lãi suất bằng mệnh lệnh không đi kèm tiền rẻ, thanh kho�
 Ngân hàng chỉ 8/23 mã trên giá bình quân phiên 18/11.
 Nguồn: Hà Nội Mới 18/11/2026; Công văn 9736/NHNN-CSTT ngày 21/10/2026.
 Kết luận: tốt cho doanh nghiệp đi vay nhưng bất lợi ngắn hạn cho cổ phiếu ngân hàng, nên chưa mua ngân hàng và đứng ngoài CTG; kết luận đổi khi Ngân hàng Nhà nước hạ lãi suất cầm cố dưới 4,5% để bù vốn cho ngân hàng. Vì sao: yêu cầu giảm lãi huy động và cho vay đi trước, còn chi phí vốn liên ngân hàng thì chưa giảm, nên phần chênh do chính ngân hàng gánh.
-Kết luận: chính sách năm phiên qua ép giảm lãi suất bằng thanh tra và dựng kênh vốn dài hạn, nhưng giữ tiền đồng đắt và để tỷ giá lập đỉnh, nên chưa hỗ trợ dòng tiền vào cổ phiếu; giữ 40% và chưa mua ngân hàng. Hàm ý số 17/11 về việc Ngân hàng Nhà nước để tỷ giá lên thay vì bơm tiền rẻ nay đã được xác nhận: tỷ giá trung tâm lập đỉnh mới 25.656 đồng và tới 16/11 phiên chào mua USD chưa có giao dịch. Hàm ý về biên lãi ngân hàng quốc doanh bị ép tiếp tục đúng: VCB giảm 2,5% về 50.800 đồng, sát ngưỡng 50.000 đã đặt. Điều thị trường có thể đang hiểu sai: thanh tra giảm lãi suất dễ được đọc là tin tốt cho chứng khoán, nhưng giảm lãi bằng mệnh lệnh không thêm đồng tiền nào vào hệ thống; chính ngân hàng, nhóm vốn hóa lớn nhất sàn, gánh phần chênh.
+Kết luận: chính sách năm phiên qua ép giảm lãi suất bằng thanh tra và dựng kênh vốn dài hạn, nhưng giữ tiền đồng đắt và để tỷ giá lập đỉnh, nên chưa hỗ trợ dòng tiền vào cổ phiếu; giữ nguyên tỷ trọng và chưa mua ngân hàng. Hàm ý số 17/11 về việc Ngân hàng Nhà nước để tỷ giá lên thay vì bơm tiền rẻ nay đã được xác nhận: tỷ giá trung tâm lập đỉnh mới 25.656 đồng và tới 16/11 phiên chào mua USD chưa có giao dịch. Hàm ý về biên lãi ngân hàng quốc doanh bị ép tiếp tục đúng: VCB giảm 2,5% về 50.800 đồng, sát ngưỡng 50.000 đã đặt. Điều thị trường có thể đang hiểu sai: thanh tra giảm lãi suất dễ được đọc là tin tốt cho chứng khoán, nhưng giảm lãi bằng mệnh lệnh không thêm đồng tiền nào vào hệ thống; chính ngân hàng, nhóm vốn hóa lớn nhất sàn, gánh phần chênh.
 Tài sản số và kim loại quý
 Bitcoin ở 64.686 USD lúc 06:00 UTC ngày 18/11, giảm 0,22% trong 24 giờ; vốn hóa toàn thị trường tiền số khoảng 2.180 tỷ USD (+0,07%); Ether 1.809,93 USD (-1,27%), BNB 591,82 USD (+0,33%) (CoinCodex). Solana, XRP và mốc 16:00 New York chưa tra được. Vàng giữ mốc hợp đồng tương lai tháng 12 chốt 3.864,20 USD/oz phiên Mỹ 17/11, tăng 11,20 USD (+0,3%); giá giao ngay 3.853,36 USD (-0,07%), bạc 47,36 USD (+0,7%), bạch kim 1.428,80 USD (-1,4%), palladium 971,58 USD (+0,3%) (BigGo Finance). Mức hỗ trợ gần nhất là đáy phiên 16/11 ở 3.830,74 USD; vùng kháng cự và mức thay đổi trong tuần chưa tra được. Lợi suất 10 năm Mỹ khoảng 5,14%.
 Pháp lý thế giới
@@ -508,7 +508,7 @@ Cao
 16%
 40%
 11%
-Phiên 19/11: VN-Index có giữ 1.690 điểm, đáy đóng cửa ngày 19/10, không; dưới 1.690 là ngưỡng hạ tỷ trọng về 35%.
+Phiên 19/11: VN-Index có giữ 1.690 điểm, đáy đóng cửa ngày 19/10, không; mốc VN-Index cần theo dõi là 1.690 điểm.
 Tỷ lệ mã trên giá bình quân: trở lại trên 50% hai phiên là điều kiện mua thăm dò; trung bình 5 phiên vượt 58% thì thẻ đáy lên Xác nhận hồi phục.
 Khối ngoại ở FPT và VIC: hai mã chiếm 36,9% lượng bán ròng HOSE phiên 18/11.
 Tỷ giá trung tâm so với đỉnh 25.656 đồng và kết quả các phiên chào mua USD của Ngân hàng Nhà nước.

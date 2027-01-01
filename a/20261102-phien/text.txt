@@ -1,7 +1,7 @@
 Chốt phiên và Chính sách
 Thứ Hai, 02/11/2026
 Khớp lệnh HOSE cao nhất từ 21/10, 15.840 tỷ đồng, nhưng cứ 6 mã giảm mới có 1 mã tăng. Tiền đang bắt đáy hay đang tháo chạy?
-Kết luận: phiên 02/11 là phiên cắt lỗ diện rộng có thanh khoản cao, chưa phải tín hiệu đáy; giữ tỷ trọng cổ phiếu 40-50%, không bắt đáy ngân hàng và công nghệ, hạ về 30-40% nếu VN-Index đóng cửa dưới 1.689,84 điểm (đáy đóng cửa 19/10), chỉ nâng lại khi chỉ số đóng cửa trên 1.745 điểm và khối ngoại ngừng bán ròng. Tiền lớn đã khớp ở vùng giá sâu, nhưng phần lớn là lệnh cắt lỗ gặp bên mua chờ sẵn: chỉ 46 mã tăng so với 281 mã giảm, ngân hàng mất gần 3% đúng lúc lãi suất qua đêm liên ngân hàng vọt lên 6,00% và khối ngoại bán ròng 516,48 tỷ đồng, phiên thứ sáu liên tiếp.
+Kết luận: phiên 02/11 là phiên cắt lỗ diện rộng có thanh khoản cao, chưa phải tín hiệu đáy; hai mốc VN-Index cần theo dõi là 1.745 điểm và 1.689,84 điểm. Tiền lớn đã khớp ở vùng giá sâu, nhưng phần lớn là lệnh cắt lỗ gặp bên mua chờ sẵn: chỉ 46 mã tăng so với 281 mã giảm, ngân hàng mất gần 3% đúng lúc lãi suất qua đêm liên ngân hàng vọt lên 6,00% và khối ngoại bán ròng 516,48 tỷ đồng, phiên thứ sáu liên tiếp.
 Đây là bán tháo
 Thanh khoản cao nhất từ 21/10 đi cùng độ rộng 0,16/1: đây là bán tháo, chưa phải gom hàng.
 Tiền đắt đè ngân hàng
@@ -10,7 +10,7 @@ Ranh giới 1.689,84 điểm
 1.689,84 điểm là ranh giới giữ hay hạ tỷ trọng; VIC một mình góp +1,61 điểm, chỉ số đang được đỡ bằng trụ.
 Tóm tắt
 kết luận và ba phát hiện của phiên
-Kết luận: phiên 02/11 là phiên cắt lỗ diện rộng có thanh khoản cao, chưa phải tín hiệu đáy; giữ tỷ trọng cổ phiếu 40-50%, không bắt đáy ngân hàng và công nghệ, hạ về 30-40% nếu VN-Index đóng cửa dưới 1.689,84 điểm (đáy đóng cửa 19/10), chỉ nâng lại khi chỉ số đóng cửa trên 1.745 điểm và khối ngoại ngừng bán ròng. Tiền lớn đã khớp ở vùng giá sâu, nhưng phần lớn là lệnh cắt lỗ gặp bên mua chờ sẵn: chỉ 46 mã tăng so với 281 mã giảm, ngân hàng mất gần 3% đúng lúc lãi suất qua đêm liên ngân hàng vọt lên 6,00% và khối ngoại bán ròng 516,48 tỷ đồng, phiên thứ sáu liên tiếp.
+Kết luận: phiên 02/11 là phiên cắt lỗ diện rộng có thanh khoản cao, chưa phải tín hiệu đáy; hai mốc VN-Index cần theo dõi là 1.745 điểm và 1.689,84 điểm. Tiền lớn đã khớp ở vùng giá sâu, nhưng phần lớn là lệnh cắt lỗ gặp bên mua chờ sẵn: chỉ 46 mã tăng so với 281 mã giảm, ngân hàng mất gần 3% đúng lúc lãi suất qua đêm liên ngân hàng vọt lên 6,00% và khối ngoại bán ròng 516,48 tỷ đồng, phiên thứ sáu liên tiếp.
 Kết luận của phiên
 Thanh khoản và độ rộng
 15.840 tỷ
@@ -33,8 +33,8 @@ ngân hàng giảm gần 3%
 So với bản tin sáng
 1.710,72
 điểm đóng cửa, đúng đáy kịch bản tiêu cực
-Bản tin sáng 02/11 hạ tỷ trọng về 40-50% và đặt kịch bản tiêu cực 1.710-1.725; chỉ số đóng cửa 1.710,72, đúng đáy kịch bản tiêu cực. Bản này giữ 40-50%, thêm ngưỡng hạ 1.689,84.
-giữ 40-50%
+Bản tin sáng 02/11 hạ tỷ trọng và đặt kịch bản tiêu cực 1.710-1.725; chỉ số đóng cửa 1.710,72, đúng đáy kịch bản tiêu cực. Bản này giữ nguyên tỷ trọng, thêm ngưỡng hạ 1.689,84.
+giữ nguyên tỷ trọng
 ngưỡng hạ 1.689,84
 Chốt phiên ngày 02/11
 HOSE, HNX và dòng tiền
@@ -184,7 +184,7 @@ PNJ
 16%
 margin-top:6px
 Giao dịch thỏa thuận lớn lúc đóng cửa: chưa có số; giữa phiên có VHM hơn 109 tỷ, FRT hơn 61 tỷ, HPG khoảng 51 tỷ, GMD khoảng 33 tỷ, FPT hơn 27 tỷ (Vietstock). Thỏa thuận HOSE khoảng 2.737 tỷ (TVN tính bằng tổng trừ khớp lệnh, không phải số công bố). Ba sàn hơn 20.058 tỷ đồng (VTC; Znews ghi hơn 19.919 tỷ).
-Kết luận: đây là phiên xấu cho người nắm giữ nhưng chưa phải đáy; giữ tỷ trọng 40-50%, không bắt đáy phiên 03/11, và chỉ đổi kết luận khi VN-Index đóng cửa dưới 1.689,84 (hạ về 30-40%) hoặc trên 1.745 với khối ngoại ngừng bán (nâng lên 50-60%). Chuyện gì xảy ra: VN-Index mất 30,90 điểm về 1.710,72, mức giảm mạnh nhất trong sáu phiên, trong khi khớp lệnh HOSE lên 15.840 tỷ đồng, cao nhất từ 21/10. Vì sao: khi giá thủng các vùng hỗ trợ, nhà đầu tư dùng ký quỹ và người đang lỗ cùng bấm bán, giống một đám đông chen ra một cửa hẹp; thanh khoản cao ở đây là lượng hàng cắt lỗ gặp bên mua đặt sẵn ở giá thấp, chứ chưa phải bên mua chủ động kéo giá. Bằng chứng: chỉ 46 mã tăng so với 281 mã giảm, tỷ lệ 0,16/1 thấp nhất kể từ phiên 20/7, 150 mã giảm trên 2%; VN30 có 27/30 mã giảm. Dòng tiền rút khỏi đâu: ngân hàng (giảm gần 3%, VCB, VPB, BID lấy đi 9,78 điểm), công nghệ (FPT -4,74%, đáy hơn 3 năm), bán lẻ và cao su (FRT, GVR giảm sàn). Dòng tiền trú ở đâu: VIC (+1,61 điểm, được nâng trong ATC), VJC, vài mã nhỏ tăng trần như HDC, KOS. Điều thị trường chưa thấy: chỉ số mới giảm 3,0% từ 26/10 nhưng phần lớn cổ phiếu đã giảm sâu hơn nhiều; VN-Index còn cao hơn đáy 19/10 là 1,24% vì được VIC giữ, nên điểm số đang che bớt mức thiệt hại thực của danh mục. Diễn biến này xác nhận xu hướng giảm của ba phiên gần đây và bác bỏ kỳ vọng giằng co 1.725-1.750 của bản tin sáng; chỉ số đóng cửa ở đáy kịch bản tiêu cực 1.710-1.725. Theo dõi phiên 03/11: (1) VN-Index có giữ được 1.700 và 1.689,84 không; (2) thanh khoản giảm về dưới 13.000 tỷ khớp lệnh khi giá đi ngang thì lực bán đã cạn, đó mới là dấu hiệu đầu tiên của đáy; (3) khối ngoại có dừng bán ở nhóm ngân hàng không. Câu đọng lại: thanh khoản lớn khi giá rơi là tiếng cửa đóng của người bán, chưa phải tiếng chuông của người mua.
+Kết luận: đây là phiên xấu cho người nắm giữ nhưng chưa phải đáy; giữ nguyên tỷ trọng, không bắt đáy phiên 03/11, và chỉ đổi kết luận khi VN-Index đóng cửa dưới 1.689,84 hoặc trên 1.745 với khối ngoại ngừng bán. Chuyện gì xảy ra: VN-Index mất 30,90 điểm về 1.710,72, mức giảm mạnh nhất trong sáu phiên, trong khi khớp lệnh HOSE lên 15.840 tỷ đồng, cao nhất từ 21/10. Vì sao: khi giá thủng các vùng hỗ trợ, nhà đầu tư dùng ký quỹ và người đang lỗ cùng bấm bán, giống một đám đông chen ra một cửa hẹp; thanh khoản cao ở đây là lượng hàng cắt lỗ gặp bên mua đặt sẵn ở giá thấp, chứ chưa phải bên mua chủ động kéo giá. Bằng chứng: chỉ 46 mã tăng so với 281 mã giảm, tỷ lệ 0,16/1 thấp nhất kể từ phiên 20/7, 150 mã giảm trên 2%; VN30 có 27/30 mã giảm. Dòng tiền rút khỏi đâu: ngân hàng (giảm gần 3%, VCB, VPB, BID lấy đi 9,78 điểm), công nghệ (FPT -4,74%, đáy hơn 3 năm), bán lẻ và cao su (FRT, GVR giảm sàn). Dòng tiền trú ở đâu: VIC (+1,61 điểm, được nâng trong ATC), VJC, vài mã nhỏ tăng trần như HDC, KOS. Điều thị trường chưa thấy: chỉ số mới giảm 3,0% từ 26/10 nhưng phần lớn cổ phiếu đã giảm sâu hơn nhiều; VN-Index còn cao hơn đáy 19/10 là 1,24% vì được VIC giữ, nên điểm số đang che bớt mức thiệt hại thực của danh mục. Diễn biến này xác nhận xu hướng giảm của ba phiên gần đây và bác bỏ kỳ vọng giằng co 1.725-1.750 của bản tin sáng; chỉ số đóng cửa ở đáy kịch bản tiêu cực 1.710-1.725. Theo dõi phiên 03/11: (1) VN-Index có giữ được 1.700 và 1.689,84 không; (2) thanh khoản giảm về dưới 13.000 tỷ khớp lệnh khi giá đi ngang thì lực bán đã cạn, đó mới là dấu hiệu đầu tiên của đáy; (3) khối ngoại có dừng bán ở nhóm ngân hàng không. Câu đọng lại: thanh khoản lớn khi giá rơi là tiếng cửa đóng của người bán, chưa phải tiếng chuông của người mua.
 Chính sách định danh điện tử
 hạn 31/12/2026
 Nghị định 320/2026/NĐ-CP về tài khoản định danh điện tử, hiệu lực 28/9/2026, yêu cầu tài khoản chứng khoán liên kết VNeID trước 31/12/2026 (VNeID mức 2, SIM chính chủ); còn 59 ngày. Chưa thấy hướng dẫn mới trong 30/10-02/11 (đã kiểm VnExpress, Tuổi Trẻ).
@@ -207,7 +207,7 @@ Ngân hàng hồi khi lãi suất qua đêm hạ nhiệt; dẫn dắt: VCB, BID,
 Tiêu cực
 1.680 - 1.700 điểm
 Thủng đáy đóng cửa 19/10 (1.689,84) khi lực cắt lỗ lan sang nhóm vừa và nhỏ, đúng ngày bầu cử giữa kỳ Mỹ; nhóm kéo: ngân hàng, công nghệ, bất động sản. Xác nhận nếu chỉ số đóng cửa dưới 1.689,84 với số mã giảm vẫn gấp năm lần số mã tăng.
-Kết luận: phòng thủ, giữ tỷ trọng cổ phiếu 40-50%, không mua mới trong phiên 03/11. Bán MSN theo kỷ luật vì đã thủng mức cắt lỗ 69.500. Không bắt đáy ngân hàng và công nghệ khi lãi suất qua đêm còn quanh 6%. Hạ về 30-40% nếu VN-Index đóng cửa dưới 1.689,84; nâng lên 50-60% chỉ khi đóng cửa trên 1.745 với khớp lệnh HOSE trên 13.000 tỷ và khối ngoại ngừng bán ròng. Câu đọng lại: sau một phiên bán tháo, người thắng là người còn tiền mặt, không phải người mua sớm nhất.
+Kết luận: phòng thủ, giữ nguyên tỷ trọng, không mua mới trong phiên 03/11. Bán MSN theo kỷ luật vì đã thủng mức cắt lỗ 69.500. Không bắt đáy ngân hàng và công nghệ khi lãi suất qua đêm còn quanh 6%. Hai mốc VN-Index cần theo dõi: 1.745 điểm và 1.689,84 điểm. Câu đọng lại: sau một phiên bán tháo, người thắng là người còn tiền mặt, không phải người mua sớm nhất.
 Chiến lược
 Mốc chỉ số
 VN-Index có giữ được 1.700 và 1.689,84 không.

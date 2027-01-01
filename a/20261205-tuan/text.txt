@@ -1,7 +1,7 @@
 CHỐT TUẦN
 Thứ Bảy 05/12/2026
 Mỹ mất 6.000 việc làm, Fed vẫn 96,6% khả năng tăng lãi suất ngày 09/12. Vì sao tin xấu ở Mỹ chưa phải tin tốt cho Việt Nam?
-Kết luận: tuần +0,34% là đứng giá chứ chưa phải hồi phục, vì khớp lệnh bình quân giảm 8,7% còn 9.088 tỷ đồng, khối ngoại bán ròng 3.198,5 tỷ, còn Fed gần chắc tăng lãi suất rạng sáng 10/12 và cổ phiếu AI Mỹ bị bán. Giữ 30% cổ phiếu, chỉ thăm dò 1/3 MBB; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm.
+Kết luận: tuần +0,34% là đứng giá chứ chưa phải hồi phục, vì khớp lệnh bình quân giảm 8,7% còn 9.088 tỷ đồng, khối ngoại bán ròng 3.198,5 tỷ, còn Fed gần chắc tăng lãi suất rạng sáng 10/12 và cổ phiếu AI Mỹ bị bán. Các mốc VN-Index cần theo dõi: 1.700 điểm, 1.640 điểm và 1.580 điểm.
 VN-Index tuần
 1.659,55
 +5,65 điểm, +0,34%
@@ -24,8 +24,8 @@ CME FedWatch sau số việc làm
 VN-Index +0,34% nhưng khớp lệnh -8,7%, khối ngoại bán ròng 3.198,5 tỷ.
 Tin xấu Mỹ chưa là tin tốt
 Việc làm -6.000 nhưng Fed vẫn 96,6% tăng ngày 09/12; rủi ro tăng 0,5 điểm % lùi về 3,4%.
-Giữ 30%, thăm dò MBB
-Lên 35% trên 1.700 điểm kèm khớp lệnh trên bình quân; về 25% dưới 1.640.
+Giữ nguyên tỷ trọng, thăm dò MBB
+Hai mốc VN-Index cần theo dõi: 1.700 điểm và 1.640 điểm.
 Số liệu chính
 phiên Mỹ 04/12 và tuần 30/11-04/12
 Thị trường thế giới và trong nước
@@ -175,7 +175,7 @@ không áp dụng
 24%
 Kết luận: số việc làm yếu hơn dự báo 96.000 việc nhưng không đổi được kịch bản Fed tăng 0,25 điểm % ngày 09/12, nên chưa phải tín hiệu nới tỷ giá cho Việt Nam; giữ tỷ trọng. Bảng lương giảm 6.000 trong khi thất nghiệp lại hạ từ 4,1% xuống 4,0%, vì lực lượng lao động co lại (tỷ lệ tham gia 61,8% từ 61,9%), nghĩa là thị trường lao động chậm chứ chưa gãy. CME FedWatch sau báo cáo cho 96,6% khả năng tăng 0,25 điểm % và 3,4% khả năng tăng 0,5 điểm % (TradingKey, 16:17 giờ New York); buổi sáng con số tăng 0,5 điểm % còn là 8,5% (ABC News). Lợi suất 10 năm giảm 5 điểm cơ bản về 5,02%, DXY lùi 0,09% về 104,94. Điều đổi kết luận: CPI tháng 11 công bố 20:30 ngày 10/12 có lõi dưới 0,2% thì kỳ vọng Fed dừng sau 09/12 tăng lên.
 Tóm tắt
-Kết luận quan trọng nhất của tuần: VN-Index tăng 0,34% nhưng đây là tuần đứng giá chứ chưa phải hồi phục, vì tiền rút bớt khỏi thị trường. Khớp lệnh HOSE bình quân 9.088 tỷ đồng mỗi phiên, thấp hơn tuần trước 8,7%; khối ngoại bán ròng 3.198,5 tỷ đồng trên HOSE. Tối thứ Sáu Mỹ mất 6.000 việc làm nhưng khả năng Fed tăng lãi suất ngày 09/12 vẫn 96,6%, còn cổ phiếu AI Mỹ bị bán mạnh. Giữ 30% cổ phiếu, chỉ thăm dò 1/3 MBB.
+Kết luận quan trọng nhất của tuần: VN-Index tăng 0,34% nhưng đây là tuần đứng giá chứ chưa phải hồi phục, vì tiền rút bớt khỏi thị trường. Khớp lệnh HOSE bình quân 9.088 tỷ đồng mỗi phiên, thấp hơn tuần trước 8,7%; khối ngoại bán ròng 3.198,5 tỷ đồng trên HOSE. Tối thứ Sáu Mỹ mất 6.000 việc làm nhưng khả năng Fed tăng lãi suất ngày 09/12 vẫn 96,6%, còn cổ phiếu AI Mỹ bị bán mạnh. Giữ nguyên tỷ trọng, chỉ thăm dò 1/3 MBB.
 Điểm chính của tuần
 Độ rộng
 66,8%
@@ -263,10 +263,10 @@ Giai đoạn 2 · tháng 3/2027
 Giai đoạn 3 · tháng 6/2027
 100%
 Giai đoạn 4 · tháng 9/2027
-Kết luận: tuần +0,34% là đứng giá chứ chưa phải hồi phục, vì khớp lệnh bình quân giảm 8,7% còn 9.088 tỷ đồng và khối ngoại bán ròng 3.198,5 tỷ, trong khi Fed gần chắc tăng lãi suất rạng sáng 10/12 và cổ phiếu AI Mỹ vừa bị bán mạnh; giữ 30% cổ phiếu, chỉ thăm dò 1/3 MBB, không mua đuổi FPT. Vì sao: độ rộng hồi về 66,8% số mã trên giá bình quân phiên 04/12, nhưng đó là một phiên đảo chiều buổi chiều, còn cả tuần HOSE có 193 mã giảm so với 156 mã tăng. Hình dung như một cửa hàng đông người xem nhưng ít người trả tiền: giá giữ được, doanh số thì giảm. Dòng tiền tập trung hẹp: ngân hàng và công nghệ, hai nhóm chiếm phần lớn giá trị khối ngoại mua (TCB 346,3 tỷ, FPT 247,4 tỷ, MBB 156,2 tỷ), còn bất động sản mất 2,34% với VHM -6,94%. Điều thị trường đang hiểu sai: khối ngoại bán giảm từ 5.707 tỷ xuống 3.198,5 tỷ không có nghĩa vốn ngoại quay lại; riêng HDB đã là 1.168,2 tỷ, phần lớn qua thỏa thuận, và tuần này là tuần bán ròng thứ ba liên tiếp. Chúng tôi coi số đáng tin hơn là khớp lệnh: riêng phiên 30/11 chỉ 8.113,4 tỷ, thấp nhất từ 10/04/2025 theo CafeF, nên mỗi nhịp tăng dễ bị bán trả trước phiên Fed. Theo dõi: VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên thì nâng lên 35%; dưới 1.640 điểm thì hạ về 25%. Câu đọng lại: tuần này giá đứng được nhưng tiền chưa quay lại.
+Kết luận: tuần +0,34% là đứng giá chứ chưa phải hồi phục, vì khớp lệnh bình quân giảm 8,7% còn 9.088 tỷ đồng và khối ngoại bán ròng 3.198,5 tỷ, trong khi Fed gần chắc tăng lãi suất rạng sáng 10/12 và cổ phiếu AI Mỹ vừa bị bán mạnh; giữ nguyên tỷ trọng, chỉ thăm dò 1/3 MBB, không mua đuổi FPT. Vì sao: độ rộng hồi về 66,8% số mã trên giá bình quân phiên 04/12, nhưng đó là một phiên đảo chiều buổi chiều, còn cả tuần HOSE có 193 mã giảm so với 156 mã tăng. Hình dung như một cửa hàng đông người xem nhưng ít người trả tiền: giá giữ được, doanh số thì giảm. Dòng tiền tập trung hẹp: ngân hàng và công nghệ, hai nhóm chiếm phần lớn giá trị khối ngoại mua (TCB 346,3 tỷ, FPT 247,4 tỷ, MBB 156,2 tỷ), còn bất động sản mất 2,34% với VHM -6,94%. Điều thị trường đang hiểu sai: khối ngoại bán giảm từ 5.707 tỷ xuống 3.198,5 tỷ không có nghĩa vốn ngoại quay lại; riêng HDB đã là 1.168,2 tỷ, phần lớn qua thỏa thuận, và tuần này là tuần bán ròng thứ ba liên tiếp. Chúng tôi coi số đáng tin hơn là khớp lệnh: riêng phiên 30/11 chỉ 8.113,4 tỷ, thấp nhất từ 10/04/2025 theo CafeF, nên mỗi nhịp tăng dễ bị bán trả trước phiên Fed. Theo dõi: VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên thì nâng tỷ trọng; mốc VN-Index cần theo dõi là 1.640 điểm. Câu đọng lại: tuần này giá đứng được nhưng tiền chưa quay lại.
 Giá khớp so với giá bình quân
 tuần 30/11 đến 04/12
-Kết luận: độ rộng cuối tuần tốt hơn hẳn giữa tuần nhưng thanh khoản không xác nhận, tốt cho người đang giữ cổ phiếu, chưa đủ để mua đuổi; giữ 30% cho tới khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh vượt bình quân 20 phiên. Tỷ lệ mã trên giá bình quân đi hình chữ V: 64,0% ngày 30/11, 55,4%, 48,2%, 51,9% rồi 66,8% ngày 04/12 (250/374 mã), tính theo giá trị 78,7%. So với phiên sáng 04/12, tỷ lệ 66,8% so với 27,0%, tốt hơn 39,9 điểm %, nghĩa là lực mua mạnh dần trong phiên chiều; so với phiên 27/11 tuần trước, 66,8% so với 61,7%, tốt hơn 5,1 điểm %, độ rộng thực cải thiện nhẹ. Cao nhất là bảo hiểm 4/5, ngân hàng 18/23 và hóa chất 18/23; thấp nhất là ôtô 3/7, công nghệ 4/8. Trong tuần, hàng công nghiệp cải thiện mạnh nhất (34,2% lên 64,9%), xây dựng từ 56,8% lên 72,3%; bán lẻ xấu đi nhiều nhất (88,9% xuống 55,6%), tài nguyên từ 81,8% xuống 54,2%. Theo nhóm vốn hóa: VN30 22/30 (73%), VNMidcap 57/70 (81%), VNSmallcap 125/193 (65%), ngoài chỉ số 46/81 (57%); nhóm vốn hóa vừa kéo tỷ lệ chung lên. Thẻ chu kỳ ở bậc Theo dõi khả năng tạo đáy, mới bật một dấu hiệu là tâm lý trượt về sợ hãi; 8 đợt tương tự từ 10/2022 cho 20 phiên sau bình quân +4,6% nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: chưa phải đáy để dồn tiền khi Ngân hàng Nhà nước chưa hạ giá vốn và tiền chỉ vào ngân hàng, công nghệ.
+Kết luận: độ rộng cuối tuần tốt hơn hẳn giữa tuần nhưng thanh khoản không xác nhận, tốt cho người đang giữ cổ phiếu, chưa đủ để mua đuổi; giữ nguyên tỷ trọng cho tới khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh vượt bình quân 20 phiên. Tỷ lệ mã trên giá bình quân đi hình chữ V: 64,0% ngày 30/11, 55,4%, 48,2%, 51,9% rồi 66,8% ngày 04/12 (250/374 mã), tính theo giá trị 78,7%. So với phiên sáng 04/12, tỷ lệ 66,8% so với 27,0%, tốt hơn 39,9 điểm %, nghĩa là lực mua mạnh dần trong phiên chiều; so với phiên 27/11 tuần trước, 66,8% so với 61,7%, tốt hơn 5,1 điểm %, độ rộng thực cải thiện nhẹ. Cao nhất là bảo hiểm 4/5, ngân hàng 18/23 và hóa chất 18/23; thấp nhất là ôtô 3/7, công nghệ 4/8. Trong tuần, hàng công nghiệp cải thiện mạnh nhất (34,2% lên 64,9%), xây dựng từ 56,8% lên 72,3%; bán lẻ xấu đi nhiều nhất (88,9% xuống 55,6%), tài nguyên từ 81,8% xuống 54,2%. Theo nhóm vốn hóa: VN30 22/30 (73%), VNMidcap 57/70 (81%), VNSmallcap 125/193 (65%), ngoài chỉ số 46/81 (57%); nhóm vốn hóa vừa kéo tỷ lệ chung lên. Thẻ chu kỳ ở bậc Theo dõi khả năng tạo đáy, mới bật một dấu hiệu là tâm lý trượt về sợ hãi; 8 đợt tương tự từ 10/2022 cho 20 phiên sau bình quân +4,6% nhưng 55% số lần còn một đáy thấp hơn trong 10 phiên. Đọc chéo: chưa phải đáy để dồn tiền khi Ngân hàng Nhà nước chưa hạ giá vốn và tiền chỉ vào ngân hàng, công nghệ.
 La bàn chu kỳ TVN
 chính thức tuần 04/12
 Kết luận: la bàn bản chính thức tuần kết thúc 04/12 vẫn ở Đà xuống (đà −87, tuần trước −89), tâm lý −58 mức Sợ hãi mạnh, xấu đi từ −43 tuần trước; chưa có tín hiệu nên không nâng tỷ trọng theo la bàn. Điều kiện tín hiệu đáy đã có vế tâm lý sợ hãi trong 8 tuần, còn thiếu hai vế: VN-Index đóng cửa tuần trên 1.715,7 điểm và đà cao hơn −60. La bàn đã kiểm chứng 2020–2026, khoảng 3 chu kỳ; dùng để theo dõi, không phải khuyến nghị mua bán.
@@ -372,7 +372,7 @@ Giữa tháng 12: thỏa thuận thương mại đối ứng Việt Nam - Mỹ (
 23/12: phiên cuối cổ phiếu trên HNX; 28/12 giao dịch trên HOSE, phân loại bảng lần đầu.
 31/12: hạn liên kết VNeID; 05/01/2027: hạn góp ý đề xuất thuế Mục 301; 01/03/2027: dự kiến hiệu lực thông tư sửa ký quỹ.
 Hàm ý của bản chốt tuần 28/11 rằng Ngân hàng Nhà nước chưa có dư địa nới tiền tệ trước họp Fed 09/12 tiếp tục được xác nhận: lãi suất thị trường mở giữ 4,5%, cơ quan điều hành chọn hoán đổi ngoại tệ 180 ngày thay vì hạ lãi suất. Hàm ý dùng thể chế và thương mại để giữ niềm tin cũng được xác nhận một phần qua dự thảo ký quỹ và phương án chia bảng HOSE.
-Kết luận: chính sách tuần này nghiêng về giữ an toàn hệ thống hơn là kích thích dòng tiền, nên không có chất xúc tác để nâng tỷ trọng trước phiên Fed; giữ 30%. Ba thông điệp cùng hướng: hoán đổi ngoại tệ để giữ thanh khoản mà không hạ giá vốn, dự thảo siết ký quỹ ở mức 200% vốn chủ, và phương án chia bảng HOSE theo chất lượng hàng hóa (chưa có văn bản chính thức). Điều không được nhắc cũng quan trọng: không có tín hiệu hạ lãi suất điều hành, không có gói hỗ trợ thanh khoản cho thị trường chứng khoán. Tác động vòng hai: công ty chứng khoán cho vay ký quỹ mạnh phải tính lại tăng trưởng dư nợ năm 2027, cổ phiếu đầu cơ thanh khoản thấp dễ bị xếp vào bảng Tiêu chuẩn và mất sức hút; ngân hàng có nguồn vốn quốc tế và tỷ lệ cho vay trên tiền gửi thấp được lợi tương đối từ Thông tư 50. Với doanh nghiệp và hoạt động tư vấn của TVN & Partners: doanh nghiệp niêm yết trên HNX cần chuẩn bị công bố thông tin để được xếp bảng Chính ngày 28/12 (tỷ lệ cổ phiếu tự do chuyển nhượng, room ngoại), công ty chứng khoán nên góp ý dự thảo về lộ trình chuyển tiếp trước khi hết hạn lấy ý kiến. Điều đổi kết luận: Ngân hàng Nhà nước hạ lãi suất thị trường mở, hoặc dự thảo ký quỹ được nới khi ban hành. Câu đọng lại: chính sách đang dọn đường dài hạn, chưa bơm tiền ngắn hạn.
+Kết luận: chính sách tuần này nghiêng về giữ an toàn hệ thống hơn là kích thích dòng tiền, nên không có chất xúc tác để nâng tỷ trọng trước phiên Fed; giữ nguyên tỷ trọng. Ba thông điệp cùng hướng: hoán đổi ngoại tệ để giữ thanh khoản mà không hạ giá vốn, dự thảo siết ký quỹ ở mức 200% vốn chủ, và phương án chia bảng HOSE theo chất lượng hàng hóa (chưa có văn bản chính thức). Điều không được nhắc cũng quan trọng: không có tín hiệu hạ lãi suất điều hành, không có gói hỗ trợ thanh khoản cho thị trường chứng khoán. Tác động vòng hai: công ty chứng khoán cho vay ký quỹ mạnh phải tính lại tăng trưởng dư nợ năm 2027, cổ phiếu đầu cơ thanh khoản thấp dễ bị xếp vào bảng Tiêu chuẩn và mất sức hút; ngân hàng có nguồn vốn quốc tế và tỷ lệ cho vay trên tiền gửi thấp được lợi tương đối từ Thông tư 50. Với doanh nghiệp và hoạt động tư vấn của TVN & Partners: doanh nghiệp niêm yết trên HNX cần chuẩn bị công bố thông tin để được xếp bảng Chính ngày 28/12 (tỷ lệ cổ phiếu tự do chuyển nhượng, room ngoại), công ty chứng khoán nên góp ý dự thảo về lộ trình chuyển tiếp trước khi hết hạn lấy ý kiến. Điều đổi kết luận: Ngân hàng Nhà nước hạ lãi suất thị trường mở, hoặc dự thảo ký quỹ được nới khi ban hành. Câu đọng lại: chính sách đang dọn đường dài hạn, chưa bơm tiền ngắn hạn.
 Chính sách trong tuần
 30/11–04/12
 Kết luận: chính sách cả tuần nghiêng hỗ trợ thanh khoản ngân hàng nhưng siết đòn bẩy chứng khoán, trung tính với giá và chưa phải chất xúc tác mua (Suy luận, tin cậy cao: hoán đổi và thị trường mở là số chính thức). Đổi kết luận khi Ngân hàng Nhà nước hạ lãi suất điều hành hoặc thỏa thuận thuế với Mỹ được công bố.
@@ -669,7 +669,7 @@ thăm dò 1/3 ở 18.000-18.500 (đóng 18.500)
 20.500
 17.400
 2-6 tuần
-Nguồn tiền: phần tiền mặt chưa dùng trong tỷ trọng 30%, không bán mã khác. Khối ngoại mua ròng 156,2 tỷ và tự doanh mua ròng 249,8 tỷ trong tuần, hai khối tổ chức cùng chiều; lãi quý 3 đạt 8.039,5 tỷ, +44,31% so cùng kỳ, P/E 4,9 (TVN tổng hợp); ngân hàng 18/23 mã trên giá bình quân phiên 04/12.
+Nguồn tiền: phần tiền mặt chưa dùng trong tỷ trọng hiện tại, không bán mã khác. Khối ngoại mua ròng 156,2 tỷ và tự doanh mua ròng 249,8 tỷ trong tuần, hai khối tổ chức cùng chiều; lãi quý 3 đạt 8.039,5 tỷ, +44,31% so cùng kỳ, P/E 4,9 (TVN tổng hợp); ngân hàng 18/23 mã trên giá bình quân phiên 04/12.
 Dự thảo siết ký quỹ và Fed tăng lãi suất 10/12 có thể làm ngân hàng bị chốt lời; đóng cửa dưới 17.400 đồng thì cắt.
 TCB
 Nắm giữ
@@ -784,15 +784,15 @@ Thôi quan điểm khi giá đóng cửa trên 20.500 đồng kèm khối ngoạ
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán; nhà đầu tư tự chịu trách nhiệm quyết định. Tiếp tục giữ quan điểm: VHM, MSN, VIC, PNJ, NLG, CTG, VPB, HPG.
 Khuyến nghị có hiệu lực cho tuần 07/12-11/12/2026, giá đóng cửa phiên 04/12 làm mốc. Một lệnh Mua mới thăm dò (MBB); TCB, FPT, POW Nắm giữ; các mã còn lại là quan điểm Đứng ngoài.
-Nhà đầu tư đang giữ khoảng 30% cổ phiếu.
-Giữ nguyên trong tuần 07/12-11/12; lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên, về 25% nếu dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm.
+Nhà đầu tư đang giữ cổ phiếu.
+Giữ nguyên trong tuần 07/12-11/12; các mốc VN-Index cần theo dõi là 1.700 điểm, 1.640 điểm và 1.580 điểm.
 Nhà đầu tư còn tiền mặt.
 Chỉ thăm dò 1/3 MBB ở 18.000-18.500 đồng; không mua thêm trước 02:00 ngày 10/12 khi Fed công bố.
 Nhà đầu tư đang giữ FPT.
 Giữ, cắt lỗ 41.800 đồng; không mua thêm nếu FPT đóng cửa dưới 44.600 đồng sau cú bán cổ phiếu AI ở Mỹ.
 Nhà đầu tư dùng ký quỹ.
 Hạ dư nợ trước phiên Fed và đọc kỹ dự thảo sửa Thông tư 121/2020: trần 200% vốn chủ, mỗi mã 10%; liên kết VNeID trước 31/12.
-Kết luận: tuần tới là tuần chờ Fed có kỷ luật, mục tiêu là giữ tiền và giữ vị thế tốt chứ không đánh cược vào nhịp hồi; giữ 30%, thăm dò MBB. Ba bằng chứng: khớp lệnh bình quân giảm 8,7% còn 9.088 tỷ, khối ngoại bán ròng 3.198,5 tỷ tuần thứ ba liên tiếp, Fed được định giá 96,6% tăng ngày 09/12. Điều đổi kết luận: VN-Index đóng cửa trên 1.700 điểm kèm thanh khoản vượt bình quân thì nâng lên 35%.
+Kết luận: tuần tới là tuần chờ Fed có kỷ luật, mục tiêu là giữ tiền và giữ vị thế tốt chứ không đánh cược vào nhịp hồi; giữ nguyên tỷ trọng, thăm dò MBB. Ba bằng chứng: khớp lệnh bình quân giảm 8,7% còn 9.088 tỷ, khối ngoại bán ròng 3.198,5 tỷ tuần thứ ba liên tiếp, Fed được định giá 96,6% tăng ngày 09/12. Điều đổi kết luận: mốc VN-Index cần theo dõi là 1.700 điểm.
 Tổng hợp
 Tài sản số và kim loại quý
 Pháp lý thế giới
@@ -920,7 +920,7 @@ Vài tuần
 9%
 10%
 Nguồn gốc của mục: Bộ Lao động Mỹ (BLS); CME FedWatch qua TradingKey, ABC News; Kitco; Globicus; Investing.com qua Yahoo Finance; Forbes; AP; Korea JoongAng Daily; Middle East Eye (dẫn IRNA), TASS; Cơ quan Đại diện Thương mại Mỹ (USTR). Số trong nước đối chiếu FireAnt, Thời báo Tài chính, Vietstock.
-Kết luận: kênh chênh lệch lãi suất và kênh dòng vốn danh mục đang gánh phần lớn tác động, cả hai nghiêng xấu ngắn hạn; giữ 30%, không mua đuổi công nghệ. Chỗ thị trường có thể đang định giá thấp rủi ro: FPT tăng 4,93% và được khối ngoại mua ròng 247,4 tỷ trong tuần, trước khi Nvidia lộ rủi ro quản trị chứ không chỉ rủi ro định giá. Chỗ chưa phản ánh: Brent giảm 3,99% và CPI tháng 11 giảm 1,41% là tin tốt cho lãi suất trong nước năm 2027, nhưng chưa có nhóm cổ phiếu nào được mua vì câu chuyện này. Theo dõi: Fed 02:00 ngày 10/12 có ngụ ý dừng tăng, và thỏa thuận thuế được công bố trước 05/01/2027. Câu đọng lại: tuần tới đô la quyết định, không phải tin trong nước.
+Kết luận: kênh chênh lệch lãi suất và kênh dòng vốn danh mục đang gánh phần lớn tác động, cả hai nghiêng xấu ngắn hạn; giữ nguyên tỷ trọng, không mua đuổi công nghệ. Chỗ thị trường có thể đang định giá thấp rủi ro: FPT tăng 4,93% và được khối ngoại mua ròng 247,4 tỷ trong tuần, trước khi Nvidia lộ rủi ro quản trị chứ không chỉ rủi ro định giá. Chỗ chưa phản ánh: Brent giảm 3,99% và CPI tháng 11 giảm 1,41% là tin tốt cho lãi suất trong nước năm 2027, nhưng chưa có nhóm cổ phiếu nào được mua vì câu chuyện này. Theo dõi: Fed 02:00 ngày 10/12 có ngụ ý dừng tăng, và thỏa thuận thuế được công bố trước 05/01/2027. Câu đọng lại: tuần tới đô la quyết định, không phải tin trong nước.
 Ba kịch bản và chiến lược tuần tới
 tuần 07/12-11/12
 Cơ sở
@@ -932,8 +932,8 @@ Fed ngụ ý dừng sau 09/12, CPI lõi Mỹ dưới 0,2%, thỏa thuận thuế
 Tiêu cực
 1.600 - 1.640 điểm
 Fed diều hâu hoặc CPI nóng, Nasdaq bán tiếp theo chuỗi AI kéo FPT, tỷ giá trung tâm vượt 25.750; VN-Index có thể thử lại đáy 60 phiên 1.629,68.
-Mốc phân định, trùng ngưỡng đổi tỷ trọng: VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên xác nhận kịch bản tích cực (lên 35%); đóng cửa dưới 1.640 điểm xác nhận kịch bản tiêu cực (về 25%).
-Kết luận: giữ 30% cổ phiếu cho tuần 07/12-11/12 và chỉ thăm dò 1/3 MBB ở 18.000-18.500 đồng, vì tiền chưa quay lại và Fed công bố giữa tuần. Lên 35% khi VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên; về 25% nếu dưới 1.640 điểm, về 20% nếu dưới 1.580 điểm. Không mua đuổi FPT sau cú bán cổ phiếu AI ở Mỹ; giữ TCB, FPT, POW với cắt lỗ đã nêu. Hạ dư nợ ký quỹ trước 02:00 ngày 10/12.
+Mốc phân định, trùng ngưỡng đổi tỷ trọng: VN-Index đóng cửa trên 1.700 điểm kèm khớp lệnh trên bình quân 20 phiên xác nhận kịch bản tích cực; đóng cửa dưới 1.640 điểm xác nhận kịch bản tiêu cực.
+Kết luận: giữ nguyên tỷ trọng cho tuần 07/12-11/12 và chỉ thăm dò 1/3 MBB ở 18.000-18.500 đồng, vì tiền chưa quay lại và Fed công bố giữa tuần. Các mốc VN-Index cần theo dõi: 1.700 điểm, 1.640 điểm và 1.580 điểm. Không mua đuổi FPT sau cú bán cổ phiếu AI ở Mỹ; giữ TCB, FPT, POW với cắt lỗ đã nêu. Hạ dư nợ ký quỹ trước 02:00 ngày 10/12.
 Chiến lược
 Bảng điểm vĩ mô
 thang từ -2 tới +2 mỗi trục

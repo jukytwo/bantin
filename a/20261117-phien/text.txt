@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Ba 17/11/2026
-Kết luận: VN-Index đóng cửa 1.726,72 điểm, thủng ngưỡng 1.730 đã đặt, nên hạ tỷ trọng cổ phiếu về 45%, mức cao của khoảng 40-45%, chưa bán tháo vì lực bán dồn vào năm mã trụ. Bán một nửa CTG khi hồi; hạ tiếp về 40% nếu đóng cửa dưới 1.705 điểm, trở lại 50% khi đóng cửa trên 1.740 điểm, ngưỡng nâng lên 60% vẫn là 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng.
+Kết luận: VN-Index đóng cửa 1.726,72 điểm, thủng ngưỡng 1.730 đã đặt, nên hạ tỷ trọng, chưa bán tháo vì lực bán dồn vào năm mã trụ. Bán một nửa CTG khi hồi; hai mốc VN-Index cần theo dõi là 1.740 điểm và 1.705 điểm.
 VN-Index 17/11
 1.726,72
 -10,17 điểm, -0,59%
@@ -23,10 +23,10 @@ Chỉ số giảm, độ rộng tốt lên
 48,8% số mã trên giá bình quân, phiên 16/11 chỉ 38,4%.
 Bán dồn vào trụ và dầu khí
 VCB, GAS, BSR, VHM, BID lấy đi khoảng 6,8 điểm.
-Hạ về 45%, chưa bán tháo
-Dưới 1.705 hạ tiếp về 40%; trên 1.740 trở lại 50%.
+Hạ tỷ trọng, chưa bán tháo
+Dưới 1.705; mốc VN-Index cần theo dõi là 1.740 điểm.
 Tóm tắt
-Kết luận: người bán là khối ngoại và lực bán dồn vào năm mã trụ VCB, GAS, BSR, VHM, BID, lấy đi khoảng 6,8 điểm theo ước tính của TVN, trong khi nhóm vốn hóa vừa có 59% số mã đóng cửa trên giá bình quân; VN-Index đóng cửa 1.726,72 điểm, dưới ngưỡng 1.730, nên hạ tỷ trọng về 45% nhưng chưa bán tháo.
+Kết luận: người bán là khối ngoại và lực bán dồn vào năm mã trụ VCB, GAS, BSR, VHM, BID, lấy đi khoảng 6,8 điểm theo ước tính của TVN, trong khi nhóm vốn hóa vừa có 59% số mã đóng cửa trên giá bình quân; VN-Index đóng cửa 1.726,72 điểm, dưới ngưỡng 1.730, nên hạ tỷ trọng nhưng chưa bán tháo.
 Điểm chính của phiên
 Trên giá bình quân
 48,8%
@@ -159,8 +159,8 @@ Kết quả Nvidia sáng 18/11 làm dịu áp lực bán công nghệ, ngân hà
 Tiêu cực
 1.700 - 1.715 điểm
 Bán tháo cổ phiếu AI ở Mỹ kéo dài, khối ngoại tăng bán ngân hàng; tỷ giá trung tâm tiếp tục lập đỉnh và phiên mua USD 18/11 không khớp; tỷ lệ mã trên giá bình quân rơi dưới 35%.
-Mốc xác nhận: đóng cửa dưới 1.715 điểm là kịch bản Tiêu cực, dưới 1.705 điểm thì hạ tiếp về 40%; đóng cửa trên 1.735 điểm với khớp lệnh trên 12.000 tỷ là kịch bản Tích cực, trên 1.740 điểm thì trở lại 50%. Tín hiệu sớm: hết phiên sáng tỷ lệ mã trên giá bình quân dưới 35% nghiêng về Tiêu cực, trên 55% nghiêng về Tích cực (ngưỡng TVN).
-Kết luận: hạ tỷ trọng cổ phiếu về 45% trong phiên 18/11 bằng cách bán một nửa CTG khi hồi, giữ nguyên phần còn lại và phần thăm dò POW, NLG; chưa mua mới. Hạ tiếp về 40% nếu VN-Index đóng cửa dưới 1.705 điểm; trở lại 50% khi đóng cửa trên 1.740 điểm; ngưỡng nâng lên 60% vẫn là 1.756 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng. Thẻ đáy đang ở mức dấu hiệu ban đầu và lịch sử cho thấy 67% số lần còn một đáy thấp hơn trong 10 phiên, nên dùng nhịp này để lập danh sách mua ở nhóm vừa có tiền vào, không bắt đáy nhóm trụ đang bị khối ngoại bán; không dùng ký quỹ khi qua đêm tiền đồng còn trên 4,5% và tỷ giá còn lập đỉnh.
+Mốc xác nhận: đóng cửa dưới 1.715 điểm là kịch bản Tiêu cực; các mốc VN-Index cần theo dõi là 1.740 điểm, 1.735 điểm và 1.705 điểm. Tín hiệu sớm: hết phiên sáng tỷ lệ mã trên giá bình quân dưới 35% nghiêng về Tiêu cực, trên 55% nghiêng về Tích cực (ngưỡng TVN).
+Kết luận: hạ tỷ trọng trong phiên 18/11 bằng cách bán một nửa CTG khi hồi, giữ nguyên phần còn lại và phần thăm dò POW, NLG; chưa mua mới. Hai mốc VN-Index cần theo dõi: 1.740 điểm và 1.705 điểm. Thẻ đáy đang ở mức dấu hiệu ban đầu và lịch sử cho thấy 67% số lần còn một đáy thấp hơn trong 10 phiên, nên dùng nhịp này để lập danh sách mua ở nhóm vừa có tiền vào, không bắt đáy nhóm trụ đang bị khối ngoại bán; không dùng ký quỹ khi qua đêm tiền đồng còn trên 4,5% và tỷ giá còn lập đỉnh.
 Chiến lược
 Mã
 Hành động
@@ -208,7 +208,7 @@ bán một nửa khi hồi 30.900-31.400 (đóng 30.950)
 33.500
 29.200
 1-2 tuần
-VN-Index thủng ngưỡng 1.730 nên hạ tỷ trọng chung về 45%; chọn CTG vì ngân hàng quốc doanh đang bị bán (VCB -2,07%, BID -2,05%) và các ngân hàng lớn giảm lãi suất cho vay 1,5-2% làm hẹp biên lãi. Nửa còn lại giữ.
+VN-Index thủng ngưỡng 1.730 nên hạ tỷ trọng chung; chọn CTG vì ngân hàng quốc doanh đang bị bán (VCB -2,07%, BID -2,05%) và các ngân hàng lớn giảm lãi suất cho vay 1,5-2% làm hẹp biên lãi. Nửa còn lại giữ.
 Ngân hàng hồi mạnh nếu Ngân hàng Nhà nước bơm ròng; trở lại tỷ trọng đủ khi VN-Index đóng cửa trên 1.740 điểm.
 FPT
 Đứng ngoài
@@ -251,11 +251,11 @@ Lấy đi khoảng 1,20 điểm phiên 17/11; đóng cửa dưới 58.800 thì c
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
 Khuyến nghị có hiệu lực cho phiên kế tiếp 18/11/2026, giá đóng cửa phiên 17/11 làm mốc. FPT để trống mục tiêu, cắt lỗ vì quan điểm là đứng ngoài. Tiếp tục giữ: VPB, SSI, VHM.
-Nhà đầu tư cá nhân: hạ tỷ trọng cổ phiếu về 45%, ưu tiên bán bớt ngân hàng quốc doanh khi hồi; hạ tiếp về 40% nếu VN-Index đóng cửa dưới 1.705 điểm, trở lại 50% khi đóng cửa trên 1.740 điểm.
+Nhà đầu tư cá nhân: hạ tỷ trọng, ưu tiên bán bớt ngân hàng quốc doanh khi hồi; hai mốc VN-Index cần theo dõi là 1.740 điểm và 1.705 điểm.
 Người đang giữ VPB: đặt sẵn lệnh cắt ở 21.200 đồng; giá chỉ cách 1,9%.
 Doanh nghiệp bất động sản, xây dựng: chuẩn bị hồ sơ dự án theo ba luật Đất đai, Kinh doanh bất động sản, Nhà ở sẽ có hiệu lực đồng thời; nghị định hướng dẫn phải ban hành kịp cùng luật.
 Doanh nghiệp nhập khẩu có nợ USD: chốt nhu cầu USD tháng 12 khi tỷ giá trung tâm đã lên 25.652 đồng và Vietcombank bán 25.950 đồng; phiên mua USD 18/11 và họp Fed 09/12 là hai mốc kế tiếp.
-Tổng hợp: chỉ số giảm vì năm mã trụ và dầu khí, độ rộng thực tốt lên; thủng 1.730 nên hạ về 45%, chưa bán tháo; dưới 1.705 hạ tiếp, trên 1.740 trở lại 50%.
+Tổng hợp: chỉ số giảm vì năm mã trụ và dầu khí, độ rộng thực tốt lên; các mốc VN-Index cần theo dõi là 1.740 điểm, 1.730 điểm và 1.705 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 17/11 – 01/12/2026
@@ -378,7 +378,7 @@ Nghị định hướng dẫn phải xong cùng luật, có thể làm lùi ngà
 Tiền đồng đắt làm lợi ích tới lợi nhuận đi theo quý, không theo phiên.
 Nguồn: Báo Chính phủ 17/11/2026; Thông báo 586/TB-VPCP ngày 15/11/2026.
 Kết luận: tích cực cho bất động sản có quỹ đất và hồ sơ pháp lý, nhưng chưa đủ để mua đuổi; giữ phần thăm dò NLG và chỉ mua thêm khi bất động sản giữ trên 50% mã trên giá bình quân thêm hai phiên (ngưỡng TVN). Vì sao: nút thắt pháp lý đã qua thêm một bước, nhưng yêu cầu ba luật hiệu lực đồng thời nghĩa là phải chờ cả nghị định, nên tác động lên doanh thu tính bằng quý.
-Kết luận: chính sách năm phiên qua gỡ nhanh pháp lý bất động sản nhưng giữ tiền tệ chặt và để tỷ giá lên, nên hỗ trợ có chọn lọc, chưa hỗ trợ dòng tiền chung; hạ về 45% và chỉ giữ phần thăm dò ở nhóm có pháp lý rõ. Hàm ý số 16/11 về việc Ngân hàng Nhà nước chưa nới nay được củng cố: tỷ giá trung tâm lập đỉnh 25.652 đồng trong khi giá chào mua USD vẫn 25.500. Hàm ý về hạ tầng thị trường vốn không tạo tiền mới cũng tiếp tục đúng: khớp lệnh HOSE dưới 10.000 tỷ đồng ba phiên liền. Điều thị trường có thể đang hiểu sai: tin giảm lãi suất cho vay được đọc là tốt cho ngân hàng, nhưng với tiền đồng đắt, chính ngân hàng quốc doanh gánh phần giảm lãi, và đó là nhóm bị bán mạnh nhất hôm nay.
+Kết luận: chính sách năm phiên qua gỡ nhanh pháp lý bất động sản nhưng giữ tiền tệ chặt và để tỷ giá lên, nên hỗ trợ có chọn lọc, chưa hỗ trợ dòng tiền chung; hạ tỷ trọng và chỉ giữ phần thăm dò ở nhóm có pháp lý rõ. Hàm ý số 16/11 về việc Ngân hàng Nhà nước chưa nới nay được củng cố: tỷ giá trung tâm lập đỉnh 25.652 đồng trong khi giá chào mua USD vẫn 25.500. Hàm ý về hạ tầng thị trường vốn không tạo tiền mới cũng tiếp tục đúng: khớp lệnh HOSE dưới 10.000 tỷ đồng ba phiên liền. Điều thị trường có thể đang hiểu sai: tin giảm lãi suất cho vay được đọc là tốt cho ngân hàng, nhưng với tiền đồng đắt, chính ngân hàng quốc doanh gánh phần giảm lãi, và đó là nhóm bị bán mạnh nhất hôm nay.
 Tài sản số và kim loại quý
 Bitcoin ở 64.894 USD lúc khoảng 04:21 UTC ngày 17/11, giảm 13,10% trong 7 ngày; Ether 1.827,60 USD (-13,69% 7 ngày), Solana 72,69 USD (-15,52% 7 ngày) (Pintu Academy). Chỉ số Sợ hãi và Tham lam về 13, mức Sợ hãi cực độ. Quỹ ETF Bitcoin giao ngay tại Mỹ bị rút ròng 1,07 tỷ USD trong tuần tới 13/11, bảy phiên liền khoảng 1,91 tỷ USD (SoSoValue qua The Block). Mốc 16:00 New York, thay đổi 24 giờ, giá XRP, BNB và vốn hóa toàn thị trường chưa tra được. Vàng giữ mốc hợp đồng tương lai tháng 12 chốt 3.852,10 USD/oz phiên Mỹ 16/11 (-0,88%); trong phiên 16/11 giá giao ngay có lúc xuống 3.832,52 USD, bạc giao ngay 46,97 USD (-3,66%), bạch kim 1.448,90 USD (-2,9%), palladium -2,4% (USAGOLD, giá trong phiên, chưa phải giá chốt).
 Pháp lý thế giới
@@ -511,7 +511,7 @@ Trung bình
 16%
 40%
 11%
-Phiên 18/11: VN-Index có giữ 1.715 điểm không; dưới 1.705 điểm là ngưỡng hạ tỷ trọng tiếp về 40%.
+Phiên 18/11: VN-Index có giữ 1.715 điểm không; mốc VN-Index cần theo dõi là 1.705 điểm.
 Tỷ lệ mã trên giá bình quân: giữ trên 45% nghĩa là lực bán vẫn khoanh trong nhóm trụ; dưới 25% sẽ đưa thẻ đáy lên mức xác nhận.
 Khối ngoại ở FPT và VCB: hai mã chiếm 69,3% lượng bán ròng HOSE phiên 17/11.
 Kết quả phiên mua USD 18/11 và tỷ giá trung tâm so với mức đỉnh 25.652 đồng.

@@ -1,6 +1,6 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Hai 09/11/2026
-Kết luận: phiên 09/11 xấu ở bề mặt nhưng không phải phiên bán tháo, vì tiền đứng chờ ở giá thấp chứ chưa rời thị trường; giữ tỷ trọng cổ phiếu 50-55%, không bán đuổi quanh 1.700-1.715 điểm, chưa mua thêm trước CPI Mỹ tối 10/11; nâng lên 60% khi VN-Index đóng cửa trên 1.750 điểm với khớp lệnh HOSE trên 15.000 tỷ đồng, hạ về 40-45% nếu đóng cửa dưới 1.699 điểm. VN-Index đóng cửa 1.714,32 điểm, giảm 11,04 điểm (-0,64%), có lúc xuống 1.701,90; khớp lệnh HOSE chỉ 10.153 tỷ đồng, giảm 33% và bằng 80,5% bình quân 20 phiên, thấp nhất từ phiên 16/10. Người mua là lực cầu chờ sẵn ở vùng thấp: cuối phiên sáng chỉ 101/350 mã khớp trên giá bình quân, đến đóng cửa đã là 194/373 mã, tức 52%. Người bán là khối ngoại, bán ròng 806,8 tỷ đồng trên HOSE, dồn vào HPG, VIC, FPT, PNJ; riêng VHM, MCH, STB, GAS lấy đi khoảng 5,08 điểm. Về chính sách, Quốc hội thông qua dự toán ngân sách 2027 với bội chi 4,5% GDP, còn Ban Chỉ đạo điều hành giá cho biết CPI bình quân 10 tháng đã ở 4,57%, sát trần 4,5%: tăng trưởng sẽ dựa vào ngân sách, chưa dựa vào tiền rẻ.
+Kết luận: phiên 09/11 xấu ở bề mặt nhưng không phải phiên bán tháo, vì tiền đứng chờ ở giá thấp chứ chưa rời thị trường; hai mốc VN-Index cần theo dõi là 1.750 điểm và 1.699 điểm. VN-Index đóng cửa 1.714,32 điểm, giảm 11,04 điểm (-0,64%), có lúc xuống 1.701,90; khớp lệnh HOSE chỉ 10.153 tỷ đồng, giảm 33% và bằng 80,5% bình quân 20 phiên, thấp nhất từ phiên 16/10. Người mua là lực cầu chờ sẵn ở vùng thấp: cuối phiên sáng chỉ 101/350 mã khớp trên giá bình quân, đến đóng cửa đã là 194/373 mã, tức 52%. Người bán là khối ngoại, bán ròng 806,8 tỷ đồng trên HOSE, dồn vào HPG, VIC, FPT, PNJ; riêng VHM, MCH, STB, GAS lấy đi khoảng 5,08 điểm. Về chính sách, Quốc hội thông qua dự toán ngân sách 2027 với bội chi 4,5% GDP, còn Ban Chỉ đạo điều hành giá cho biết CPI bình quân 10 tháng đã ở 4,57%, sát trần 4,5%: tăng trưởng sẽ dựa vào ngân sách, chưa dựa vào tiền rẻ.
 Cầu chờ giá thấp, không phải tiền bỏ đi
 52% số mã đóng cửa trên giá bình quân dù chỉ số mất 11,04 điểm.
 Khối ngoại vẫn là bên bán
@@ -8,7 +8,7 @@ Bán ròng 806,8 tỷ đồng trên HOSE, chỉ mua rõ ở VPB và MBB.
 Ngân sách thay tiền rẻ
 Bội chi 2027 4,5% GDP, CPI 10 tháng 4,57% sát trần 4,5%.
 Tóm tắt
-Kết luận: phiên 09/11 là phiên cạn cung và cạn cầu chứ không phải phiên bán tháo, nên giữ tỷ trọng cổ phiếu 50-55%, không bán đuổi ở vùng 1.700-1.715 điểm và chưa mua thêm trước CPI Mỹ công bố 20:30 tối 10/11. VN-Index mất 11,04 điểm về 1.714,32 với khớp lệnh HOSE 10.153 tỷ đồng, thấp nhất từ 16/10, nhưng 194/373 mã vẫn đóng cửa trên giá bình quân, tăng mạnh từ 101/350 mã lúc hết phiên sáng.
+Kết luận: phiên 09/11 là phiên cạn cung và cạn cầu chứ không phải phiên bán tháo, nên giữ nguyên tỷ trọng, không bán đuổi ở vùng 1.700-1.715 điểm và chưa mua thêm trước CPI Mỹ công bố 20:30 tối 10/11. VN-Index mất 11,04 điểm về 1.714,32 với khớp lệnh HOSE 10.153 tỷ đồng, thấp nhất từ 16/10, nhưng 194/373 mã vẫn đóng cửa trên giá bình quân, tăng mạnh từ 101/350 mã lúc hết phiên sáng.
 Điểm chính của phiên
 Khối ngoại
 -806,8 tỷ
@@ -142,7 +142,7 @@ Tiêu cực
 1.690 - 1.705 điểm
 Khối ngoại bán ròng trên 800 tỷ đồng lần thứ hai, VHM, VIC tiếp tục bị bán, chỉ số thủng 1.700 điểm và lực cầu chờ lùi xuống thấp hơn.
 Mốc xác nhận: đóng cửa trên 1.730 điểm với khớp lệnh HOSE trên 12.600 tỷ đồng nghiêng về Tích cực; đóng cửa dưới 1.700 điểm xác nhận Tiêu cực; còn lại là Cơ sở. CPI Mỹ công bố sau giờ đóng cửa nên chỉ tác động từ phiên 11/11.
-Kết luận: giữ tỷ trọng cổ phiếu 50-55%, không bán đuổi ở vùng 1.700-1.715 điểm và chưa mua thêm trước CPI Mỹ tối 10/11. Phần tiền mặt chỉ giải ngân thăm dò một phần ba ở mã được khối ngoại mua ròng và có lực cầu cuối phiên rõ, như VPB. Nâng tỷ trọng lên 60% khi VN-Index đóng cửa trên 1.750 điểm với khớp lệnh HOSE trên 15.000 tỷ đồng; hạ về 40-45% nếu đóng cửa dưới 1.699 điểm. Tránh mã có rủi ro riêng như PNJ cho tới khi doanh nghiệp công bố phương án phát hành và nhân sự tài chính mới.
+Kết luận: giữ nguyên tỷ trọng, không bán đuổi ở vùng 1.700-1.715 điểm và chưa mua thêm trước CPI Mỹ tối 10/11. Phần tiền mặt chỉ giải ngân thăm dò một phần ba ở mã được khối ngoại mua ròng và có lực cầu cuối phiên rõ, như VPB. Hai mốc VN-Index cần theo dõi: 1.750 điểm và 1.699 điểm. Tránh mã có rủi ro riêng như PNJ cho tới khi doanh nghiệp công bố phương án phát hành và nhân sự tài chính mới.
 Chiến lược
 Mã
 Hành động
@@ -227,7 +227,7 @@ Nhà đầu tư đang giữ cổ phiếu: giữ vị thế, đặt lệnh cắt 
 Nhà đầu tư còn tiền mặt: chỉ thăm dò một phần ba ở VPB, MSN; giữ phần còn lại tới sau CPI Mỹ tối 10/11.
 Doanh nghiệp niêm yết có kế hoạch phát hành: lùi thời điểm chốt giá phát hành ít nhất qua phiên 13/11, khi Luật Chứng khoán sửa đổi được biểu quyết và thanh khoản rõ hơn.
 Doanh nghiệp nhập khẩu nguyên liệu từ Trung Quốc: chốt giá hợp đồng quý I/2027 sớm vì PPI Trung Quốc đã tăng 5,7%, cao nhất hơn bốn năm.
-Kết luận: tư thế cho phiên 10/11 là giữ, không mua đuổi, không bán đuổi; tỷ trọng cổ phiếu 50-55%. Thị trường đang ở vùng mà người bán đã ít nhưng người mua chưa chịu trả giá cao, nên biến động sẽ hẹp cho tới khi CPI Mỹ và khối ngoại cho tín hiệu. Mã nên ưu tiên là nơi có tiền thật vào: VPB, CTG; mã cần tránh là nơi rủi ro riêng chưa được giải: PNJ. Điều đổi kết luận: đóng cửa dưới 1.699 điểm thì hạ tỷ trọng về 40-45%; đóng cửa trên 1.750 điểm với khớp lệnh trên 15.000 tỷ đồng thì nâng lên 60%.
+Kết luận: tư thế cho phiên 10/11 là giữ, không mua đuổi, không bán đuổi; giữ nguyên tỷ trọng cổ phiếu. Thị trường đang ở vùng mà người bán đã ít nhưng người mua chưa chịu trả giá cao, nên biến động sẽ hẹp cho tới khi CPI Mỹ và khối ngoại cho tín hiệu. Mã nên ưu tiên là nơi có tiền thật vào: VPB, CTG; mã cần tránh là nơi rủi ro riêng chưa được giải: PNJ. Điều đổi kết luận: hai mốc VN-Index cần theo dõi là 1.750 điểm và 1.699 điểm.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 09/11 – 20/11/2026

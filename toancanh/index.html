@@ -232,7 +232,7 @@ var T = {
     }
     /* gói 11: trong app, khối "Kết luận lúc này" ngay trên khung đã ghi việc cần làm theo bản tin mới nhất; câu "Hành động" viết theo bản tin cũ hơn thì không lặp lại ở đây */
     if (document.documentElement.classList.contains("emb") && S.length > 1) S = S.filter(function (s) { return !/^\s*Hành động\s*:/i.test(s); });
-    var MKT = S.some(function (s) { return /hỗ trợ|kháng cự/i.test(s); }) ? '<p class="note" style="margin:6px 0 0">Hỗ trợ, kháng cự ở đây là mốc kỹ thuật trong phiên. Mốc đổi tỷ trọng (giữ, tăng, giảm cổ phiếu) chỉ có một bộ, theo bản tin mới nhất ở màn Hôm nay.</p>' : "";   /* Đánh giá 17/12 mục 3 */
+    var MKT = S.some(function (s) { return /hỗ trợ|kháng cự/i.test(s); }) ? '<p class="note" style="margin:6px 0 0">Hỗ trợ, kháng cự ở đây là mốc kỹ thuật trong phiên. Bộ mốc VN-Index dùng chung theo bản tin mới nhất ở màn Hôm nay.</p>' : "";   /* Đánh giá 17/12 mục 3 */
     if (S.length) h += '<section class="card fade" style="border-left:4px solid var(--gold)"><div style="font:700 .74rem var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--gold-text,#876414);margin-bottom:6px">Đọc nhanh · phiên ' + T.esc(T.dmy(D.ngay)) + '</div><ul class="list">' + S.map(function (s) { return '<li style="padding:6px 0;font-weight:500">' + T.esc(s) + "</li>"; }).join("") + (D.la_ban && D.la_ban.ket_luan && !document.documentElement.classList.contains("emb") ? '<li style="padding:6px 0"><b>Xu hướng (La bàn):</b> ' + T.esc(D.la_ban.ket_luan) + "</li>" : "") + "</ul>" + MKT + "</section>";
     /* 1. Chỉ số và thanh khoản */
     var tg = +K.tang || 0, dg = +K.dung || 0, gm = +K.giam || 0, tot = tg + dg + gm || 1;

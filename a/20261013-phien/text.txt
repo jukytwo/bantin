@@ -315,7 +315,7 @@ Niêm yết mới
 HOSE nhận hồ sơ ngày 28/9
 Mã UPCoM nhỏ trong phạm vi, 5 mã: ALC thưởng 100:49 và BMV 77 đồng/cp ngày 14/10; CFV 1.000 đồng/cp, DWC 800 đồng/cp, NNT thưởng 100:162,4998 ngày 15/10. Các ngày 13/10, 19/10, 20/10, 22/10, 23/10, 26/10 chưa ghi nhận sự kiện; lịch tuần 19-23/10 thường công bố cuối tuần này. Không mã VN30 hay HNX30 nào có ngày giao dịch không hưởng quyền trong mười phiên tới.
 Nguồn: cotuc.vn, Báo Nhân Dân, CafeF (lịch tuần 12-16/10), VietnamBiz; cần đối chiếu thông báo VSDC về tỷ lệ quyền mua MZG và sàn của SBH.
-Giữ tỷ trọng cổ phiếu 30-40%, chỉ giải ngân thăm dò HDB và HPG trong vùng giá khuyến nghị, không mua đuổi VIC, VHM. Chỉ số đứng được là nhờ hai mã này, nên phép thử của phiên 14/10 là chúng có giữ được nhịp hồi hay không. Nếu VN-Index đóng cửa dưới 1.715 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng, hạ tỷ trọng về 20-30% vì đó là dấu hiệu bên bán đã chủ động. Chỉ nâng tỷ trọng khi khối ngoại dừng chuỗi bán ròng và CPI Mỹ tối 14/10 không vượt dự báo.
+Giữ nguyên tỷ trọng, chỉ giải ngân thăm dò HDB và HPG trong vùng giá khuyến nghị, không mua đuổi VIC, VHM. Chỉ số đứng được là nhờ hai mã này, nên phép thử của phiên 14/10 là chúng có giữ được nhịp hồi hay không. Nếu VN-Index đóng cửa dưới 1.715 điểm với khớp lệnh HOSE trên 13.000 tỷ đồng, hạ tỷ trọng vì đó là dấu hiệu bên bán đã chủ động. Chỉ nâng tỷ trọng khi khối ngoại dừng chuỗi bán ròng và CPI Mỹ tối 14/10 không vượt dự báo.
 Chiến lược
 Bất động sản: Ban Chỉ đạo Trung ương họp phiên đầu 13/10
 5,23 triệu tỷ
@@ -446,6 +446,6 @@ Công ty chứng khoán
 Lập lịch nhắc khách hàng liên kết VNeID theo từng đợt, còn 79 ngày tới hạn 31/12/2026.
 Doanh nghiệp có nợ USD
 Phòng hộ phần lớn nhu cầu quý IV khi tỷ giá trung tâm còn tăng và DXY ở đỉnh 18 tháng.
-Nhắc lại: VN-Index chỉ mất 1,56 điểm nhờ VIC, VHM nhưng 200 mã giảm, khớp lệnh thấp hơn bình quân 17% và khối ngoại bán ròng phiên thứ 15. Giữ tỷ trọng 30-40%, chỉ mua thăm dò HDB, HPG, hạ về 20-30% nếu chỉ số đóng cửa dưới 1.715 điểm.
+Nhắc lại: VN-Index chỉ mất 1,56 điểm nhờ VIC, VHM nhưng 200 mã giảm, khớp lệnh thấp hơn bình quân 17% và khối ngoại bán ròng phiên thứ 15. Mốc VN-Index cần theo dõi: 1.715 điểm.
 Tổng hợp
 Nguồn: HOSE, HNX qua CafeF, Thời báo Tài chính, VnEconomy, Vietstock, VnExpress; Thời báo Ngân hàng, VietnamBiz, Tin nhanh chứng khoán, Báo Chính phủ; Cục Dự trữ Liên bang Mỹ, Bộ Tài chính Mỹ, Reuters qua Kitco, Investing.com, CoinDesk, CoinMarketCap, Farside; cotuc.vn.

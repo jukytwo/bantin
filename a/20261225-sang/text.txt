@@ -1,12 +1,12 @@
 BẢN TIN SÁNG
 Thứ Sáu 25/12/2026
-Kết luận: VN-Index đóng cửa 1.571,11 ngày 24/12, dưới mốc 1.600: hạ về 20% trong phiên hôm nay, bán POW; Phố Wall tăng 0,71% và Brent đứng ở 90,80 USD không đủ để đổi lệnh này. Giữ 20% cổ phiếu; lên 25% khi VN-Index đóng cửa trên 1.600 điểm hai phiên liền, về 15% nếu đóng cửa dưới 1.540 điểm.
+Kết luận: VN-Index đóng cửa 1.571,11 ngày 24/12, dưới mốc 1.600: hạ tỷ trọng trong phiên hôm nay, bán POW; Phố Wall tăng 0,71% và Brent đứng ở 90,80 USD không đủ để đổi lệnh này. Hai mốc VN-Index cần theo dõi: 1.600 điểm và 1.540 điểm.
 S&P 500 24/12
 7.430,93
 +0,71%, tuần thứ hai tăng
 Brent 24/12
 90,80 USD
-+0,17%, tàu dầu trúng đạn ở Oman
++0,17%, giá nhiên liệu chưa hạ
 Lợi suất 10 năm Mỹ
 5,02%
 đi ngang, vẫn trên 5%
@@ -19,7 +19,7 @@ VN-Index 24/12
 Bơm qua thị trường mở
 16.015 tỷ
 phiên 24/12, gấp hơn 2 lần phiên trước
-Hạ về 20%, bán POW
+Hạ tỷ trọng, bán POW
 VN-Index đóng cửa 1.571,11, dưới mốc 1.600; lệnh hạ tỷ trọng thực hiện trong phiên hôm nay.
 Thẻ chu kỳ chưa báo đáy
 Bán tháo, chờ xác nhận: 15/26 đợt từ 2018 cao hơn sau 20 phiên, ngang phiên bất kỳ.
@@ -162,7 +162,7 @@ Tồn kho dầu thô EIA, tuần tới 18/12
 20%
 Kết luận: không có số liệu mới trong phiên 24/12, nên kỳ vọng Fed giữ nguyên ở 85% khả năng tăng lãi suất ngày 27/01/2027; bất lợi cho tỷ giá và ngân hàng, giữ tỷ trọng thấp tới biên bản Fed ngày 31/12. PCE lõi 3,4% cao hơn dự báo 0,1 điểm %, mức cao nhất ba năm; ngay sau số liệu ngày 23/12, lợi suất 10 năm đứng ở 5,024%, DXY lên 106,36 (Admiral Markets). Thị trường lao động vẫn chặt: đơn trợ cấp lần đầu 181.000, thấp hơn dự báo 9.000, bình quân bốn tuần 184.500 là thấp nhất từ tháng 6/1969 (Bộ Lao động Mỹ qua StockAnalysis). Phía cầu yếu đi: niềm tin tiêu dùng tháng 12 còn 92,2, thấp hơn dự báo gần 10 điểm; doanh số nhà mới 562.000 căn, giảm 11,1% trong tháng. Tổ hợp lạm phát dai dẳng và việc làm chặt là lý do Fed khó dừng tăng, dù tiêu dùng đã chững. Mốc kế tiếp: biên bản họp Fed 08-09/12 công bố 02:00 ngày 31/12 giờ Việt Nam; ISM sản xuất 22:00 ngày 04/01; báo cáo việc làm tháng 12 lúc 20:30 ngày 08/01/2027.
 Tóm tắt
-Kết luận: VN-Index đã đóng cửa 1.571,11 điểm ngày 24/12, dưới mốc 1.600 điểm đặt từ phiên 21/12, nên danh mục hạ từ 25% về 20% cổ phiếu trong phiên hôm nay, bán POW; Phố Wall tăng 0,71% và Brent đứng ở 90,80 USD đêm qua chưa đủ để đổi lệnh này. Điều nhà đầu tư dễ hiểu sai là coi cú thủng 1.600 với RSI 24,3 là đáy: thẻ chu kỳ của TVN xếp phiên 24/12 ở bậc "Bán tháo, chờ xác nhận", và trong 26 đợt tương tự từ 2018, chỉ 15 đợt VN-Index cao hơn sau 20 phiên, bình quân −0,6%, gần như phiên bất kỳ.
+Kết luận: VN-Index đã đóng cửa 1.571,11 điểm ngày 24/12, dưới mốc 1.600 điểm đặt từ phiên 21/12, nên danh mục hạ tỷ trọng trong phiên hôm nay, bán POW; Phố Wall tăng 0,71% và Brent đứng ở 90,80 USD đêm qua chưa đủ để đổi lệnh này. Điều nhà đầu tư dễ hiểu sai là coi cú thủng 1.600 với RSI 24,3 là đáy: thẻ chu kỳ của TVN xếp phiên 24/12 ở bậc "Bán tháo, chờ xác nhận", và trong 26 đợt tương tự từ 2018, chỉ 15 đợt VN-Index cao hơn sau 20 phiên, bình quân −0,6%, gần như phiên bất kỳ.
 Điểm chính của ngày
 Quốc tế
 +0,71%
@@ -269,7 +269,7 @@ Lộ trình tỷ trọng Việt Nam trong rổ FTSE Emerging, 12 tháng
 Đợt 3 · tháng 6/2027
 100%
 Đợt 4 · tháng 9/2027
-Kết luận quan trọng nhất, nhắc lại đầy đủ: VN-Index đã đóng cửa 1.571,11 điểm ngày 24/12, dưới mốc 1.600 điểm, nên danh mục hạ từ 25% về 20% cổ phiếu trong phiên hôm nay, bán POW; Phố Wall tăng 0,71% và Brent đứng ở 90,80 USD chưa đủ để đổi lệnh, và thẻ chu kỳ chỉ ở bậc "Bán tháo, chờ xác nhận". Bằng chứng ở kênh tỷ giá và tiền đồng cho thấy nguyên nhân không nằm ở ngân hàng: Ngân hàng Nhà nước bơm 16.015 tỷ qua thị trường mở phiên 24/12, qua đêm phiên 23/12 chỉ 2,00%, tỷ giá trung tâm giảm 6 đồng, giá bán đô la Vietcombank xuống 26.230 đồng. Thanh khoản hệ thống dồi dào mà chỉ số vẫn mất 2,15%, tức người bán là nhà đầu tư cần tiền mặt: vay ký quỹ phải trả theo lãi suất cho vay, không theo lãi suất qua đêm, và kỳ hai tuần liên ngân hàng 8,75% cho thấy tiền qua năm mới vẫn đắt; như người thuê nhà được vay tạm vài ngày lãi thấp, còn khoản vay qua Tết vẫn phải trả giá cao. Tác động vòng hai: giá xăng tăng 561 đồng/lít từ 15:00 ngày 24/12 sẽ cộng vào CPI tháng 12, làm dư địa giảm lãi suất cho vay đầu năm hẹp hơn; còn PCE lõi Mỹ 3,4% giữ chênh lệch lãi suất đô la và tiền đồng bất lợi. Điều thị trường chưa thấy: khối ngoại mua ròng 167,69 tỷ trong phiên giảm mạnh nhất 20 phiên, đi cùng tỷ giá dịu, nghĩa là áp lực rút vốn ngoại chưa phải lý do; nếu khối ngoại tiếp tục mua FPT, HPG, VNM trong tuần tới, đó là bằng chứng phiên 24/12 là bán tháo nội địa. Hàm ý hành động: doanh nghiệp xuất khẩu chưa cần vội bán đô la kỳ hạn khi giá bán Vietcombank còn 26.230; doanh nghiệp vay vốn nên chốt hạn mức đầu năm trước khi giá xăng vào CPI. Mốc: lãi suất liên ngân hàng một tháng về dưới 8% trước 31/12; giá bán đô la Vietcombank trên 26.300 đồng là tỷ giá căng trở lại (ngưỡng TVN).
+Kết luận quan trọng nhất, nhắc lại đầy đủ: VN-Index đã đóng cửa 1.571,11 điểm ngày 24/12, dưới mốc 1.600 điểm, nên danh mục hạ tỷ trọng trong phiên hôm nay, bán POW; Phố Wall tăng 0,71% và Brent đứng ở 90,80 USD chưa đủ để đổi lệnh, và thẻ chu kỳ chỉ ở bậc "Bán tháo, chờ xác nhận". Bằng chứng ở kênh tỷ giá và tiền đồng cho thấy nguyên nhân không nằm ở ngân hàng: Ngân hàng Nhà nước bơm 16.015 tỷ qua thị trường mở phiên 24/12, qua đêm phiên 23/12 chỉ 2,00%, tỷ giá trung tâm giảm 6 đồng, giá bán đô la Vietcombank xuống 26.230 đồng. Thanh khoản hệ thống dồi dào mà chỉ số vẫn mất 2,15%, tức người bán là nhà đầu tư cần tiền mặt: vay ký quỹ phải trả theo lãi suất cho vay, không theo lãi suất qua đêm, và kỳ hai tuần liên ngân hàng 8,75% cho thấy tiền qua năm mới vẫn đắt; như người thuê nhà được vay tạm vài ngày lãi thấp, còn khoản vay qua Tết vẫn phải trả giá cao. Tác động vòng hai: giá xăng tăng 561 đồng/lít từ 15:00 ngày 24/12 sẽ cộng vào CPI tháng 12, làm dư địa giảm lãi suất cho vay đầu năm hẹp hơn; còn PCE lõi Mỹ 3,4% giữ chênh lệch lãi suất đô la và tiền đồng bất lợi. Điều thị trường chưa thấy: khối ngoại mua ròng 167,69 tỷ trong phiên giảm mạnh nhất 20 phiên, đi cùng tỷ giá dịu, nghĩa là áp lực rút vốn ngoại chưa phải lý do; nếu khối ngoại tiếp tục mua FPT, HPG, VNM trong tuần tới, đó là bằng chứng phiên 24/12 là bán tháo nội địa. Hàm ý hành động: doanh nghiệp xuất khẩu chưa cần vội bán đô la kỳ hạn khi giá bán Vietcombank còn 26.230; doanh nghiệp vay vốn nên chốt hạn mức đầu năm trước khi giá xăng vào CPI. Mốc: lãi suất liên ngân hàng một tháng về dưới 8% trước 31/12; giá bán đô la Vietcombank trên 26.300 đồng là tỷ giá căng trở lại (ngưỡng TVN).
 Hàng hóa và địa chính trị tới ngành và mã
 Hưởng lợi theo tin trong 24 giờ: công nghệ và chứng khoán theo tâm lý Phố Wall; FPT được khối ngoại mua ròng 43,9 tỷ phiên 24/12, phiên thứ sáu liên tiếp, cộng dồn 428,8 tỷ từ 17/12, dù giá giảm 3,91% về 45.500 đồng. Hàng không: VJC +2,1% lên 139.500 đồng phiên 24/12, đỡ VN-Index 0,46 điểm, tăng 4,10% trong năm phiên. Thép: HPG được khối ngoại mua ròng 60,5 tỷ, mạnh nhất HOSE, tài nguyên cơ bản 11/21 mã đóng cửa trên giá bình quân, khá hơn toàn sàn. Vận tải dầu khí: các vụ tấn công lan tới vùng neo đậu ngoài khơi Oman thường đẩy cước thuê tàu dầu lên trước giá dầu. Tiêu dùng có khối ngoại mua: MSN mua ròng phiên thứ tư liên tiếp, cộng dồn 70,5 tỷ; VNM phiên thứ năm, cộng dồn 159,2 tỷ.
 Chịu áp lực trước hết là dầu khí: ngành giảm 3,85% phiên 24/12 nếu tính bình quân bốn mã (−4,69% nếu tính theo giá trị khớp lệnh), GAS −5,16%, BSR −5,57%, trong khi Brent đêm qua chỉ +0,17%; giá dầu đứng yên không đủ đỡ nhóm này. Bất động sản và Vingroup: VIC −1,75%, VHM −3,29%, lấy đi khoảng 9,6 điểm của VN-Index; DIG, DXG giảm sàn. Chứng khoán: SSI −4,49% với giá trị lớn nhất sàn 571 tỷ; nhóm này nhạy với dư nợ ký quỹ, ở mức kỷ lục trên 457.500 tỷ cuối quý III theo FiinTrade (Người Quan Sát). Ngân hàng: chiếm 26,6% giá trị khớp lệnh nhưng giá bình quân ngành −1,69%; TCB, HDB bị khối ngoại bán ròng phiên thứ bảy liên tiếp. Công nghệ, điện tử: rủi ro mới từ việc ông Trump nói sẽ ký luật chip và Trung Quốc dọa đáp trả bằng biện pháp chưa nêu, nhiều khả năng liên quan đất hiếm.
@@ -333,10 +333,10 @@ GEX
 16.500
 −13,16%
 Giá đóng cửa 24/12 so với phiên 17/12, mã có giá trị giao dịch bình quân 5 phiên từ 170 tỷ đồng. Nguồn: HOSE qua FireAnt (TVN tính).
-Kết luận: phiên 24/12 xấu cho người đang giữ cổ phiếu vì mốc 1.600 điểm bị thủng bằng một phiên thanh khoản tăng mạnh; hạ về 20% trong phiên hôm nay, chưa bắt đáy, kết luận chỉ đổi khi VN-Index đóng cửa lại trên 1.600 điểm hai phiên liền. Chuyện gì xảy ra: khớp lệnh tăng 55,8% nhưng chỉ 23,1% giá trị nằm ở mã đóng cửa trên giá bình quân, tức phần lớn tiền giao dịch là người bán chấp nhận hạ giá để có tiền mặt. Vì sao vào lúc này: cuối năm là lúc nhà đầu tư dùng ký quỹ phải cân lại tài khoản, quỹ chốt giá trị tài sản ròng, trong khi thị trường quốc tế nghỉ lễ và 299 mã ngừng giao dịch làm thanh khoản mỏng; giống phiên chợ cuối năm người bán cần tiền nên xả rẻ. Điều thị trường dễ hiểu sai: đọc RSI 24,3 và khối ngoại mua ròng 167,69 tỷ thành tín hiệu đáy. Thẻ chu kỳ chỉ xếp phiên này ở bậc "Bán tháo, chờ xác nhận", và lịch sử 26 đợt cho kết quả như tung đồng xu. Phiên hôm nay cần xem: VN-Index có giữ 1.540 điểm không; tỷ lệ mã trên giá bình quân có trở lại trên 50% không; khớp lệnh có ở dưới 8.730 tỷ trong một phiên hồi hay không, vì hồi mà thiếu tiền thì chưa phải đáy.
+Kết luận: phiên 24/12 xấu cho người đang giữ cổ phiếu vì mốc 1.600 điểm bị thủng bằng một phiên thanh khoản tăng mạnh; mốc VN-Index cần theo dõi là 1.600 điểm. Chuyện gì xảy ra: khớp lệnh tăng 55,8% nhưng chỉ 23,1% giá trị nằm ở mã đóng cửa trên giá bình quân, tức phần lớn tiền giao dịch là người bán chấp nhận hạ giá để có tiền mặt. Vì sao vào lúc này: cuối năm là lúc nhà đầu tư dùng ký quỹ phải cân lại tài khoản, quỹ chốt giá trị tài sản ròng, trong khi thị trường quốc tế nghỉ lễ và 299 mã ngừng giao dịch làm thanh khoản mỏng; giống phiên chợ cuối năm người bán cần tiền nên xả rẻ. Điều thị trường dễ hiểu sai: đọc RSI 24,3 và khối ngoại mua ròng 167,69 tỷ thành tín hiệu đáy. Thẻ chu kỳ chỉ xếp phiên này ở bậc "Bán tháo, chờ xác nhận", và lịch sử 26 đợt cho kết quả như tung đồng xu. Phiên hôm nay cần xem: VN-Index có giữ 1.540 điểm không; tỷ lệ mã trên giá bình quân có trở lại trên 50% không; khớp lệnh có ở dưới 8.730 tỷ trong một phiên hồi hay không, vì hồi mà thiếu tiền thì chưa phải đáy.
 Giá khớp so với giá bình quân
 phiên 24/12
-Kết luận: số mã giảm nhẹ nhưng tiền lớn bị bán đè, xấu cho cổ phiếu vốn hóa lớn; hạ về 20% trong phiên hôm nay, không giải ngân thêm, kết luận đổi khi tỷ lệ theo giá trị trở lại trên 40%. 153/369 mã HOSE (41,5%) đóng cửa trên giá bình quân phiên 24/12, 198 mã dưới, 18 mã bằng. So với phiên sáng 24/12, tỷ lệ mã đóng cửa trên giá bình quân là 41,5% so với 31,4%, tốt hơn 10,1 điểm %, tính theo giá trị 23,1% so với 20,5%: phiên chiều có lực đỡ ở mã nhỏ, còn mã lớn vẫn bị bán tới cuối phiên. So với phiên 23/12, tỷ lệ này là 41,5% so với 45,4%, xấu hơn 4,0 điểm %, nhưng theo giá trị là 23,1% so với 42,4%: độ rộng thực của dòng tiền suy yếu mạnh hơn nhiều so với con số đếm mã. Theo nhóm vốn hóa, VN30 chỉ 8/30 mã trên giá bình quân (27%), VNMidcap 18/70 (26%), VNSmallcap 86/192 (45%), ngoài chỉ số 41/77 (53%): trụ và nhóm vừa kéo tỷ lệ chung xuống, nhóm nhỏ giữ nhịp. Thẻ Đáy, hồi phục hay đỉnh ở bậc "Bán tháo, chờ xác nhận" từ 17/12 (1.649 điểm), hai dấu hiệu đang bật là tiền lớn bán đè và trụ bị bán đè; từ 2018 có 26 đợt như vậy, sau 20 phiên VN-Index cao hơn ở 15 đợt (58%), bình quân −0,6%, trong khi phiên bất kỳ là 58% và +0,6%. Bản chốt phiên 24/12 gọi bậc này là đáy ngắn hạn xác nhận theo cách đặt tên cũ (điều chỉnh: theo thang hiện hành, đáy chỉ xác nhận khi VN-Index đóng cửa trên trung bình 20 phiên, hiện 1.648, cách 4,9%). Đọc cùng hàm ý chi phí vốn: chưa bắt đáy, lập sẵn danh sách mua từ các mã khối ngoại đang gom và giữ tiền.
+Kết luận: số mã giảm nhẹ nhưng tiền lớn bị bán đè, xấu cho cổ phiếu vốn hóa lớn; hạ tỷ trọng trong phiên hôm nay, không giải ngân thêm, kết luận đổi khi tỷ lệ theo giá trị trở lại trên 40%. 153/369 mã HOSE (41,5%) đóng cửa trên giá bình quân phiên 24/12, 198 mã dưới, 18 mã bằng. So với phiên sáng 24/12, tỷ lệ mã đóng cửa trên giá bình quân là 41,5% so với 31,4%, tốt hơn 10,1 điểm %, tính theo giá trị 23,1% so với 20,5%: phiên chiều có lực đỡ ở mã nhỏ, còn mã lớn vẫn bị bán tới cuối phiên. So với phiên 23/12, tỷ lệ này là 41,5% so với 45,4%, xấu hơn 4,0 điểm %, nhưng theo giá trị là 23,1% so với 42,4%: độ rộng thực của dòng tiền suy yếu mạnh hơn nhiều so với con số đếm mã. Theo nhóm vốn hóa, VN30 chỉ 8/30 mã trên giá bình quân (27%), VNMidcap 18/70 (26%), VNSmallcap 86/192 (45%), ngoài chỉ số 41/77 (53%): trụ và nhóm vừa kéo tỷ lệ chung xuống, nhóm nhỏ giữ nhịp. Thẻ Đáy, hồi phục hay đỉnh ở bậc "Bán tháo, chờ xác nhận" từ 17/12 (1.649 điểm), hai dấu hiệu đang bật là tiền lớn bán đè và trụ bị bán đè; từ 2018 có 26 đợt như vậy, sau 20 phiên VN-Index cao hơn ở 15 đợt (58%), bình quân −0,6%, trong khi phiên bất kỳ là 58% và +0,6%. Bản chốt phiên 24/12 gọi bậc này là đáy ngắn hạn xác nhận theo cách đặt tên cũ (điều chỉnh: theo thang hiện hành, đáy chỉ xác nhận khi VN-Index đóng cửa trên trung bình 20 phiên, hiện 1.648, cách 4,9%). Đọc cùng hàm ý chi phí vốn: chưa bắt đáy, lập sẵn danh sách mua từ các mã khối ngoại đang gom và giữ tiền.
 Chính sách quản lý thị trường trong nước
 định danh điện tử tài khoản chứng khoán theo VNeID, còn 6 ngày
 Nghị định 320/2026/NĐ-CP sửa Nghị định 69/2024/NĐ-CP, hiệu lực 28/09/2026: mười một loại tài khoản, trong đó có tài khoản chứng khoán mở trước 28/09, phải liên kết, xác thực với VNeID chậm nhất trước 31/12/2026; yêu cầu VNeID mức 2 và SIM chính chủ. Tài khoản ngân hàng có hạn tới 30/06/2027. Còn 6 ngày; trong 24 giờ không có văn bản gia hạn hay hướng dẫn mới của Ủy ban Chứng khoán. Hôm nay là ngày cuối 299 mã chuyển từ HNX ngừng giao dịch; từ 28/12 các mã lên HOSE với biên độ ±7%, phiên đầu chỉ khớp lệnh lô chẵn (Quyết định 122/QĐ-SGDCKVN ngày 22/12/2026).
@@ -438,7 +438,7 @@ Ngay lập tức
 công nghệ, chứng khoán
 không rõ
 Nguồn gốc của mục này: Bộ Thương mại Mỹ, CME FedWatch, AP, UKMTO, Tân Hoa xã, Dow Jones và CNBC qua GlobalOilShock, Bộ Thương mại và Bộ Ngoại giao Trung Quốc, NBC News, Jiji, FXLeaders; số liệu trong nước đối chiếu Ngân hàng Nhà nước, Bộ Công Thương, HOSE qua FireAnt.
-Kết luận: kênh chênh lệch lãi suất gánh phần lớn tác động quốc tế (Fed 85% tăng tháng 1, lợi suất 10 năm Mỹ 5,02%), kênh giá dầu đứng thứ hai; không kênh nào giải thích được cú giảm 2,15% của VN-Index, nên giữ lệnh hạ về 20% chứ không chờ tin quốc tế cứu giá. Châu Á tăng, Phố Wall tăng, khối ngoại mua ròng, tỷ giá dịu: bốn tín hiệu bên ngoài cùng tốt trong ngày Việt Nam giảm mạnh nhất 20 phiên. Chỗ thị trường có thể đang định giá sai: dầu khí bị bán 3,85% như thể rủi ro dầu đã qua, trong khi tàu bị tấn công đã lan tới vùng neo ngoài Hormuz; ngược lại, nhóm công nghệ vẫn được khối ngoại mua như thể luật chip chỉ là tin tốt. Mốc: biên bản Fed 02:00 ngày 31/12; Brent trên 93 USD hay dưới 88 USD; ngày ông Trump ký S.6088 và phản ứng của Bộ Thương mại Trung Quốc.
+Kết luận: kênh chênh lệch lãi suất gánh phần lớn tác động quốc tế (Fed 85% tăng tháng 1, lợi suất 10 năm Mỹ 5,02%), kênh giá dầu đứng thứ hai; không kênh nào giải thích được cú giảm 2,15% của VN-Index, nên giữ lệnh hạ tỷ trọng chứ không chờ tin quốc tế cứu giá. Châu Á tăng, Phố Wall tăng, khối ngoại mua ròng, tỷ giá dịu: bốn tín hiệu bên ngoài cùng tốt trong ngày Việt Nam giảm mạnh nhất 20 phiên. Chỗ thị trường có thể đang định giá sai: dầu khí bị bán 3,85% như thể rủi ro dầu đã qua, trong khi tàu bị tấn công đã lan tới vùng neo ngoài Hormuz; ngược lại, nhóm công nghệ vẫn được khối ngoại mua như thể luật chip chỉ là tin tốt. Mốc: biên bản Fed 02:00 ngày 31/12; Brent trên 93 USD hay dưới 88 USD; ngày ông Trump ký S.6088 và phản ứng của Bộ Thương mại Trung Quốc.
 Ba kịch bản phiên hôm nay
 phiên Thứ Sáu 25/12/2026
 Cơ sở
@@ -446,11 +446,11 @@ Cơ sở
 Hồi kỹ thuật hoặc giằng co khi RSI 24,3 đã quá bán, Phố Wall tăng 0,71% và khối ngoại còn mua; Mỹ, châu Âu nghỉ Giáng sinh, 299 mã vẫn ngừng giao dịch nên thanh khoản thấp hơn phiên 24/12. Thép, công nghệ, tiêu dùng có khối ngoại giữ nhịp; Vingroup, dầu khí, chứng khoán còn yếu.
 Tích cực
 trên 1.600 điểm, vùng 1.600 - 1.620
-Lực bắt đáy quay lại ngân hàng và Vingroup, VN-Index đóng cửa lại trên 1.600 điểm kèm khớp lệnh HOSE trên 8.730 tỷ; cần thêm một phiên trên 1.600 mới nâng lên 25%.
+Lực bắt đáy quay lại ngân hàng và Vingroup, VN-Index đóng cửa lại trên 1.600 điểm kèm khớp lệnh HOSE trên 8.730 tỷ; mốc VN-Index cần theo dõi là 1.600 điểm.
 Tiêu cực
 dưới 1.540 điểm, vùng 1.500 - 1.540
 Bán giải chấp ký quỹ cuối năm lan rộng, VN-Index đóng cửa dưới 1.540 điểm, nhiều khả năng kèm dưới 35% mã trên giá bình quân; chứng khoán, bất động sản, ngân hàng dẫn đầu chiều giảm.
-Kết luận: hạ tỷ trọng cổ phiếu từ 25% về 20% trong phiên hôm nay bằng lệnh bán POW, giữ FPT và phần thăm dò VNM với mốc cắt lỗ đã đặt, không mở lệnh mua mới. Mốc 1.600 điểm đã bị thủng bằng giá đóng cửa 1.571,11 nên luật hạ tỷ trọng đặt từ 21/12 được thực hiện đúng như đã báo; POW đóng cửa 12.000 đồng, dưới vùng giá vốn 12.400 - 12.700, là mã yếu nhất danh mục. Nếu thị trường mở cửa tăng theo Phố Wall, đó là cơ hội bán POW ở giá tốt hơn, không phải lý do hoãn lệnh. Bộ mốc giữ nguyên: lên 25% khi VN-Index đóng cửa trên 1.600 điểm hai phiên liền, về 15% nếu đóng cửa dưới 1.540 điểm. Thẻ chu kỳ ở bậc "Bán tháo, chờ xác nhận", 15/26 đợt từ 2018 cao hơn sau 20 phiên, nên phần 20% còn lại chỉ giữ ở mã đang có khối ngoại mua và còn trên giá vốn hoặc sát giá vốn.
+Kết luận: hạ tỷ trọng trong phiên hôm nay bằng lệnh bán POW, giữ FPT và phần thăm dò VNM với mốc cắt lỗ đã đặt, không mở lệnh mua mới. Mốc 1.600 điểm đã bị thủng bằng giá đóng cửa 1.571,11 nên luật hạ tỷ trọng đặt từ 21/12 được thực hiện đúng như đã báo; POW đóng cửa 12.000 đồng, dưới vùng giá vốn 12.400 - 12.700, là mã yếu nhất danh mục. Nếu thị trường mở cửa tăng theo Phố Wall, đó là cơ hội bán POW ở giá tốt hơn, không phải lý do hoãn lệnh. Bộ mốc giữ nguyên: VN-Index 1.600 điểm và 1.540 điểm. Thẻ chu kỳ ở bậc "Bán tháo, chờ xác nhận", 15/26 đợt từ 2018 cao hơn sau 20 phiên, nên phần 20% còn lại chỉ giữ ở mã đang có khối ngoại mua và còn trên giá vốn hoặc sát giá vốn.
 Chiến lược
 Bảng điểm vĩ mô
 thang từ -2 tới +2 mỗi trục
@@ -465,7 +465,7 @@ Trung Quốc xác nhận đình chiến tới 10/07/2027 nhưng ông Trump nói 
 Nội tại thị trường Việt Nam
 VN-Index 1.571,11, thủng 1.600; chỉ 23,1% giá trị khớp ở mã trên giá bình quân; thẻ chu kỳ bán tháo, chờ xác nhận.
 Trên thang từ âm 10 tới cộng 10; Phòng thủ: tăng 1 điểm so với âm 6 của bản chốt phiên 24/12 vì Ngân hàng Nhà nước bơm 16.015 tỷ và khối ngoại mua ròng đưa trục tỷ giá, dòng vốn lên 0; trục thương mại về 0 khi ông Trump nói sẽ ký luật chip.
-Kết luận: tổng điểm âm 5, vẫn thận trọng; hạ về 20% như đã báo, không nâng. Điểm tăng 1 so với bản chốt phiên 24/12 vì thanh khoản tiền đồng được bơm 16.015 tỷ và khối ngoại mua ròng, nhưng trục thương mại giảm từ cộng 1 của bản sáng 24/12 về 0 khi rủi ro chip, đất hiếm quay lại. Trục quyết định là nội tại thị trường ở âm 2: một phiên khớp lệnh trên 8.730 tỷ với trên 50% mã và trên 40% giá trị khớp ở mã trên giá bình quân đưa trục này lên âm 1; lợi suất 10 năm Mỹ dưới 5% thì trục tiền tệ toàn cầu lên âm 1.
+Kết luận: tổng điểm âm 5, vẫn thận trọng; hạ tỷ trọng như đã báo, không nâng. Điểm tăng 1 so với bản chốt phiên 24/12 vì thanh khoản tiền đồng được bơm 16.015 tỷ và khối ngoại mua ròng, nhưng trục thương mại giảm từ cộng 1 của bản sáng 24/12 về 0 khi rủi ro chip, đất hiếm quay lại. Trục quyết định là nội tại thị trường ở âm 2: một phiên khớp lệnh trên 8.730 tỷ với trên 50% mã và trên 40% giá trị khớp ở mã trên giá bình quân đưa trục này lên âm 1; lợi suất 10 năm Mỹ dưới 5% thì trục tiền tệ toàn cầu lên âm 1.
 Khuyến nghị cổ phiếu và hành động
 Mã
 Hành động
@@ -481,7 +481,7 @@ bán trong phiên 25/12, VN-Index đã đóng cửa dưới mốc 1.600 (đóng 
 không áp dụng
 không áp dụng
 trong phiên 25/12
-Bán để hạ tỷ trọng về 20% như đã báo ở bản chốt phiên 24/12: POW giảm 4,38% về 12.000 đồng, dưới vùng giá vốn tham khảo 12.400-12.700, khối ngoại bán ròng phiên thứ ba liên tiếp, cộng dồn 8,2 tỷ từ 22/12. Phố Wall tăng đêm qua chỉ là cơ hội bán ở giá tốt hơn.
+Bán để hạ tỷ trọng như đã báo ở bản chốt phiên 24/12: POW giảm 4,38% về 12.000 đồng, dưới vùng giá vốn tham khảo 12.400-12.700, khối ngoại bán ròng phiên thứ ba liên tiếp, cộng dồn 8,2 tỷ từ 22/12. Phố Wall tăng đêm qua chỉ là cơ hội bán ở giá tốt hơn.
 Giá hồi mạnh ngay phiên 25/12 làm bán thấp hơn lúc đỉnh nhịp hồi; xét mua lại khi POW đóng cửa trên 12.700 đồng và VN-Index trên 1.600 điểm.
 FPT
 Nắm giữ
@@ -571,16 +571,16 @@ Thôi quan điểm khi VPB đóng cửa trên 21.000 đồng.
 9%
 22%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
-Khuyến nghị có hiệu lực cho phiên hôm nay 25/12/2026; giá đóng cửa phiên 24/12 làm mốc. Danh mục hạ từ 25% về 20% cổ phiếu trong phiên hôm nay bằng lệnh bán POW; tuần 21-25/12 đã dùng một lệnh Mua mới (VNM, thăm dò 1/3), không mở lệnh mới.
+Khuyến nghị có hiệu lực cho phiên hôm nay 25/12/2026; giá đóng cửa phiên 24/12 làm mốc. Danh mục hạ tỷ trọng trong phiên hôm nay bằng lệnh bán POW; tuần 21-25/12 đã dùng một lệnh Mua mới (VNM, thăm dò 1/3), không mở lệnh mới.
 Nhà đầu tư cá nhân.
-Hạ tỷ trọng về 20% trong phiên hôm nay, ưu tiên bán mã đang dưới giá vốn; nếu dùng ký quỹ, giảm tỷ lệ vay trước kỳ nghỉ Tết Dương lịch 01/01; liên kết tài khoản chứng khoán với VNeID trước 31/12.
+Hạ tỷ trọng trong phiên hôm nay, ưu tiên bán mã đang dưới giá vốn; nếu dùng ký quỹ, giảm tỷ lệ vay trước kỳ nghỉ Tết Dương lịch 01/01; liên kết tài khoản chứng khoán với VNeID trước 31/12.
 Doanh nghiệp vận tải, hàng không, nhựa.
 Cập nhật giá nhiên liệu kỳ 24/12 (E5RON92 17.903 đồng/lít, diesel 22.357 đồng/lít) vào kế hoạch quý I/2027; xin báo giá cước và bảo hiểm tàu dầu mới khi các vụ tấn công đã lan tới vùng neo ngoài khơi Oman.
 Doanh nghiệp điện tử, linh kiện nhập đầu vào từ Trung Quốc.
 Rà danh mục linh kiện có đất hiếm, nam châm, gali, germani; tăng tồn kho an toàn cho quý I/2027 trước khi luật chip S.6088 được ký và Trung Quốc công bố biện pháp đáp trả; gửi góp ý hồ sơ Mục 301 trước 05/01/2027.
 TVN & Partners.
 Gửi khách hàng ghi chú về luật hạ tỷ trọng đã thực hiện, cách đọc thẻ chu kỳ (bán tháo chưa phải đáy) và quy định phiên đầu của 299 mã trên HOSE ngày 28/12.
-Nhắc lại ngắn: thủng 1.600 chưa phải đáy; hạ về 20% hôm nay, bán POW; lên 25% khi trên 1.600 điểm hai phiên liền, về 15% nếu dưới 1.540 điểm.
+Nhắc lại ngắn: thủng 1.600 chưa phải đáy; hạ tỷ trọng hôm nay, bán POW; hai mốc VN-Index cần theo dõi là 1.600 điểm và 1.540 điểm.
 Tổng hợp
 Lịch theo dõi
 giờ Việt Nam
@@ -732,7 +732,7 @@ chốt 06/01; đăng ký mua 13/01 - 22/02/2027
 26%
 Kế thừa lịch của bản chốt phiên 24/12, bỏ các mã đã qua ngày không hưởng quyền. Ngoài bảng: HTC 3% ngày 30/12 và NTH 10% (1.000 đồng/cp) ngày 04/01/2027, cả hai chuyển từ HNX; MSB hết hạn chuyển nhượng quyền mua (100:25, giá 10.000 đồng/cp) ngày 29/12, hạn đăng ký và nộp tiền 05/01/2027; SHB có hơn 434,3 triệu cổ phiếu phát hành thêm giao dịch từ 30/12. Trên UPCoM có 7 mã đã tra được: VGT 5%, CMD 16%, DVN 10%, SIV 10% ngày 25/12; PAT 60% ngày 30/12; SBH 10% ngày 31/12; DPH 20% ngày 07/01/2027. Ngày 06/01 và 08/01/2027 chưa tìm thấy sự kiện; bài tổng hợp lịch tuần 28/12 chưa đăng tại giờ phát hành. Trong bảng khuyến nghị, không mã nào có ngày không hưởng quyền trong mười phiên tới; NLG trả cổ tức 250 đồng/cp ngày 30/12; VNM họp cổ đông bất thường 21/01/2027. Giá tham chiếu điều chỉnh vào ngày không hưởng quyền: SAB ngày 28/12, NTP ngày 29/12 giảm về tham chiếu không phải do bán tháo.
 Nguồn: Bnews, Vietstock, CafeF, Tin nhanh chứng khoán, VnEconomy, Doanh Nhân theo từng công bố (12-25/12/2026); ngày không hưởng quyền của NTP, KSV, BCM, DSH, IDC, VSC tính là phiên liền trước ngày chốt; lịch theo ngày của cotuc.vn không đọc được trong lượt này (trang chặn truy cập tự động); cần đối chiếu công bố của HOSE, VSDC trước khi giao dịch.
-VN-Index đóng cửa so với 1.540 điểm (về 15%) và 1.600 điểm (lên 25%, cần hai phiên liền); tỷ lệ mã trên giá bình quân trên 50% hay dưới 35%.
+VN-Index đóng cửa so với 1.540 điểm và 1.600 điểm; tỷ lệ mã trên giá bình quân trên 50% hay dưới 35%.
 Khớp lệnh HOSE trong phiên hồi: dưới 8.730 tỷ là hồi thiếu tiền; khối ngoại có mua tiếp FPT, HPG, VNM không.
 Tỷ giá trung tâm lúc 08:30 và giá bán đô la Vietcombank so với 26.300 đồng.
 CPI lõi Tokyo sáng nay so với dự báo 3,2%; yên so với 158 - 162 mỗi USD.

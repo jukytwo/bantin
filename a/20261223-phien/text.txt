@@ -1,7 +1,7 @@
 CHỐT PHIÊN VÀ CHÍNH SÁCH
 Thứ Tư 23/12/2026
 6.692 tỷ, thấp nhất kể từ 10/4/2025: VN-Index giữ được 1.600 nhờ trụ cuối phiên, còn tiền thì đã lùi
-Kết luận: VN-Index đóng cửa 1.605,59 điểm, trên mốc 1.600 chỉ 5,59 điểm, trong khi khớp lệnh HOSE 6.692 tỷ thấp nhất kể từ 10/4/2025: mốc hạ chưa chạm nhưng lực mua gần cạn. Giữ 25% cổ phiếu; lên 30% khi VN-Index đóng cửa trên 1.640 điểm hai phiên liền kèm khớp lệnh trên bình quân 20 phiên, về 20% nếu đóng cửa dưới 1.600 điểm.
+Kết luận: VN-Index đóng cửa 1.605,59 điểm, trên mốc 1.600 chỉ 5,59 điểm, trong khi khớp lệnh HOSE 6.692 tỷ thấp nhất kể từ 10/4/2025: mốc hạ chưa chạm nhưng lực mua gần cạn. Hai mốc VN-Index cần theo dõi: 1.640 điểm và 1.600 điểm.
 VN-Index 23/12
 1.605,59
 −0,86%, đáy 1.598,58
@@ -27,7 +27,7 @@ Khớp lệnh HOSE 6.692 tỷ, 0,75 lần bình quân 20 phiên.
 Thanh khoản ngắn hạn dịu đi
 Qua đêm 2,60% phiên 22/12, hoán đổi 1 tỷ USD bơm 24.434 tỷ.
 Tóm tắt
-Kết luận: VN-Index đóng cửa 1.605,59 điểm, giảm 14 điểm (−0,86%), sau khi chạm 1.598,58 điểm khoảng tám phút trước giờ khớp lệnh định giá đóng cửa; mốc về 20% là đóng cửa dưới 1.600 điểm chưa bị chạm, nên chúng tôi giữ 25% cổ phiếu, không mua thêm và chờ phiên 24/12. Điều đáng lo không nằm ở điểm số mà ở tiền: khớp lệnh HOSE chỉ 6.692 tỷ đồng, thấp nhất kể từ 10/4/2025.
+Kết luận: VN-Index đóng cửa 1.605,59 điểm, giảm 14 điểm (−0,86%), sau khi chạm 1.598,58 điểm khoảng tám phút trước giờ khớp lệnh định giá đóng cửa; mốc hạ tỷ trọng là đóng cửa dưới 1.600 điểm chưa bị chạm, nên chúng tôi giữ nguyên tỷ trọng, không mua thêm và chờ phiên 24/12. Điều đáng lo không nằm ở điểm số mà ở tiền: khớp lệnh HOSE chỉ 6.692 tỷ đồng, thấp nhất kể từ 10/4/2025.
 Điểm chính của phiên
 Thanh khoản
 6.692 tỷ
@@ -160,10 +160,10 @@ Tự doanh ròng HOSE phiên 23/12
 chưa có số
 Ghi chú
 FireAnt và báo chí chưa công bố tại giờ phát hành
-Kết luận: phiên 23/12 xấu cho người đang giữ hàng ở chiều thanh khoản, chưa xấu ở chiều điểm số; giữ 25%, không mua thêm, kết luận đổi khi VN-Index đóng cửa dưới 1.600 điểm (hạ về 20%) hoặc trên 1.640 điểm hai phiên liền kèm khớp lệnh trên bình quân 20 phiên. Khớp lệnh HOSE 6.692 tỷ, thấp nhất kể từ 10/4/2025, giống một phiên chợ mà người bán vẫn bày hàng nhưng người mua ở nhà: giá không sập vì ít ai bán tháo, nhưng cũng không lên vì không ai trả giá cao hơn. Tiền rút khỏi Vingroup, dầu khí, chứng khoán và ngân hàng quốc doanh (VIC, VHM, BID, BSR, VCB cùng lấy đi 10,52 điểm); tiền còn ở lại vài mã tiêu dùng và mã có khối ngoại mua (VPL, SAB, VRE, GAS, MBB). Phiên này bác bỏ phần lớn tín hiệu bắt đáy của phiên 22/12: tỷ lệ mã trên giá bình quân về 45,4% từ 66,1%, đúng nhịp thử đáy mà thẻ chu kỳ đã cảnh báo; điều thị trường dễ hiểu sai là coi việc giữ được 1.600 điểm là đáy vững, trong khi mốc được giữ nhờ trụ cuối phiên. Phiên 24/12 cần xem VN-Index có đóng cửa trên 1.600 điểm không, khớp lệnh có trở lại trên 7.500 tỷ không, và VN30 có giữ vùng 1.688-1.700 không.
+Kết luận: phiên 23/12 xấu cho người đang giữ hàng ở chiều thanh khoản, chưa xấu ở chiều điểm số; giữ nguyên tỷ trọng, không mua thêm, kết luận đổi khi VN-Index đóng cửa dưới 1.600 điểm hoặc trên 1.640 điểm hai phiên liền kèm khớp lệnh trên bình quân 20 phiên. Khớp lệnh HOSE 6.692 tỷ, thấp nhất kể từ 10/4/2025, giống một phiên chợ mà người bán vẫn bày hàng nhưng người mua ở nhà: giá không sập vì ít ai bán tháo, nhưng cũng không lên vì không ai trả giá cao hơn. Tiền rút khỏi Vingroup, dầu khí, chứng khoán và ngân hàng quốc doanh (VIC, VHM, BID, BSR, VCB cùng lấy đi 10,52 điểm); tiền còn ở lại vài mã tiêu dùng và mã có khối ngoại mua (VPL, SAB, VRE, GAS, MBB). Phiên này bác bỏ phần lớn tín hiệu bắt đáy của phiên 22/12: tỷ lệ mã trên giá bình quân về 45,4% từ 66,1%, đúng nhịp thử đáy mà thẻ chu kỳ đã cảnh báo; điều thị trường dễ hiểu sai là coi việc giữ được 1.600 điểm là đáy vững, trong khi mốc được giữ nhờ trụ cuối phiên. Phiên 24/12 cần xem VN-Index có đóng cửa trên 1.600 điểm không, khớp lệnh có trở lại trên 7.500 tỷ không, và VN30 có giữ vùng 1.688-1.700 không.
 Giá khớp so với giá bình quân
 phiên 23/12
-Kết luận: độ rộng mất gần một phần ba so với phiên 22/12, xấu cho người mua đuổi nhưng chưa phải bán tháo; giữ 25%, không giải ngân thêm, kết luận đổi nếu tỷ lệ mã trên giá bình quân về dưới 35%. So với phiên sáng 23/12, tỷ lệ mã đóng cửa trên giá bình quân là 45,4% so với 25,9%, tốt hơn 19,5 điểm %, tính theo giá trị 42,4% so với 19,8%: lực mua có quay lại trong phiên chiều, chủ yếu ở vài phút cuối. So với phiên 22/12, tỷ lệ này là 45,4% so với 66,1%, xấu hơn 20,7 điểm %, tính theo giá trị 42,4% so với 75,6%: độ rộng thực của dòng tiền suy yếu rõ, phiên bắt đáy hôm qua chưa có phiên xác nhận. Theo nhóm vốn hóa, VN30 có 13/30 mã trên giá bình quân (phiên 22/12 là 20/30), VNMidcap 25/70 (36%), VNSmallcap 90/192 (47%), ngoài chỉ số 41/80 (51%): nhóm vừa kéo tỷ lệ chung xuống mạnh nhất. Hàng tiêu dùng cá nhân cao nhất với 14/22 mã, công nghệ thông tin 5/8; dầu khí 0/4, bảo hiểm 0/4, hóa chất 5/24 thấp nhất. Thẻ chu kỳ vẫn ở bậc đáy ngắn hạn xác nhận: 39 phiên tương tự trong 9 đợt từ 10/2022, sau 20 phiên VN-Index bình quân +5,8%, 85% số phiên cao hơn, lần xấu nhất −8,1%; phiên 23/12 chính là nhịp thử đáy mà thẻ đã cảnh báo. Đọc cùng hàm ý tiền tệ, thanh khoản ngân hàng dịu nhưng giá vốn một tháng còn 8,60%, nên đáy theo độ rộng chưa có lực tiền đi kèm: chờ, không chia thêm lệnh mua.
+Kết luận: độ rộng mất gần một phần ba so với phiên 22/12, xấu cho người mua đuổi nhưng chưa phải bán tháo; giữ nguyên tỷ trọng, không giải ngân thêm, kết luận đổi nếu tỷ lệ mã trên giá bình quân về dưới 35%. So với phiên sáng 23/12, tỷ lệ mã đóng cửa trên giá bình quân là 45,4% so với 25,9%, tốt hơn 19,5 điểm %, tính theo giá trị 42,4% so với 19,8%: lực mua có quay lại trong phiên chiều, chủ yếu ở vài phút cuối. So với phiên 22/12, tỷ lệ này là 45,4% so với 66,1%, xấu hơn 20,7 điểm %, tính theo giá trị 42,4% so với 75,6%: độ rộng thực của dòng tiền suy yếu rõ, phiên bắt đáy hôm qua chưa có phiên xác nhận. Theo nhóm vốn hóa, VN30 có 13/30 mã trên giá bình quân (phiên 22/12 là 20/30), VNMidcap 25/70 (36%), VNSmallcap 90/192 (47%), ngoài chỉ số 41/80 (51%): nhóm vừa kéo tỷ lệ chung xuống mạnh nhất. Hàng tiêu dùng cá nhân cao nhất với 14/22 mã, công nghệ thông tin 5/8; dầu khí 0/4, bảo hiểm 0/4, hóa chất 5/24 thấp nhất. Thẻ chu kỳ vẫn ở bậc đáy ngắn hạn xác nhận: 39 phiên tương tự trong 9 đợt từ 10/2022, sau 20 phiên VN-Index bình quân +5,8%, 85% số phiên cao hơn, lần xấu nhất −8,1%; phiên 23/12 chính là nhịp thử đáy mà thẻ đã cảnh báo. Đọc cùng hàm ý tiền tệ, thanh khoản ngân hàng dịu nhưng giá vốn một tháng còn 8,60%, nên đáy theo độ rộng chưa có lực tiền đi kèm: chờ, không chia thêm lệnh mua.
 Dự báo phiên kế tiếp và khuyến nghị cổ phiếu
 phiên 24/12
 Cơ sở
@@ -175,8 +175,8 @@ PCE Mỹ tối 23/12 dịu hơn dự báo, lực mua quay lại ngân hàng tư 
 Tiêu cực
 dưới 1.600 điểm, vùng 1.580 - 1.600
 Trụ không được kéo lên lần nữa, khối ngoại bán tiếp ngân hàng; VN-Index đóng cửa dưới 1.600 điểm kèm dưới 35% mã trên giá bình quân.
-Mốc xác nhận: đóng cửa trên 1.640 điểm kèm khớp lệnh trên 8.970 tỷ là kịch bản Tích cực, giữ được thêm một phiên nữa thì nâng lên 30%; đóng cửa dưới 1.600 điểm là kịch bản Tiêu cực, khi đó hạ về 20% trong phiên kế tiếp; còn lại là Cơ sở, giữ 25%.
-Kết luận: giữ 25% cổ phiếu và không mua thêm trong phiên 24/12, kể cả phần 2/3 còn lại của VNM, vì thanh khoản 6.692 tỷ chưa đủ để xác nhận đáy. Giữ VNM, FPT, POW với mốc cắt lỗ đã đặt; HPG, MBB, TCB vẫn đứng ngoài. Bộ mốc giữ nguyên: lên 30% khi VN-Index đóng cửa trên 1.640 điểm hai phiên liền kèm khớp lệnh trên bình quân 20 phiên, về 20% nếu đóng cửa dưới 1.600 điểm; nếu chạm mốc hạ, ưu tiên bán bớt POW trước vì đang quanh giá vốn. Hai phiên 24-25/12 vắng 299 mã chuyển sàn và Mỹ nghỉ lễ, nên thanh khoản thấp là bình thường; đừng đọc một phiên tăng điểm với tiền mỏng thành tín hiệu mua.
+Mốc xác nhận: đóng cửa trên 1.640 điểm kèm khớp lệnh trên 8.970 tỷ là kịch bản Tích cực, giữ được thêm một phiên nữa thì nâng tỷ trọng; đóng cửa dưới 1.600 điểm là kịch bản Tiêu cực, khi đó hạ tỷ trọng trong phiên kế tiếp; còn lại là Cơ sở, giữ nguyên tỷ trọng.
+Kết luận: giữ nguyên tỷ trọng và không mua thêm trong phiên 24/12, kể cả phần 2/3 còn lại của VNM, vì thanh khoản 6.692 tỷ chưa đủ để xác nhận đáy. Giữ VNM, FPT, POW với mốc cắt lỗ đã đặt; HPG, MBB, TCB vẫn đứng ngoài. Bộ mốc giữ nguyên: VN-Index 1.640 điểm và 1.600 điểm. Hai phiên 24-25/12 vắng 299 mã chuyển sàn và Mỹ nghỉ lễ, nên thanh khoản thấp là bình thường; đừng đọc một phiên tăng điểm với tiền mỏng thành tín hiệu mua.
 Chiến lược
 Mã
 Hành động
@@ -209,7 +209,7 @@ giá vốn tham khảo 12.400-12.700, không mua thêm (đóng 12.550)
 11.900
 1-3 tháng
 Giảm 1,18% về 12.550 đồng, đang trong khoảng lỗ 1,2% tới lãi 1,2% so với giá vốn; đề xuất đưa điện khí vào cơ chế mua bán điện trực tiếp vẫn là luận điểm, chưa có văn bản mới.
-Nếu VN-Index đóng cửa dưới 1.600 điểm, POW là mã bán trước để hạ về 20%; đóng cửa dưới 11.900 đồng thì cắt.
+Nếu VN-Index đóng cửa dưới 1.600 điểm, POW là mã bán trước để hạ tỷ trọng; đóng cửa dưới 11.900 đồng thì cắt.
 HPG
 Đứng ngoài
 vùng chờ 19.300-19.700, giá dưới vùng (đóng 18.900), chưa mua
@@ -282,12 +282,12 @@ Thôi quan điểm khi MSN đóng cửa trên 68.800 đồng.
 8%
 21%
 Đây là quan điểm phân tích của TVN & Partners tại thời điểm phát hành, không phải lời mời mua bán, nhà đầu tư tự chịu trách nhiệm quyết định.
-Khuyến nghị có hiệu lực cho phiên kế tiếp 24/12/2026; giá đóng cửa phiên 23/12 làm mốc. Danh mục giữ 25% cổ phiếu; tuần này đã dùng một lệnh Mua mới (VNM, thăm dò 1/3).
-Nhà đầu tư cá nhân. Giữ tỷ trọng 25%, không mua đuổi khi thanh khoản dưới 7.000 tỷ; đặt sẵn mốc cắt lỗ, nếu VN-Index đóng cửa dưới 1.600 điểm thì hạ về 20% ngay phiên kế tiếp.
+Khuyến nghị có hiệu lực cho phiên kế tiếp 24/12/2026; giá đóng cửa phiên 23/12 làm mốc. Danh mục giữ nguyên tỷ trọng; tuần này đã dùng một lệnh Mua mới (VNM, thăm dò 1/3).
+Nhà đầu tư cá nhân. Mốc VN-Index cần theo dõi: 1.600 điểm.
 Doanh nghiệp vận tải, logistics, hàng không. Đưa vào kế hoạch quý I/2027 kịch bản giá xăng tăng khoảng 1.900 đồng/lít, dầu diesel khoảng 2.400 đồng/lít nếu thuế giá trị gia tăng 10% trở lại từ 01/01/2027.
 Doanh nghiệp niêm yết vừa chuyển sàn. Rà lại công bố thông tin theo quy chế HOSE trước phiên 28/12; phiên đầu biên độ ±7%, tham chiếu là giá đóng cửa 23/12.
 TVN & Partners. Gửi khách hàng ghi chú về phiên thanh khoản thấp nhất kể từ 10/4/2025, dự thảo thuế xăng dầu và hạn liên kết VNeID 31/12.
-Kết luận: phiên 23/12 giữ được mốc 1.600 điểm nhưng mất phần lớn độ rộng của phiên 22/12 và thanh khoản về thấp nhất kể từ 10/4/2025, đủ để giữ 25%, chưa đủ để mua thêm. Điều thay đổi kết luận theo hướng xấu là VN-Index đóng cửa dưới 1.600 điểm kèm dưới 35% mã trên giá bình quân; theo hướng tốt là đóng cửa trên 1.640 điểm hai phiên liền kèm khớp lệnh trên 8.970 tỷ.
+Kết luận: phiên 23/12 giữ được mốc 1.600 điểm nhưng mất phần lớn độ rộng của phiên 22/12 và thanh khoản về thấp nhất kể từ 10/4/2025, đủ để giữ nguyên tỷ trọng, chưa đủ để mua thêm. Điều thay đổi kết luận theo hướng xấu là VN-Index đóng cửa dưới 1.600 điểm kèm dưới 35% mã trên giá bình quân; theo hướng tốt là đóng cửa trên 1.640 điểm hai phiên liền kèm khớp lệnh trên 8.970 tỷ.
 Tổng hợp
 Lịch sự kiện doanh nghiệp mười phiên tới
 24/12/2026 – 06/01/2027
@@ -510,7 +510,7 @@ Vài quý
 mã lớn khối ngoại mua
 mã bị bán ròng liên tục
 Nguồn gốc: The Edge (Kuwait) dẫn CNBC, ICE Futures Europe; Reuters, AP, ABC News, CME FedWatch, FTSE Russell như bản sáng 23/12; số liệu trong nước đối chiếu HOSE qua FireAnt, Ngân hàng Nhà nước qua CafeF.
-Kết luận: kênh giá dầu và thuế nhiên liệu gánh phần lớn tác động trong 24 giờ, kênh lãi suất đứng chờ PCE tối nay; giữ 25%, không nâng tỷ trọng trước số liệu này. Brent giảm 2,69% trong phiên châu Á mà dầu khí HOSE vẫn mất 1,72%, không mã nào trên giá bình quân: thị trường đang bán nhóm này theo chiều dầu đi xuống, bỏ qua mức nền vẫn trên 90 USD. Chỗ thị trường chưa phản ánh: thuế giá trị gia tăng 10% với xăng dầu từ 01/01/2027 cộng khoảng 1.900 đồng/lít, trong khi hàng không, vận tải chưa bị bán tương xứng. Mốc: PCE lõi từ 3,4% năm trở lên là bất lợi cho tỷ giá; Brent về dưới 90 USD và lợi suất 10 năm dưới 5% là tín hiệu thuận.
+Kết luận: kênh giá dầu và thuế nhiên liệu gánh phần lớn tác động trong 24 giờ, kênh lãi suất đứng chờ PCE tối nay; giữ nguyên tỷ trọng, không nâng tỷ trọng trước số liệu này. Brent giảm 2,69% trong phiên châu Á mà dầu khí HOSE vẫn mất 1,72%, không mã nào trên giá bình quân: thị trường đang bán nhóm này theo chiều dầu đi xuống, bỏ qua mức nền vẫn trên 90 USD. Chỗ thị trường chưa phản ánh: thuế giá trị gia tăng 10% với xăng dầu từ 01/01/2027 cộng khoảng 1.900 đồng/lít, trong khi hàng không, vận tải chưa bị bán tương xứng. Mốc: PCE lõi từ 3,4% năm trở lên là bất lợi cho tỷ giá; Brent về dưới 90 USD và lợi suất 10 năm dưới 5% là tín hiệu thuận.
 Lịch theo dõi
 giờ Việt Nam
 Thời điểm
