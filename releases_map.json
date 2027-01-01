@@ -1,9 +1,10 @@
 {
  "phien_ban": 1,
- "cap_nhat": "2027-01-01T15:43:57+07:00",
+ "cap_nhat": "2027-01-01T17:34:16+07:00",
  "giu_so_phien": 5,
- "moc_iso": "2026-12-27",
+ "moc_iso": "2026-12-28",
  "tep": {
+  "a/20261227-phien/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261227-phien/20261227-phien_anh1.png",
   "a/20261226-tuan/anh1.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh1.png",
   "a/20261226-tuan/anh2.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh2.png",
   "a/20261226-tuan/anh3.png": "https://github.com/jukytwo/bantin/releases/download/luutru-20261226-tuan/20261226-tuan_anh3.png",
@@ -106,6 +107,14 @@
   "a/20261208-phien/nghe.mp3": "https://github.com/jukytwo/bantin/releases/download/luutru-20261208-phien/20261208-phien_nghe.mp3"
  },
  "so": {
+  "20261227-phien": {
+   "tag": "luutru-20261227-phien",
+   "rel": {
+    "anh": [
+     "https://github.com/jukytwo/bantin/releases/download/luutru-20261227-phien/20261227-phien_anh1.png"
+    ]
+   }
+  },
   "20261226-tuan": {
    "tag": "luutru-20261226-tuan",
    "rel": {
