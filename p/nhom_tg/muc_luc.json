@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2027-01-02T10:48:50+07:00",
+ "cap_nhat": "2027-01-02T16:52:48+07:00",
  "tep": {
   "nhom_tg/20270102-tuan-baidang-txt": {
    "duong": "20270102-tuan-baidang-txt.enc.json",
@@ -15,7 +15,7 @@
   },
   "nhom_tg/20270102-tuan-dashboard-html": {
    "duong": "20270102-tuan-dashboard-html.enc.json",
-   "sha256": "2dcdf97e4d913003aff43dc9d163f53463c0426c3f929c8b3026a3508f41aa1a"
+   "sha256": "1ce269fe3341dc2007505065c755376af0b4a9d079b3c9109fe1cad84e1713ae"
   },
   "nhom_tg/20270102-tuan-anh1-png": {
    "duong": "20270102-tuan-anh1-png.enc.json",

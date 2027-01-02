@@ -4,7 +4,7 @@
   "nhom_tg/20270102-tuan-baidang-txt": "02302e476a744c25b8b7afc3569daacbf0eef22bea61566a27cdc50ae447bf80",
   "nhom_tg/20270102-tuan-full-pdf": "3fb09d961bd1d6f8ea2a4516f14d07c8e4c0c8e5b10fd9515cba4c3f6ba2825a",
   "nhom_tg/20270102-tuan-tomtat-pdf": "9e7820392f3ea2830d460eed9f2f3b79a6440c7aeb02fe735483f0b3fe87aa30",
-  "nhom_tg/20270102-tuan-dashboard-html": "872d5e44a416a7fe5e32af442e30406848786ed0f746c08516ca8722523abd94",
+  "nhom_tg/20270102-tuan-dashboard-html": "424829dc5eddc1d2d3398e3600f6b0f731a198b913538956b8b212a4d4a8494d",
   "nhom_tg/20270102-tuan-anh1-png": "65b6e1a4e4a208306433e0aa373a851dd68c067ded55d25f562323daf55f85a2",
   "nhom_tg/20270102-tuan-anh2-png": "96a32f74e48c473eb75ad8f945d62a326282054785365ef66aa81f582ca44db1",
   "nhom_tg/20270102-tuan-anh3-png": "ddbb5a6261ced633217df36569b3420fa26872ac8f5d82de09f4f8d6d9a042c5",
@@ -25,5 +25,10 @@
   "nhom_tg/20270101-sang-anh3-png": "0d2ca5b10bf0ab50f9215c19c187276d884756b0fb0643a64814aeb0058d2c2e",
   "nhom_tg/20270101-sang-tomgon-png": "946ca02b1a98ef3c171a0473a2050486ecd713d993481b1be5c7f29a4517e934",
   "nhom_tg/20270101-sang-chiase-png": "15cfaf931789e6cf44a08ebaf6d61095c028ed51eb43f5ef9009289340d164d6"
+ },
+ "cong_khai": {
+  "nhom_tg/20270102-tuan-baidang-txt": "449ed8cb84543f30a29c540373d4cc08dd4936fd36f302975b2ae2ca4c7e6b84",
+  "nhom_tg/20270101-phien-baidang-txt": "96f4b66badae716736a0f3de4ced182702e102be28b8b1b54017e1ee806667e4",
+  "nhom_tg/20270101-sang-baidang-txt": "70f53aacc091dc2218ccdb6517958b9e783a771fa26102ddab9b54285ad1e3be"
  }
 }
