@@ -1456,7 +1456,7 @@ const TinMoi = (() => {
       if (hd0 || rcT || cV) q.push(["", hd0 ? nhanHD(hd0) : "Hành động", esc(hd0.replace(" cần theo dõi", "")) + (hd0 && rcT ? "<br>" : "") + esc(rcT) + cV + (saiK ? '<div class="khi">Sai khi: ' + esc(tru(saiK)) + "</div>" : "")]);
       /* V33 (anh Vũ duyệt 09/12/2026): bỏ thẻ "Bản tin mới nhất"; tiêu đề bản tin thành dòng mờ cạnh nút "Đọc bản tin", nhãn Mới chuyển sang nút */
       var L1 = '<section class="card hi"><h2 class="lab" style="margin-bottom:8px">Đọc nhanh</h2>' + q.map(function (x) { return '<div class="qi"><span class="e" aria-hidden="true"></span><div><b>' + x[1] + ".</b> " + x[2] + "</div></div>"; }).join("") +
-        (ed ? '<div class="acts" style="margin-top:12px;align-items:center"><a class="btn pr" href="#bantin/' + ed._k + '">Đọc bản tin ›' + tmNhan(ed._k) + '</a><span class="sm mute bt1">' + esc(edNhan(ed)) + ": " + esc(tieuDe(ed)) + "</span></div>" : "") + "</section>";
+        (ed ? '<div class="acts" style="margin-top:12px;align-items:center"><a class="btn pr" href="#bantin/' + ed._k + '">Đọc bản tin ›' + tmNhan(ed._k) + '</a>' + (coBaiVIP(ed) ? '<a class="btn" href="#bantin/' + ed._k + '" data-mobai="' + ed._k + '">Đọc toàn bài ›</a>' : "") + '<span class="sm mute bt1">' + esc(edNhan(ed)) + ": " + esc(tieuDe(ed)) + "</span></div>" : "") + "</section>";
       if (!ed) L1 = '<div class="err">Chưa tải được bản tin mới nhất. ' + NUT_TL + "</div>";   /* V10: thiếu bản tin thì báo lỗi kèm nút thay cho thẻ Đọc nhanh rỗng (kể cả khi live.json còn tải được); thẻ Nhịp phiên bên dưới vẫn hiện nếu có */
       var nhip = "";
       var sr = vniSeries(TC, d[6]), chH = sr ? '<section class="card"><div class="row"><span class="lab">VN-Index ' + sr.length + ' phiên</span>' + (btMoi(ed, LL) ? '<a class="go" href="#thitruong/nhip">Nhịp phiên ›</a>' : "") + '<span class="sm mute">chốt ' + esc(dmy(sr[sr.length - 1].d)) + "</span></div>" + chVNI(sr, ed ? mocEd(ed) : []) + "</section>" : "";   /* C3a */
@@ -1855,6 +1855,22 @@ const TinMoi = (() => {
       cuonBai(fr, el);
     });
   }
+  /* 02/01/2027 (anh Vũ chọn "Nút ở cả hai màn"): khách VIP có thêm nút "Đọc toàn bài" ở màn Hôm nay và đầu màn đọc, vì nút cũ nằm cuối màn đọc khó thấy. Khách thường không có nút này.
+     moDoc: mở bài như nút cũ (không mở hai lần) rồi cuộn tới bài; bài tải xong mà trang chưa tới nơi thì cuộn lại một lần, trừ khi người đọc đã tự cuộn */
+  var MO_BAI = "";
+  function coBaiVIP(j) { return !!(j && j.files && j.files.dashboard) && !webSach(); }
+  function moDoc() {
+    var w = $("fullw"), fb = $("full"), bd = Date.now(), cham = false, ngat = function () { cham = true; };
+    if (!w) return;
+    if (!w.querySelector("iframe") && fb && !fb.disabled) moBai(fb);
+    ["wheel", "touchstart", "keydown"].forEach(function (k) { window.addEventListener(k, ngat, { passive: true, once: true }); });
+    (function cho() {
+      if (!w.isConnected || cham) return;
+      var fr = w.querySelector("iframe"); if (!fr) { if (Date.now() - bd < 16000) setTimeout(cho, 150); return; }
+      cuonBai(w); fr.addEventListener("load", function () { setTimeout(function () { if (!cham && w.isConnected && Math.abs(w.getBoundingClientRect().top) > 120) cuonBai(w); }, 700); }, { once: true });
+    })();
+  }
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[href]"); if (a) MO_BAI = a.getAttribute("data-mobai") || ""; });
   var DOC = "";   /* số đang mở ở màn đọc */
   function vReader(id) {
     var giu = load.im === 2; if (!giu) setFrame("bantin", "Bản tin", "Đang mở", true);
@@ -1889,6 +1905,7 @@ const TinMoi = (() => {
         h += '<section class="card dk"><h2 class="lab" style="margin-bottom:6px">Kết luận</h2><div style="font-size:15px;line-height:1.6;font-weight:600">' + esc(cap(kc[0] || "")) + "</div>" +
           (kc.length > 1 ? '<ul class="b" style="margin-top:10px;color:#DCE2EC">' + kc.slice(1).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") + "</section>";
       }
+      if (coBaiVIP(j)) acts.push('<button class="btn pr" type="button" data-modoc="1">Đọc toàn bài</button>');   /* 02/01/2027: nút ở đầu hàng tài liệu, nút cũ cuối màn giữ nguyên */
       if (f.full) acts.push('<a class="btn" href="' + xemTep(f.full, "PDF") + '">PDF</a>');
       if (f.tomtat) acts.push('<a class="btn" href="' + xemTep(f.tomtat, "Tóm tắt") + '">Tóm tắt</a>');
       if (f.tomgon) acts.push('<a class="btn" href="' + xemTep(f.tomgon, "Ảnh tóm gọn") + '">Ảnh tóm gọn</a>');
@@ -1916,6 +1933,7 @@ const TinMoi = (() => {
       if (f.dashboard) h += '<button class="btn pr" type="button" id="full" data-src="../' + esc(f.dashboard) + '"' + ((j._du || khoaMa(j)) && dauVIP() ? ' data-bai="' + esc(idSo(j)) + '" data-moc="' + esc(j.updated) + '"' : "") + ' style="width:100%">Đọc toàn bài</button><div id="fullw"></div>';
       h += '<button class="ask" type="button" data-ask="Tóm tắt và giải thích ' + esc(name.toLowerCase()) + " " + esc(j.date_short || dmy(edIso(j))) + ': điều quan trọng nhất là gì, nên làm gì?">Hỏi TVN về bản tin này ›</button>';
       h += soTS(j, E, A);   /* GoldenKey ý 4: số trước, số sau ở cuối màn đọc */
+      afterQ.push(function () { if (MO_BAI === id) { MO_BAI = ""; moDoc(); } });   /* bấm "Đọc toàn bài ›" ở Hôm nay */
       afterQ.push(function () {
         /* 10/12/2026: #main sống suốt phiên, mỗi lần mở màn đọc lại gắn thêm trình nghe nên sau N số đã xem, bấm "Đọc toàn bài" tải N khung bài chồng nhau (và N mục lục).
            Trình nghe chỉ tra DOM (#media, #fullw, nút #full), không giữ biến của số đang mở, nên gắn một lần là đủ */
@@ -1923,6 +1941,7 @@ const TinMoi = (() => {
         main.addEventListener("click", function m(e) {
           var b = e.target.closest("[data-media]"); if (b) { var t = b.getAttribute("data-media"); $("media").innerHTML = t === "audio" ? '<audio controls autoplay style="width:100%;margin-top:6px" src="' + esc(b.getAttribute("data-src")) + '"></audio>' : '<video controls autoplay playsinline style="width:100%;border-radius:12px;margin-top:6px" src="' + esc(b.getAttribute("data-src")) + '"></video>'; }   /* D9: data-src đã giải mã khi đọc lại, thoát lại trước khi chèn */
           var fb = e.target.closest("#full"); if (fb && !fb.disabled) moBai(fb);
+          if (e.target.closest("[data-modoc]")) moDoc();
           var bt = e.target.closest("#bait"); if (bt) taiLaiBai(bt);
           var tv = e.target.closest("[data-tep]"); if (tv && !tv.disabled) moTep(tv);
           var ml = e.target.closest("[data-ml]"), fw = ml && $("fullw"), fq = fw && fw.querySelector("iframe");
