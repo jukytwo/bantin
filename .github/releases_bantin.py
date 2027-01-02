@@ -28,7 +28,9 @@ ANH_KEYS = ("anh", "chiase")                                # chi cho VIP khi so
 KHOA_CA_SO = False                                          # True: bo qua ca so da khoa; False: chi bo qua anh cua so do
 def anh_khoa(x, k):
     """Anh loai k cua so x chi danh cho VIP. khoa_tep chi ke goi DANG CO nen so cu co the la []: con khoa la con khoa, khong doi chieu tung duoi."""
-    return "khoa_tep" in x and k in ANH_KEYS and not (k == "chiase" and isinstance(x.get("sach"), list) and "chiase" in x["sach"])
+    sach = x.get("sach") if isinstance(x.get("sach"), list) else []
+    if "khoa_tep" in x and k in ("clip", "nghe", "nghe_en"): return k.replace("_en", "") not in sach      # 02/01/2027: clip, ban nghe chua co dau sach cung khong noi lai
+    return "khoa_tep" in x and k in ANH_KEYS and not (k == "chiase" and "chiase" in sach)
 HEAVY_KEYS = ("clip", "nghe", "nghe_en", "anh", "chiase")
 DASH = ("dashboard.html", "dashboard_en.html")
 
@@ -49,7 +51,7 @@ def releases():
     out = {}
     for page in gh_json(f"repos/{REPO}/releases?per_page=100"):
         for r in page:
-            out[r["tag_name"]] = {"id": r["id"], "assets": {a["name"]: (a["size"], a["browser_download_url"]) for a in r.get("assets", [])}}
+            out[r["tag_name"]] = {"id": r["id"], "draft": bool(r.get("draft")), "assets": {a["name"]: (a["size"], a["browser_download_url"]) for a in r.get("assets", [])}}
     return out
 
 
@@ -79,6 +81,7 @@ def apply_once():
         if "khoa_tep" in x and KHOA_CA_SO: continue           # PDF, anh cua so nay nam trong goi VIP p/luu_tru/: khong dua duong dan cong khai tro lai
         H = {n: k for n, k in HEAVY.items() if not anh_khoa(x, k)}
         sid = x["id"]; tag = TAG_PREFIX + sid; d = os.path.join("a", sid)
+        if R.get(tag, {}).get("draft"): continue
         local = [n for n in H if os.path.isfile(os.path.join(d, n))]
         if local:
             if tag not in R:

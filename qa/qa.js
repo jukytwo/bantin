@@ -701,7 +701,7 @@
   }
   /* 13/12/2026 (D4): trạng thái gói thật ở trình duyệt = phiên tvn-auth.js đã lưu (tvn_the + tvn_phien, như gate.js cached()), còn hạn và có quyền khuyen_nghi
      (cùng quyền trạm v13.5 dùng để xét VIP). Không có phiên thì coi là khách miễn phí. Chỉ dùng cho nhánh dự phòng khi trạm không trả lời; trạm vẫn tự kiểm gói */
-  var QUYEN_VIP = "khuyen_nghi", CAU_VIP = "Khuyến nghị theo mã: dành cho thành viên VIP.";
+  var QUYEN_VIP = "khuyen_nghi", CAU_VIP = "Bài đầy đủ xem sau khi đăng nhập.";
   function laVip() {
     if (veInsight()) return true;   /* 2d (soát Fable T1): khung VIP WordPress có vé Insight còn hạn (localStorage trong khung luôn rỗng) */
     try {

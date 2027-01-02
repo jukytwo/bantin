@@ -1599,7 +1599,7 @@ const TinMoi = (() => {
       var rest = Object.keys(S).filter(function (k) { return k !== "tom_tat" && k !== "tom_tat_ngan" && (k !== "nhan_dinh_ma" || (L._vip && laVIP())) && !(k === "nhan_dinh" && ndObj) && co(S[k]); });   /* 2d: VIP (vé còn hạn, dữ liệu từ p/nhip_ma) thấy Nhịp theo mã */   /* D8 (13/12/2026): nhan_dinh_ma (Nhịp theo mã, VIP) không in dù live.json chưa gỡ; lớp chặn thứ hai sau go_nhan_dinh_ma lúc dựng */
       if (rest.length) h += '<section class="card" style="padding:4px 14px">' + rest.map(function (k) { var v = S[k]; return '<details' + (k === "nhan_dinh" ? " open" : "") + "><summary>" + esc(LBL[k] || (k === "nhan_dinh_ma" ? "Nhận định theo mã" : k)) + '</summary><ul class="b" style="margin-bottom:10px">' + (Array.isArray(v) ? v : [v]).map(function (x) { return "<li>" + nd(x) + "</li>"; }).join("") + "</ul></details>"; }).join("") + "</section>";
       if (!L._vip && KHOA && !laVIP()) { var cN = vipCau(); if (cN) h += '<div class="sm mute" style="margin:2px 0 12px">Nhận định theo mã: ' + esc(cN) + "</div>"; }
-      else if (!L._vip && daDangNhap() && veCau()) h += '<div class="sm mute" style="margin:2px 0 12px">Nhận định theo mã dành cho thành viên VIP.' + esc(veCau()) + '</div>';   /* 2d: khung VIP mà vé hết hạn */
+      else if (!L._vip && daDangNhap() && veCau()) h += '<div class="sm mute" style="margin:2px 0 12px">Phần này xem sau khi đăng nhập.' + esc(veCau()) + '</div>';   /* 2d: khung VIP mà vé hết hạn */
       var wN = LL.watch ? theoDoi(LL.watch, edx, LL).join("; ") : "";
       if (wN) h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">Theo dõi tiếp</h2><div style="font-size:14px">' + esc(cap(tach(wN, ghi))) + "</div></section>";
       h += "</div></div>";
@@ -1782,7 +1782,7 @@ const TinMoi = (() => {
   function moTep(b) {
     donTep();
     var ten = "luu_tru/" + b.getAttribute("data-tep"), nhan = b.getAttribute("data-nhan"), w = $("tepw"), bao = function (t) { if (w && w.isConnected) w.textContent = t; };
-    if (!laVIP() && !VE.dang) { bao(veCau().trim() || (goiVip() ? "Mở bản tin tại tvnpartners.com.vn để tải tệp này." : nhan + " của số này dành cho thành viên VIP.")); return; }
+    if (!laVIP() && !VE.dang) { bao(veCau().trim() || (goiVip() ? "Mở bản tin tại tvnpartners.com.vn để tải tệp này." : nhan + " của số này xem sau khi đăng nhập.")); return; }
     b.disabled = true; b.textContent = "Đang tải…"; bao("");
     apiP(ten).then(function (x) {
       delete CP[ten]; if (!b.isConnected) return;   /* không giữ tệp vài MB trong bộ nhớ */
@@ -1928,7 +1928,7 @@ const TinMoi = (() => {
       };
       if (sc.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:8px">Kịch bản</h2>' + sc.map(function (s, i) { return dongKB(s, i, kbK); }).join("") + "</section>";
       if (rc.length) h += '<section class="card"><h2 class="lab" style="margin-bottom:6px">Khuyến nghị trong số này</h2>' + dsRc.map(dongRc).join("") + "</section>";
-      else if (edKhoa(j)) { var dm0 = recoDem(j), cV = soCau(j); h += '<div class="sm mute" style="margin:2px 0 12px">Khuyến nghị theo mã' + (dm0 ? " (" + esc(dm0) + ")" : "") + (cV ? ": " + esc(cV) : " dành cho thành viên VIP.") + "</div>"; }   /* P1: bảng mã đã gỡ thì một dòng ngắn thay khối */
+      else if (edKhoa(j)) { var dm0 = recoDem(j), cV = soCau(j); h += '<div class="sm mute" style="margin:2px 0 12px">' + (cV ? esc(cV) : "Bài đầy đủ của số này xem sau khi đăng nhập.") + "</div>"; }   /* P1: bảng mã đã gỡ thì một dòng ngắn thay khối */
       if (webSach() && coE && d[3] && d[4] && Math.abs(Date.parse(edIso(j)) - Date.parse(d[3].ngay)) <= 4 * 864e5) h += dangChuY(d[3], d[4], 3);   /* chỉ số đang hiện hành: phiên của bảng ghi ở tiêu đề khối */
       if (f.dashboard) h += '<button class="btn pr" type="button" id="full" data-src="../' + esc(f.dashboard) + '"' + ((j._du || khoaMa(j)) && dauVIP() ? ' data-bai="' + esc(idSo(j)) + '" data-moc="' + esc(j.updated) + '"' : "") + ' style="width:100%">Đọc toàn bài</button><div id="fullw"></div>';
       h += '<button class="ask" type="button" data-ask="Tóm tắt và giải thích ' + esc(name.toLowerCase()) + " " + esc(j.date_short || dmy(edIso(j))) + ': điều quan trọng nhất là gì, nên làm gì?">Hỏi TVN về bản tin này ›</button>';
@@ -2005,7 +2005,7 @@ const TinMoi = (() => {
         load.cur = {};
         if (goiVip()) { moKhung(); return; }
         main.innerHTML = '<div class="v rd"><section class="card"><h2 class="ct">Phân tích theo yêu cầu</h2><div style="margin-top:8px">' +
-          vipMoi("Phân tích theo mã cổ phiếu dành cho thành viên VIP.") + '</div><div class="acts" style="margin-top:10px"><a class="btn" href="#hoi">Hỏi TVN ›</a></div></section></div>' + foot();
+          vipMoi("Phần này xem sau khi đăng nhập.") + '</div><div class="acts" style="margin-top:10px"><a class="btn" href="#hoi">Hỏi TVN ›</a></div></section></div>' + foot();
         after();
         return;
       }
@@ -2020,7 +2020,7 @@ const TinMoi = (() => {
       /* P1 (10/12/2026): khách chưa VIP thì ẩn ô nhập mã, thay bằng dòng mời VIP. 13/12/2026 (D2): xét theo gói thật (goiVip), không theo cờ ẩn mã của bản tin */
       var khoaA = !goiVip();
       h += '<section class="card"><div class="row" style="flex-wrap:wrap;row-gap:2px"><h2 class="ct">Phân tích theo yêu cầu</h2><span class="sm mute">báo cáo sau 10–70 phút</span></div>' +
-        (khoaA ? '<div style="margin-top:8px">' + vipMoi("Phân tích theo mã cổ phiếu dành cho thành viên VIP.") + "</div>"
+        (khoaA ? '<div style="margin-top:8px">' + vipMoi("Phần này xem sau khi đăng nhập.") + "</div>"
           : '<form id="ctf" style="display:flex;gap:8px;margin-top:10px"><label for="ctm" style="position:absolute;left:-9999px">Mã, ngành hoặc câu hỏi</label><input class="inp" id="ctm" placeholder="Mã hoặc ngành, ví dụ HPG"><button class="btn pr" type="submit">Gửi yêu cầu</button></form>') + "</section>";
       /* V48 (anh Vũ duyệt 09/12/2026): thẻ "Hàm ý & chính sách" dời sang Thị trường (tab Vĩ mô); còn một thẻ nên không chia cột. V32: lời mô tả theo tên mới */
       h += '<a class="card" href="#hoi/baocao"><div class="row"><h2 class="ct">Báo cáo đã làm</h2><span class="go">›</span></div><div class="sm mute" style="margin-top:4px;font-size:13px;line-height:1.5">Các báo cáo phân tích theo yêu cầu, kèm PDF và ảnh 1 trang.</div></a>';
@@ -2079,7 +2079,7 @@ const TinMoi = (() => {
           GdA.n && GdL.n && GdA.ok != null && GdL.ok != null ? "Khuyến nghị tránh đúng hướng " + pt(GdA.ok, GdA.n) + "; vị thế mua, nắm giữ đã đóng có lãi " + pt(GdL.ok, GdL.n) + "." : ""],
         lam: (nG ? "Mã đang giữ thì bám mốc cắt lỗ" + (khoa ? "." : " ghi ở từng thẻ bên dưới.") + " " : "") + klTT(edK) };
       var hTT = '<section class="card"><h2 class="lab" style="margin-bottom:8px">' + (KLK ? "Thành tích và số đếm" : "Đọc nhanh") + "</h2>" +
-        (tong != null && (!khoa || tong > 0) ? qi(num(tong) + " mã đang theo dõi", od.length ? od.map(function (a) { return num(dem[a]) + " " + esc(a.toLowerCase()); }).join(", ") + "." : (cV ? cV : khoa ? "chi tiết từng mã dành cho thành viên VIP." : D._du ? "danh mục hiện không có vị thế nào." : ".")) : "") +
+        (tong != null && (!khoa || tong > 0) ? qi(num(tong) + " mã đang theo dõi", od.length ? od.map(function (a) { return num(dem[a]) + " " + esc(a.toLowerCase()); }).join(", ") + "." : (cV ? cV : khoa ? "chi tiết xem sau khi đăng nhập." : D._du ? "danh mục hiện không có vị thế nào." : ".")) : "") +
         (GoL.n ? qi(GoL.n + " vị thế " + (dem["Nắm giữ"] === GoL.n ? "nắm giữ" : "mua, nắm giữ") + " đang mở", "bình quân đến nay " + pc(GoL.bq, 1) + ".") : "") +
         (GoA.n ? qi(GoA.n + (dem["Đứng ngoài"] === GoA.n ? " mã đang đứng ngoài" : " mã nên tránh (" + od.filter(function (a) { return laTranh({ cur: { a: a } }); }).map(function (a) { return num(dem[a]) + " " + a.toLowerCase(); }).join(", ") + ")"), (GoA.ok != null ? GoA.ok + " đúng hướng, giá" : "giá") + " bình quân từ ngày khuyến nghị " + pc(GoA.bq, 1) + ".") : "") +
         (GdL.n ? qi(GdL.n + " vị thế mua, nắm giữ đã đóng", (GdL.ok != null ? GdL.ok + " có lãi (" + pt(GdL.ok, GdL.n) + "), bình" : "bình") + " quân " + pc(GdL.bq, 2) + ".") : "") +
@@ -2116,8 +2116,8 @@ const TinMoi = (() => {
       };
       if (!khoa && done.length) h += '<section class="card" style="padding:4px 14px">' + (dL.length ? bangDong(dL, false, "Mua, nắm giữ đã đóng") : "") + (dA.length ? bangDong(dA, true, "Tránh đã kết thúc") : "") + '<div class="src" style="margin:4px 0 10px">So VNI: chênh lệch so với VN-Index, tính bằng điểm %.</div></section>';
       /* P1: thẻ VIP thay thẻ mã và bảng Đã kết thúc; số vị thế đã đóng chỉ còn số tổng ở Đọc nhanh (kpi.nhom) */
-      if (khoa) h += '<section class="card" style="border-color:var(--gold)"><h2 class="lab" style="margin-bottom:6px">Khuyến nghị theo mã</h2>' +
-        vipMoi("Khuyến nghị theo mã dành cho thành viên VIP.", "Khuyến nghị theo mã (vùng mua, mục tiêu, cắt lỗ, kết quả từng mã) dành cho thành viên VIP.", cV) + "</section>";
+      if (khoa) h += '<section class="card" style="border-color:var(--gold)"><h2 class="lab" style="margin-bottom:6px">Phần sau đăng nhập</h2>' +
+        vipMoi("Bài đầy đủ xem sau khi đăng nhập.", "Bài đầy đủ xem sau khi đăng nhập.", cV) + "</section>";
       return '<div class="v">' + h + "</div>";
     }, { cho: 400, can: function (d) { return d[0]; } });
   }
